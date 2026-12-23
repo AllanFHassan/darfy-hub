@@ -227,20 +227,26 @@ def playtime(games, cache, db):
 
 
 # ---------- new titles that fit what you rated highest ----------
+BIG = ('Capcom', 'Nintendo', 'Square', 'Ubisoft', 'Sega', 'Bandai', 'Electronic Arts', 'Konami', 'Monolith Soft', 'Rockstar')  # make too many different things
+
+
 def because(why): return [t for t, _ in sorted(why.items(), key=lambda w: -w[1])][:2]
 
 
 def rec_films(films, cache, key, no):
-    loved = [x for x in films if x['r'] >= 4.5 and cache[x['id']].get('tmdb')]
+    loved = [x for x in films if x['r'] >= 4 and cache[x['id']].get('tmdb')]
     have, names = {cache[x['id']].get('tmdb') for x in films}, {norm(x['t']) for x in films} | {t for k, t in no if k == 'movie'}
     pool = {}
     for x in loved:
         for n, h in enumerate(tmdb(f"/movie/{cache[x['id']]['tmdb']}/recommendations", key).get('results', [])):
-            if h['id'] in have or norm(h.get('title')) in names or h.get('vote_count', 0) < 500 or h.get('vote_average', 0) < 7 or (h.get('release_date') or '9') > TODAY: continue
-            w = (x['r'] - 3.5) * (1 - n / 40)
+            if h['id'] in have or norm(h.get('title')) in names or h.get('vote_count', 0) < 1500 or h.get('vote_average', 0) < 7.2 or (h.get('release_date') or '9') > TODAY: continue
+            w = (x['r'] - 3) * (1 - n / 40)
             p = pool.setdefault(h['id'], [0, h, {}]); p[0] += w; p[2][x['t']] = w
-    out, series = [], {}
-    for score, h, why in sorted(pool.values(), key=lambda p: -(p[0] + p[1]['vote_average'] / 10)):
+    out, series, given = [], {}, {}
+    for score, h, why in sorted(pool.values(), key=lambda p: (len(p[2]) < 2, -(p[0] + p[1]['vote_average'] / 3))):
+        top = because(why)[0]
+        if given.get(top, 0) >= 4: continue  # no single favorite takes over
+        given[top] = given.get(top, 0) + 1
         x = dict(id=f"r-m-{h['id']}", t=h['title'], y=(h.get('release_date') or '')[:4], k='movie', st='', r=0, because=because(why))
         c = cache.setdefault(x['id'], {}); c['tmdb'] = h['id']
         if not c.get('at'): movie(x, c, key); c['at'] = NOW.isoformat()
@@ -264,15 +270,19 @@ def rec_games(games, cache, db, no):
         for n, i in enumerate(g.get('similar_games', [])): vote(i, loved[g['id']], (loved[g['id']]['r'] - 3.5) * (1 - n / 30))
     devs = {}
     for x in loved.values():
-        for i, _ in cache[x['id']].get('devs', []): devs.setdefault(i, x)
+        for i, n in cache[x['id']].get('devs', []):
+            if not any(b in n for b in BIG): devs.setdefault(i, x)
     base = f"first_release_date < {int(NOW.timestamp())} & version_parent = null & parent_game = null & total_rating_count > 60 & total_rating >= 78"
     for g in db.games(f"fields involved_companies.company,involved_companies.developer; where involved_companies.company = ({','.join(map(str, devs))}) & {base}; sort total_rating desc; limit 200;") if devs else []:
         for i in g.get('involved_companies', []):
             if i.get('developer') and i.get('company') in devs: vote(g['id'], devs[i['company']], 1.3)
     out, series, ids = [], {}, sorted(pool, key=lambda i: -pool[i][0])[:300]
     rows = {g['id']: g for g in db.games(f"fields name,total_rating,first_release_date,collections; where id = ({','.join(map(str, ids))}) & {base}; limit 500;")} if ids else {}
+    given = {}
     for i in sorted(rows, key=lambda i: -(pool[i][0] + rows[i]['total_rating'] / 50)):
-        g, n = rows[i], norm(rows[i]['name'])
+        g, n, top = rows[i], norm(rows[i]['name']), because(pool[i][1])[0]
+        if given.get(top, 0) >= 5 or dt.datetime.fromtimestamp(g['first_release_date'], dt.timezone.utc).year < 2004: continue
+        given[top] = given.get(top, 0) + 1
         if n in names or any(len(m) > 6 and n.startswith(m + ' ') and re.search(r'edition|remaster|definitive|complete|director', n) for m in names): continue
         cs = g.get('collections', [])
         if any(series.get(q, 0) > 0 for q in cs): continue
@@ -348,7 +358,7 @@ def next_games(games, cache, db):
                 field = 'cols' if kind == 'Series' else 'devs'
                 steps = [dict(t=x['t'], y='', note='In your backlog' if x['st'] == 'Backlog' else 'On your wishlist') for x in games
                          if x['st'] in ('Backlog', 'Wishlist') and any(i == me for i, _ in cache[x['id']].get(field, [])) and (cache[x['id']].get('date') or '9') < TODAY]
-                if kind == 'Studio' and name in ('Capcom', 'Nintendo', 'Square Enix', 'Ubisoft', 'Sega', 'Bandai Namco Entertainment', 'Electronic Arts', 'Konami'): steps = []  # too big for "same studio" to mean much
+                if kind == 'Studio' and any(b in name for b in BIG): steps = []  # too big for "same studio" to mean much
                 d = dt.datetime.fromtimestamp(g['first_release_date'], dt.timezone.utc).date().isoformat()
                 late = d[5:] in ('12-31', '03-31', '06-30', '09-30')  # IGDB's way of saying "sometime by then"
                 rate = f"You gave {best['t']} {best['r']:g}★." if best.get('r') else f"You're playing {best['t']}."
@@ -454,7 +464,7 @@ def main():
 
     key, cid, sec = (os.environ.get(k, '').strip() for k in ('TMDB_KEY', 'TWITCH_CLIENT_ID', 'TWITCH_CLIENT_SECRET'))
     jobs = [('posters', key, lambda: run(films + more('movie'), movie, key)), ('games', cid and sec, lambda: run(games + more('game'), game, IGDB(cid, sec)))]
-    tried = f"{TODAY} {sum(x['r'] >= 4.5 for x in lib)} {len(lib)} {len(no)}"  # again tomorrow, or when something new is logged
+    tried = f"v2 {TODAY} {sum(x['r'] >= 4.5 for x in lib)} {len(lib)} {len(no)}"  # again tomorrow, or when something new is logged
     if cache.get('_rec') != tried:
         jobs += [('film ideas', key, lambda: cache.__setitem__('_recf', rec_films(films, cache, key, no))), ('game ideas', cid and sec, lambda: cache.__setitem__('_recg', rec_games(games, cache, IGDB(cid, sec), no)))]
     ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
@@ -493,6 +503,9 @@ def main():
                 if was and was['p'] == 'Danish cinemas' and x['datekind'] != 'Danish cinemas': continue
                 rel[x['id']] = dict(d=x['date'], k=x['k'], t=x['t'], p=x['datekind'], mine=0, id=x['id'], img=x.get('img'),
                                     url=f"https://www.themoviedb.org/movie/{cache[x['id']]['tmdb']}" if x['k'] == 'movie' else x.get('url') or 'https://www.igdb.com/')
+    for i, w in rel.items():  # one date everywhere
+        x = next((x for x in lib if x['id'] == i), None)
+        if x: x['date'], x['datekind'] = w['d'], w['p']
     picks = cur.get('picks', [])
     if (cur.get('updated') or '') < (NOW - dt.timedelta(days=10)).date().isoformat():  # nobody has hand-picked lately
         films_ = sorted((x for x in films if x['st'] == 'Want to watch' and x.get('votes', 0) > 20000), key=lambda x: -x['imdb'])
@@ -525,7 +538,8 @@ def main():
     out = dict(updated=TODAY, at=NOW.isoformat(), status=status, picks=picks, news=news, releases=sorted((r for r in rel.values() if r['d'] >= TODAY), key=lambda r: r['d']),
                later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib,
                ideas=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k) and k not in ('date', 'datekind')}) for x in ideas()
-                      if x['id'] in cache and (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no])
+                      if x['id'] in cache and (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no
+                      and cache[x['id']].get('imdb', 10) >= 7.1])
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), 'utf8')
     (DATA / 'cache.json').write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), 'utf8')
     (DATA / 'news.json').write_text(json.dumps([n for n in news if n.get('src')], ensure_ascii=False, indent=0), 'utf8')
