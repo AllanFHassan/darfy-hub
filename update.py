@@ -337,23 +337,30 @@ def soon_films(films, cache, key, no, taken):
     rows = {}
     for p in range(1, 16):
         for h in tmdb('/discover/movie', key, sort_by='popularity.desc', page=p, include_adult='false', **{'primary_release_date.gte': (NOW + dt.timedelta(days=1)).date().isoformat()}).get('results', []): rows[h['id']] = h
-    new = newness(cache, 'm', rows)
-    def score(h):
-        gs = [gen.get(g) for g in h.get('genre_ids', [])]
-        return (sum(like.get(g, 0) for g in gs) / len(gs) if gs else 0) + min(h.get('popularity', 0), 60) / 90 + (.25 if h['id'] in new else 0)
-    out = []
-    for h in sorted(rows.values(), key=lambda h: -score(h)):
-        if h['id'] in have or norm(h['title']) in names or not h.get('poster_path') or not h.get('overview'): continue
+    new, stars = newness(cache, 'm', rows), {}
+    for x in sorted((x for x in films if x['r'] >= 4 and cache[x['id']].get('tmdb')), key=lambda x: x['r']):  # the best-rated film wins
+        c = cache[x['id']]
+        if 'cast' not in c: c['cast'] = [[p['id'], p['name']] for p in tmdb(f"/movie/{c['tmdb']}/credits", key).get('cast', [])[:4]]
+        for i, _ in c['cast']: stars[i] = x
+    out, limit = [], (NOW + dt.timedelta(days=720)).date().isoformat()
+    look = [h for h in sorted(rows.values(), key=lambda h: -h.get('popularity', 0)) if h['id'] not in have and norm(h['title']) not in names and h.get('poster_path') and h.get('overview')]
+    for h in look[:110]:
         x = dict(id=f"r-m-{h['id']}", t=h['title'], y=h['release_date'][:4], k='movie', st='', r=0, ref=h['id'])
         c = cache.setdefault(x['id'], {}); c['tmdb'] = h['id']
-        if due(c, True): movie(x, c, key); c['at'] = NOW.isoformat()
-        if (c.get('date') or '9') < TODAY: continue
+        if due(c, True) or 'cast' not in c:
+            movie(x, c, key); c['at'] = NOW.isoformat()
+            c['cast'] = [[p['id'], p['name']] for p in tmdb(f"/movie/{h['id']}/credits", key).get('cast', [])[:6]]
+        if not TODAY <= (c.get('date') or '0') <= limit or c.get('datekind') == 'First release date': continue  # needs a real cinema date
         by = next(((n, makers[i]) for i, n in c.get('dirs', []) if i in makers), None)
-        why = f"{by[0]} made {by[1]['t']}, which you gave {by[1]['r']:g}★" if by else (lambda g: f"You often love {g}" if g else '')(tidy(c.get('genres', []), like))
-        if not why: continue
-        out.append(dict(x, why=why, new=h['id'] in new))
-        if len(out) == 18: break
-    return out
+        who = [(n, stars[i]) for i, n in c['cast'] if i in stars]
+        gs = c.get('genres', [])
+        fit = sum(like.get(g, 0) for g in gs) / max(len(gs), 2)
+        if by: why = f"{by[0]} made {by[1]['t']}, which you gave {by[1]['r']:g}★"
+        elif who: why = f"With {who[0][0]} from {who[0][1]['t']}" + (f" and {who[1][0]}" if len(who) > 1 else '')
+        elif fit >= .55 and ' and ' in tidy(gs, like) and h.get('popularity', 0) > 12: why = 'You often love ' + tidy(gs, like)
+        else: continue
+        out.append((3 * bool(by) + min(len(who), 2) * .8 + fit + min(h.get('popularity', 0), 60) / 60 + .3 * (h['id'] in new), dict(x, why=why, new=h['id'] in new)))
+    return [x for _, x in sorted(out, key=lambda o: -o[0])[:18]]
 
 
 def soon_games(games, cache, db, no, taken):
@@ -367,8 +374,8 @@ def soon_games(games, cache, db, no, taken):
     alike = lambda g: sorted((loved[i] for i in g.get('similar_games', []) if i in loved), key=lambda x: -x['r'])
     def score(g):
         gs = [y['name'] for y in g.get('genres', [])]
-        return (sum(like.get(n, 0) for n in gs) / len(gs) if gs else 0) + min(len(alike(g)), 3) * .3 + min(g.get('hypes') or 0, 120) / 200 + (.25 if g['id'] in new else 0)
-    out = []
+        return (sum(like.get(n, 0) for n in gs) / len(gs) if gs else 0) + min(len(alike(g)), 3) * .3 + min(g.get('hypes') or 0, 120) / 200 + (.35 if g.get('first_release_date') else 0) + (.25 if g['id'] in new else 0)
+    out, waiting = [], 0
     for g in sorted(rows.values(), key=lambda g: -score(g)):
         if g['id'] in have or norm(g['name']) in names or re.search(r'\b(kit|bundle|pack|soundtrack|edition|pass|demo)\b', g['name'], re.I): continue
         a, t = alike(g), tidy([y['name'] for y in g.get('genres', [])], like)
@@ -378,6 +385,9 @@ def soon_games(games, cache, db, no, taken):
         c = cache.setdefault(x['id'], {}); c['igdb'] = g['id']
         if due(c, True): game(x, c, db); c['at'] = NOW.isoformat()
         if not c.get('img') or (c.get('date') or '9') < TODAY: continue
+        if not c.get('date'):
+            if waiting >= 9: continue  # not too many without a date
+            waiting += 1
         out.append(dict(x, why=why, new=g['id'] in new))
         if len(out) == 18: break
     return out
@@ -586,7 +596,7 @@ def main():
 
     key, cid, sec = (os.environ.get(k, '').strip() for k in ('TMDB_KEY', 'TWITCH_CLIENT_ID', 'TWITCH_CLIENT_SECRET'))
     jobs = [('posters', key, lambda: run(films + more('movie'), movie, key)), ('games', cid and sec, lambda: run(games + more('game'), game, IGDB(cid, sec)))]
-    tried = f"v2 {TODAY} {sum(x['r'] >= 4.5 for x in lib)} {len(lib)} {len(no)}"  # again tomorrow, or when something new is logged
+    tried = f"v3 {TODAY} {sum(x['r'] >= 4.5 for x in lib)} {len(lib)} {len(no)}"  # again tomorrow, or when something new is logged
     if cache.get('_rec') != tried:
         jobs += [('film ideas', key, lambda: cache.__setitem__('_recf', rec_films(films, cache, key, no))), ('game ideas', cid and sec, lambda: cache.__setitem__('_recg', rec_games(games, cache, IGDB(cid, sec), no)))]
     taken = {(n['k'], norm(n['t'])) for n in cur.get('next', []) + cache.get('_nextf', []) + cache.get('_nextg', [])}
