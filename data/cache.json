@@ -1,6 +1,5 @@
 {
 "_basics": "2026-12-23",
-"_next": "2026-12-23",
 "_nextf": [
 {
 "by": "Series",
@@ -395,7 +394,6 @@
 "why": "Jake Schreier's next film. You gave Thunderbolts* 4★."
 }
 ],
-"_ratings": "2026-12-23",
 "g--hack-z-e-r-o-": {},
 "g--kami-hd": {},
 "g-007-first-light": {},
@@ -10107,14 +10105,7 @@
 "tt": "tt0096283",
 "votes": 445385
 },
-"w-nausica-of-the-valley-of-the-wind": {
-"at": "2026-12-23T05:32:20.551019+00:00",
-"imdb": 8.0,
-"rated": 1,
-"tt": "tt0087544",
-"tv": null,
-"votes": 200961
-},
+"w-nausica-of-the-valley-of-the-wind": {},
 "w-neighbors": {
 "at": "2026-12-23T05:28:28.739444+00:00",
 "col": 400700,
@@ -10398,26 +10389,10 @@
 "votes": 84883
 },
 "w-obsession": {
-"at": "2026-12-23T05:32:20.551019+00:00",
-"col": null,
-"date": "2025-03-28",
-"datekind": "First release date",
-"dirs": [
-[
-4397150,
-"Audrey Collins"
-]
-],
 "genres": [
 "Thriller"
 ],
-"imdb": 7.8,
-"mins": 18,
-"ov": "Daisy is perfect. Ramona is not perfect. Therefore, Daisy must watch Ramona. Daisy must follow Ramona. Daisy must perfect Ramona.",
-"rated": 1,
-"tmdb": 1436161,
-"tt": "tt37287335",
-"votes": 460476
+"mins": 18
 },
 "w-once-upon-a-deadpool": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -12275,14 +12250,7 @@
 "tt": "tt0108052",
 "votes": 1618212
 },
-"w-school-of-rock": {
-"at": "2026-12-23T05:32:20.551019+00:00",
-"imdb": 7.2,
-"rated": 1,
-"tt": "tt0332379",
-"tv": null,
-"votes": 365205
-},
+"w-school-of-rock": {},
 "w-scooby-doo": {
 "at": "2026-12-23T05:28:28.739444+00:00",
 "col": 86860,

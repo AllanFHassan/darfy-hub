@@ -95,8 +95,8 @@ def movie(x, c, key):
                 exact = me in names
                 if not exact and not any(len(me) > 5 and n.startswith(me + ' ') for n in names): continue
                 if year and abs(y - year) > (2 if exact else 1): continue
-                ok.append((not exact, abs(y - year) if year else 0, -h.get('popularity', 0), h['id']))
-            return min(ok)[3] if ok else None
+                ok.append((not h.get('poster_path'), not exact, abs(y - year) if year else 0, -h.get('popularity', 0), h['id']))
+            return min(ok)[4] if ok else None
         found = best(tmdb('/search/movie', key, query=x['t'], primary_release_year=x['y'])['results']) if x.get('y') else None
         found = found or best(tmdb('/search/movie', key, query=x['t'])['results'])
         if not found:
