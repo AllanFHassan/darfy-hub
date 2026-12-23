@@ -1041,8 +1041,28 @@
 "votes": 139975
 },
 "w-300": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"col": 125570,
+"date": "2007-03-30",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+15217,
+"Zack Snyder"
+]
+],
+"genres": [
+"Action",
+"Adventure",
+"War"
+],
 "imdb": 7.6,
+"img": "https://image.tmdb.org/t/p/w342/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
+"mins": 117,
+"ov": "A story very loosely based the 480 B.C. Battle of Thermopylae, where the King of Sparta led his army against the advancing Persians.",
 "rated": 1,
+"tmdb": 1271,
+"trailer": "https://www.youtube.com/watch?v=UrIbxk7idYA",
 "tt": "tt0416449",
 "votes": 926706
 },
@@ -1303,9 +1323,18 @@
 "votes": 155102
 },
 "w-adolescence": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Drama",
+"Crime"
+],
 "imdb": 8.1,
+"img": "https://image.tmdb.org/t/p/w342/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+"ov": "When a 13-year-old is accused of the murder of a classmate, his family, the psychological expert and the detective in charge are all left asking: what really happened?",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=Wk5OxqtpBR4",
 "tt": "tt31806037",
+"tv": 249042,
 "votes": 323991
 },
 "w-akira": {
@@ -5903,8 +5932,28 @@
 "votes": 319952
 },
 "w-glass-onion": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"col": 722971,
+"date": "2022-11-23",
+"datekind": "US date",
+"dirs": [
+[
+67367,
+"Rian Johnson"
+]
+],
+"genres": [
+"Comedy",
+"Crime",
+"Mystery"
+],
 "imdb": 7.1,
+"img": "https://image.tmdb.org/t/p/w342/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
+"mins": 140,
+"ov": "World-famous detective Benoit Blanc heads to Greece to peel back the layers of a mystery surrounding a tech billionaire and his eclectic crew of friends.",
 "rated": 1,
+"tmdb": 661374,
+"trailer": "https://www.youtube.com/watch?v=gj5ibYSz8C0",
 "tt": "tt11564570",
 "votes": 539870
 },
@@ -5959,7 +6008,32 @@
 "tt": "tt3741700",
 "votes": 235511
 },
-"w-godzilla-kong-the-new-empire": {},
+"w-godzilla-kong-the-new-empire": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"col": 1539140,
+"date": "2024-03-27",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+98631,
+"Adam Wingard"
+]
+],
+"genres": [
+"Action",
+"Adventure",
+"Science Fiction"
+],
+"imdb": 6.0,
+"img": "https://image.tmdb.org/t/p/w342/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg",
+"mins": 115,
+"ov": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+"rated": 1,
+"tmdb": 823464,
+"trailer": "https://www.youtube.com/watch?v=m2u6RfmTXt0",
+"tt": "tt14539740",
+"votes": 142129
+},
 "w-godzilla-minus-one": {
 "at": "2026-12-23T05:28:28.739444+00:00",
 "col": 1474814,
@@ -6775,9 +6849,19 @@
 "votes": 789510
 },
 "w-hawkeye": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Drama",
+"Comedy",
+"Action & Adventure"
+],
 "imdb": 7.4,
+"img": "https://image.tmdb.org/t/p/w342/ct5pNE5dDHryHLDnxyZPYcqO1sz.jpg",
+"ov": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=5VYb3B1ETlk",
 "tt": "tt10160804",
+"tv": 88329,
 "votes": 254480
 },
 "w-her": {
@@ -9061,9 +9145,18 @@
 "votes": 951874
 },
 "w-loki": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Drama",
+"Sci-Fi & Fantasy"
+],
 "imdb": 8.2,
+"img": "https://image.tmdb.org/t/p/w342/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
+"ov": "After stealing the Tesseract during the events of “Avengers: Endgame,” an alternate version of Loki is brought to the mysterious Time Variance Authority, a bureaucratic organization that exists outside of time and space and monitors the timeline. They give Loki a choice: face being erased from existence due to being a “time variant” or help fix the timeline and stop a greater threat.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=nW948Va-l10",
 "tt": "tt9140554",
+"tv": 84958,
 "votes": 505982
 },
 "w-longlegs": {
@@ -9894,9 +9987,19 @@
 "votes": 193380
 },
 "w-moon-knight": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Sci-Fi & Fantasy",
+"Mystery",
+"Action & Adventure"
+],
 "imdb": 7.3,
+"img": "https://image.tmdb.org/t/p/w342/x6FsYvt33846IQnDSFxla9j0RX8.jpg",
+"ov": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=x7Krla_UxRg",
 "tt": "tt10234724",
+"tv": 92749,
 "votes": 326101
 },
 "w-moonlight": {
@@ -10005,9 +10108,11 @@
 "votes": 445385
 },
 "w-nausica-of-the-valley-of-the-wind": {
+"at": "2026-12-23T05:32:20.551019+00:00",
 "imdb": 8.0,
 "rated": 1,
 "tt": "tt0087544",
+"tv": null,
 "votes": 200961
 },
 "w-neighbors": {
@@ -10293,6 +10398,7 @@
 "votes": 84883
 },
 "w-obsession": {
+"at": "2026-12-23T05:32:20.551019+00:00",
 "col": null,
 "date": "2025-03-28",
 "datekind": "First release date",
@@ -10582,8 +10688,27 @@
 "votes": 759117
 },
 "w-paranormal-activity": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"col": 41437,
+"date": "2009-10-16",
+"datekind": "US date",
+"dirs": [
+[
+90591,
+"Oren Peli"
+]
+],
+"genres": [
+"Horror",
+"Mystery"
+],
 "imdb": 6.3,
+"img": "https://image.tmdb.org/t/p/w342/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
+"mins": 86,
+"ov": "After a young, middle-class couple moves into what seems like a typical suburban house, they become increasingly disturbed by a presence that may or may not be demonic, but is certainly the most active in the middle of the night.",
 "rated": 1,
+"tmdb": 23827,
+"trailer": "https://www.youtube.com/watch?v=aXp6eO0ZrKM",
 "tt": "tt1179904",
 "votes": 276802
 },
@@ -12151,9 +12276,11 @@
 "votes": 1618212
 },
 "w-school-of-rock": {
+"at": "2026-12-23T05:32:20.551019+00:00",
 "imdb": 7.2,
 "rated": 1,
 "tt": "tt0332379",
+"tv": null,
 "votes": 365205
 },
 "w-scooby-doo": {
@@ -13222,9 +13349,19 @@
 "votes": 997662
 },
 "w-squid-game": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Drama"
+],
 "imdb": 7.9,
+"img": "https://image.tmdb.org/t/p/w342/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg",
+"ov": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games. Inside, a tempting prize awaits — with deadly high stakes.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=oqxAJKy0ii4",
 "tt": "tt10919420",
+"tv": 93405,
 "votes": 786714
 },
 "w-star-wars": {
@@ -13798,8 +13935,26 @@
 "votes": 1315082
 },
 "w-terrifier": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"col": 727761,
+"date": "2018-01-25",
+"datekind": "US date",
+"dirs": [
+[
+933176,
+"Damien Leone"
+]
+],
+"genres": [
+"Horror"
+],
 "imdb": 5.5,
+"img": "https://image.tmdb.org/t/p/w342/fjXqhGmaeQpB73WerhrYU6HlyV5.jpg",
+"mins": 84,
+"ov": "A mute maniac named Art the Clown terrorizes two friends on Halloween and everyone else who gets in his way.",
 "rated": 1,
+"tmdb": 420634,
+"trailer": "https://www.youtube.com/watch?v=fN5j1MtGO2Q",
 "tt": "tt4281724",
 "votes": 101491
 },
@@ -14540,9 +14695,19 @@
 "votes": 1537961
 },
 "w-the-falcon-and-the-winter-soldier": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Action & Adventure",
+"Sci-Fi & Fantasy",
+"Drama"
+],
 "imdb": 7.1,
+"img": "https://image.tmdb.org/t/p/w342/6kbAMLteGO8yyewYau6bJ683sw7.jpg",
+"ov": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=ojGHE581lsM",
 "tt": "tt9208876",
+"tv": 88396,
 "votes": 292188
 },
 "w-the-fall-guy": {
@@ -14901,9 +15066,18 @@
 "votes": 737806
 },
 "w-the-haunting-of-hill-house": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Mystery",
+"Drama"
+],
 "imdb": 8.5,
+"img": "https://image.tmdb.org/t/p/w342/nWPZb800NCGiDPNGsKCfY0w44Z2.jpg",
+"ov": "Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=E9RP7j6ltHM",
 "tt": "tt6763664",
+"tv": 72844,
 "votes": 343812
 },
 "w-the-hobbit-an-unexpected-journey": {
@@ -16276,9 +16450,17 @@
 "votes": 122311
 },
 "w-the-queen-s-gambit": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Drama"
+],
 "imdb": 8.5,
+"img": "https://image.tmdb.org/t/p/w342/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
+"ov": "In a 1950s orphanage, a young girl reveals an astonishing talent for chess and begins an unlikely journey to stardom while grappling with addiction.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=oZn3qSgmLqI",
 "tt": "tt10048342",
+"tv": 87739,
 "votes": 687821
 },
 "w-the-revenant": {
@@ -17201,9 +17383,18 @@
 "votes": 325699
 },
 "w-tiger-king": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Documentary",
+"Crime"
+],
 "imdb": 7.5,
+"img": "https://image.tmdb.org/t/p/w342/dXQCEjVth8P8L47XIsoRt0oL8Gw.jpg",
+"ov": "A zoo owner spirals out of control amid a cast of eccentric characters in this true murder-for-hire story from the underworld of big cat breeding.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=acTdxsoa428",
 "tt": "tt11823076",
+"tv": 100698,
 "votes": 92126
 },
 "w-top-gun-maverick": {
@@ -17858,9 +18049,19 @@
 "votes": 43658
 },
 "w-wandavision": {
+"at": "2026-12-23T05:32:20.551019+00:00",
+"genres": [
+"Sci-Fi & Fantasy",
+"Mystery",
+"Drama"
+],
 "imdb": 7.9,
+"img": "https://image.tmdb.org/t/p/w342/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+"ov": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
 "rated": 1,
+"trailer": "https://www.youtube.com/watch?v=UBhlqe2OTt4",
 "tt": "tt9140560",
+"tv": 85271,
 "votes": 435961
 },
 "w-war-for-the-planet-of-the-apes": {
