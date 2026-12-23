@@ -1,5 +1,7 @@
 {
 "_basics": "2026-12-23",
+"_cat_game": "2026-12-23",
+"_cat_movie": "2026-12-23",
 "_next": "2026-12-23",
 "_nextf": [
 {
@@ -590,6 +592,816 @@
 "why": "Capcom's next game. You gave Onimusha: Way of the Sword 4.5★."
 }
 ],
+"_noticed": {
+"g109582": "",
+"g11181": "",
+"g11296": "",
+"g11806": "",
+"g120387": "",
+"g121395": "",
+"g123772": "",
+"g124209": "",
+"g125623": "",
+"g125632": "",
+"g130365": "",
+"g130806": "",
+"g131436": "",
+"g132621": "",
+"g133655": "",
+"g135596": "",
+"g135993": "",
+"g137217": "",
+"g137353": "",
+"g138079": "",
+"g138274": "",
+"g138752": "",
+"g139112": "",
+"g139807": "",
+"g140635": "",
+"g140853": "",
+"g141444": "",
+"g141537": "",
+"g141542": "",
+"g142520": "",
+"g143565": "",
+"g145983": "",
+"g146086": "",
+"g149853": "",
+"g149978": "",
+"g15097": "",
+"g151686": "",
+"g152240": "",
+"g152268": "",
+"g152446": "",
+"g152476": "",
+"g15263": "",
+"g153913": "",
+"g154791": "",
+"g15694": "",
+"g161940": "",
+"g165229": "",
+"g165432": "",
+"g165460": "",
+"g176885": "",
+"g177709": "",
+"g178101": "",
+"g178773": "",
+"g182290": "",
+"g18285": "",
+"g185244": "",
+"g185245": "",
+"g186613": "",
+"g188543": "",
+"g190905": "",
+"g19128": "",
+"g1936": "",
+"g194616": "",
+"g194662": "",
+"g194855": "",
+"g196761": "",
+"g196771": "",
+"g197814": "",
+"g198239": "",
+"g209643": "",
+"g211470": "",
+"g211912": "",
+"g213557": "",
+"g214419": "",
+"g215773": "",
+"g21598": "",
+"g216315": "",
+"g216319": "",
+"g216321": "",
+"g216609": "",
+"g217024": "",
+"g217819": "",
+"g218209": "",
+"g218272": "",
+"g218843": "",
+"g218961": "",
+"g220205": "",
+"g222843": "",
+"g224415": "",
+"g225525": "",
+"g22789": "",
+"g22790": "",
+"g228527": "",
+"g229035": "",
+"g230050": "",
+"g231860": "",
+"g235901": "",
+"g235973": "",
+"g236321": "",
+"g236489": "",
+"g236575": "",
+"g236661": "",
+"g24048": "",
+"g243239": "",
+"g244256": "",
+"g244993": "",
+"g246417": "",
+"g247998": "",
+"g249701": "",
+"g250957": "",
+"g251059": "",
+"g25205": "",
+"g252347": "",
+"g252349": "",
+"g252503": "",
+"g252793": "",
+"g252840": "",
+"g252852": "",
+"g252856": "",
+"g255092": "",
+"g255093": "",
+"g25560": "",
+"g25621": "",
+"g259874": "",
+"g260303": "",
+"g260389": "",
+"g261148": "",
+"g26163": "",
+"g26200": "",
+"g26238": "",
+"g262712": "",
+"g262905": "",
+"g263189": "",
+"g263816": "",
+"g265806": "",
+"g266732": "",
+"g268212": "",
+"g269682": "",
+"g270548": "",
+"g272351": "",
+"g272981": "",
+"g275169": "",
+"g278604": "",
+"g278790": "",
+"g279370": "",
+"g279613": "",
+"g279615": "",
+"g279621": "",
+"g279625": "",
+"g279633": "",
+"g279637": "",
+"g279640": "",
+"g279646": "",
+"g279647": "",
+"g279649": "",
+"g279650": "",
+"g279655": "",
+"g28029": "",
+"g282913": "",
+"g283354": "",
+"g285050": "",
+"g285768": "",
+"g286178": "",
+"g286659": "",
+"g287671": "",
+"g288169": "",
+"g288321": "",
+"g288867": "",
+"g289155": "",
+"g289694": "",
+"g289706": "",
+"g290961": "",
+"g291446": "",
+"g293733": "",
+"g294493": "",
+"g295737": "",
+"g296835": "",
+"g298846": "",
+"g301298": "",
+"g3021": "",
+"g302324": "",
+"g302983": "",
+"g303003": "",
+"g303741": "",
+"g303809": "",
+"g305015": "",
+"g305024": "",
+"g305031": "",
+"g305039": "",
+"g305069": "",
+"g305170": "",
+"g305181": "",
+"g305550": "",
+"g306413": "",
+"g306442": "",
+"g306919": "",
+"g307220": "",
+"g307263": "",
+"g307368": "",
+"g307541": "",
+"g308029": "",
+"g312274": "",
+"g313764": "",
+"g314241": "",
+"g314420": "",
+"g314428": "",
+"g314553": "",
+"g314731": "",
+"g315582": "",
+"g316012": "",
+"g316461": "",
+"g317124": "",
+"g317820": "",
+"g317864": "",
+"g318503": "",
+"g319082": "",
+"g319345": "",
+"g321054": "",
+"g321319": "",
+"g322025": "",
+"g322131": "",
+"g322459": "",
+"g322703": "",
+"g322835": "",
+"g323164": "",
+"g323536": "",
+"g323955": "",
+"g324579": "",
+"g324911": "",
+"g3250": "",
+"g325277": "",
+"g325587": "",
+"g325593": "",
+"g325596": "",
+"g325598": "",
+"g325599": "",
+"g325600": "",
+"g325603": "",
+"g325604": "",
+"g325610": "",
+"g325611": "",
+"g325717": "",
+"g326862": "",
+"g327646": "",
+"g328104": "",
+"g328849": "",
+"g329296": "",
+"g330566": "",
+"g331212": "",
+"g333893": "",
+"g335432": "",
+"g335658": "",
+"g335684": "",
+"g335686": "",
+"g336164": "",
+"g336522": "",
+"g336891": "",
+"g338088": "",
+"g338104": "",
+"g339224": "",
+"g339234": "",
+"g339608": "",
+"g339609": "",
+"g339619": "",
+"g34024": "",
+"g340274": "",
+"g341422": "",
+"g341980": "",
+"g342228": "",
+"g343376": "",
+"g343697": "",
+"g344218": "",
+"g344655": "",
+"g344699": "",
+"g345174": "",
+"g346122": "",
+"g347117": "",
+"g347120": "",
+"g347557": "",
+"g347635": "",
+"g347638": "",
+"g347639": "",
+"g347640": "",
+"g347645": "",
+"g347648": "",
+"g347662": "",
+"g347663": "",
+"g347666": "",
+"g347841": "",
+"g347869": "",
+"g348199": "",
+"g348205": "",
+"g348231": "",
+"g348268": "",
+"g348298": "",
+"g348300": "",
+"g348311": "",
+"g350213": "",
+"g350503": "",
+"g354222": "",
+"g354859": "",
+"g354865": "",
+"g357446": "",
+"g357521": "",
+"g358396": "",
+"g358770": "",
+"g359222": "",
+"g360968": "",
+"g361053": "",
+"g361102": "",
+"g361814": "",
+"g361830": "",
+"g361838": "",
+"g361840": "",
+"g361861": "",
+"g361884": "",
+"g361889": "",
+"g361900": "",
+"g362040": "",
+"g362042": "",
+"g362097": "",
+"g362117": "",
+"g364158": "",
+"g364175": "",
+"g367776": "",
+"g369843": "",
+"g369856": "",
+"g369997": "",
+"g370008": "",
+"g370112": "",
+"g370711": "",
+"g370723": "",
+"g371703": "",
+"g372154": "",
+"g372660": "",
+"g375111": "",
+"g375479": "",
+"g375511": "",
+"g375514": "",
+"g375635": "",
+"g375637": "",
+"g375872": "",
+"g375948": "",
+"g377235": "",
+"g377555": "",
+"g377988": "",
+"g378102": "",
+"g378225": "",
+"g378230": "",
+"g378231": "",
+"g378233": "",
+"g378268": "",
+"g379126": "",
+"g380383": "",
+"g380406": "",
+"g380410": "",
+"g380417": "",
+"g380440": "",
+"g380454": "",
+"g380943": "",
+"g380956": "",
+"g381177": "",
+"g381202": "",
+"g381203": "",
+"g381205": "",
+"g381208": "",
+"g381211": "",
+"g381215": "",
+"g381216": "",
+"g381217": "",
+"g381218": "",
+"g381219": "",
+"g381227": "",
+"g381234": "",
+"g381236": "",
+"g381245": "",
+"g381249": "",
+"g384342": "",
+"g385696": "",
+"g386968": "",
+"g387145": "",
+"g387656": "",
+"g388116": "",
+"g388249": "",
+"g388608": "",
+"g389419": "",
+"g389421": "",
+"g389426": "",
+"g389431": "",
+"g389432": "",
+"g389436": "",
+"g389438": "",
+"g389441": "",
+"g393104": "",
+"g393105": "",
+"g394664": "",
+"g394666": "",
+"g394680": "",
+"g396020": "",
+"g396023": "",
+"g396026": "",
+"g396030": "",
+"g397804": "",
+"g397809": "",
+"g397822": "",
+"g397836": "",
+"g398225": "",
+"g399232": "",
+"g401496": "",
+"g402516": "",
+"g403353": "",
+"g403803": "",
+"g403807": "",
+"g403816": "",
+"g403852": "",
+"g403885": "",
+"g403990": "",
+"g404045": "",
+"g404048": "",
+"g404058": "",
+"g404063": "",
+"g404455": "",
+"g404675": "",
+"g404676": "",
+"g404685": "",
+"g404690": "",
+"g404692": "",
+"g404694": "",
+"g404696": "",
+"g404701": "",
+"g404712": "",
+"g404741": "",
+"g404919": "",
+"g405068": "",
+"g405070": "",
+"g405072": "",
+"g405079": "",
+"g405080": "",
+"g405088": "",
+"g405090": "",
+"g405117": "",
+"g405145": "",
+"g405146": "",
+"g405150": "",
+"g405157": "",
+"g405164": "",
+"g405450": "",
+"g405945": "",
+"g408719": "",
+"g414355": "",
+"g414929": "",
+"g414942": "",
+"g414949": "",
+"g414957": "",
+"g414959": "",
+"g414961": "",
+"g414966": "",
+"g414967": "",
+"g414975": "",
+"g414980": "",
+"g414985": "",
+"g414990": "",
+"g414994": "",
+"g415003": "",
+"g415155": "",
+"g415176": "",
+"g416019": "",
+"g416101": "",
+"g417186": "",
+"g417642": "",
+"g417647": "",
+"g422247": "",
+"g434434": "",
+"g434436": "",
+"g434443": "",
+"g434447": "",
+"g434449": "",
+"g434455": "",
+"g434460": "",
+"g434465": "",
+"g434466": "",
+"g434472": "",
+"g434478": "",
+"g434479": "",
+"g434481": "",
+"g434491": "",
+"g434494": "",
+"g51523": "",
+"g5624": "",
+"g5627": "",
+"g57349": "",
+"g61985": "",
+"g6341": "",
+"g67195": "",
+"g7522": "",
+"g7608": "",
+"g7611": "",
+"g76877": "",
+"g76883": "",
+"g77080": "",
+"g81249": "",
+"g82393": "",
+"g82636": "",
+"g90012": "",
+"g92550": "",
+"g96406": "",
+"g9679": "",
+"g9687": "",
+"m1000834": "",
+"m1000843": "",
+"m1003598": "",
+"m1012137": "",
+"m1024604": "",
+"m1029639": "",
+"m1076902": "",
+"m1090869": "",
+"m1091227": "",
+"m1113623": "",
+"m1120556": "",
+"m1122220": "",
+"m1124006": "",
+"m1138528": "",
+"m1147572": "",
+"m1150369": "",
+"m1156621": "",
+"m1177369": "",
+"m1206628": "",
+"m1214368": "",
+"m1215281": "",
+"m1221973": "",
+"m1231322": "",
+"m1234054": "",
+"m1255832": "",
+"m1266643": "",
+"m1268053": "",
+"m1280095": "",
+"m1284375": "",
+"m1286030": "",
+"m1288115": "",
+"m1288211": "",
+"m1288438": "",
+"m1290000": "",
+"m1290379": "",
+"m1293690": "",
+"m1297467": "",
+"m1306322": "",
+"m1306500": "",
+"m1318314": "",
+"m1321428": "",
+"m1321883": "",
+"m1324923": "",
+"m1327821": "",
+"m1340208": "",
+"m1372443": "",
+"m1375187": "",
+"m1378736": "",
+"m1378746": "",
+"m1378760": "",
+"m1382782": "",
+"m1383500": "",
+"m1384758": "",
+"m1386618": "",
+"m1389210": "",
+"m1397972": "",
+"m1401586": "",
+"m1403836": "",
+"m1404588": "",
+"m1407480": "",
+"m1417668": "",
+"m1419019": "",
+"m1421903": "",
+"m1423577": "",
+"m1425472": "",
+"m1425859": "",
+"m1429574": "",
+"m1429769": "",
+"m1433027": "",
+"m1439881": "",
+"m1440157": "",
+"m1440769": "",
+"m1442761": "",
+"m1450980": "",
+"m1451238": "",
+"m1454106": "",
+"m1458319": "",
+"m1458914": "",
+"m1461519": "",
+"m1466228": "",
+"m1466230": "",
+"m1467853": "",
+"m1470039": "",
+"m1473664": "",
+"m1477319": "",
+"m1478243": "",
+"m1478348": "",
+"m1479852": "",
+"m1480503": "",
+"m1485292": "",
+"m1487395": "",
+"m1492198": "",
+"m1494621": "",
+"m1495141": "",
+"m1497464": "",
+"m1502062": "",
+"m1504630": "",
+"m1504729": "",
+"m1505506": "",
+"m1506509": "",
+"m1510574": "",
+"m1511780": "",
+"m1512010": "",
+"m1514328": "",
+"m1517333": "",
+"m1518403": "",
+"m1519647": "",
+"m1520592": "",
+"m1522183": "",
+"m1523135": "",
+"m1523140": "",
+"m1525648": "",
+"m1533611": "",
+"m1533741": "",
+"m1534061": "",
+"m1534550": "",
+"m1536163": "",
+"m1539642": "",
+"m1540936": "",
+"m1543467": "",
+"m1544033": "",
+"m1544162": "",
+"m1544948": "",
+"m1547851": "",
+"m1548004": "",
+"m1549037": "",
+"m1551110": "",
+"m1554353": "",
+"m1559269": "",
+"m1559978": "",
+"m1566945": "",
+"m1569292": "",
+"m1569625": "",
+"m1570733": "",
+"m1571460": "",
+"m1572025": "",
+"m1573054": "",
+"m1574840": "",
+"m1577659": "",
+"m1579408": "",
+"m1579433": "",
+"m1584324": "",
+"m1592452": "",
+"m1596174": "",
+"m1599073": "",
+"m1600653": "",
+"m1601898": "",
+"m1603413": "",
+"m1606196": "",
+"m1610093": "",
+"m1611116": "",
+"m1615938": "",
+"m1619315": "",
+"m1619903": "",
+"m1620846": "",
+"m1621673": "",
+"m1625205": "",
+"m1625330": "",
+"m1625334": "",
+"m1627840": "",
+"m1632147": "",
+"m1632665": "",
+"m1633794": "",
+"m1634124": "",
+"m1634572": "",
+"m1642283": "",
+"m1644213": "",
+"m1645468": "",
+"m1646450": "",
+"m1649649": "",
+"m1649659": "",
+"m1650037": "",
+"m1652333": "",
+"m1652778": "",
+"m1653818": "",
+"m1654025": "",
+"m1655553": "",
+"m1657317": "",
+"m1657503": "",
+"m1659444": "",
+"m1661922": "",
+"m1662406": "",
+"m1663823": "",
+"m1664241": "",
+"m1671441": "",
+"m1673868": "",
+"m1675753": "",
+"m1675781": "",
+"m1676026": "",
+"m1677076": "",
+"m1677744": "",
+"m1678548": "",
+"m1691999": "",
+"m1694714": "",
+"m1695893": "",
+"m1700881": "",
+"m1701407": "",
+"m1705955": "",
+"m1709589": "",
+"m1710881": "",
+"m1711861": "",
+"m1712303": "",
+"m1713187": "",
+"m1713765": "",
+"m1718699": "",
+"m1727230": "",
+"m1727503": "",
+"m1727549": "",
+"m1731453": "",
+"m1734087": "",
+"m1735172": "",
+"m1735284": "",
+"m1736095": "",
+"m1736474": "",
+"m1736959": "",
+"m1738010": "",
+"m1738296": "",
+"m1740088": "",
+"m1745101": "",
+"m1747193": "",
+"m1747423": "",
+"m1749570": "",
+"m1752217": "",
+"m1755624": "",
+"m1757079": "",
+"m1758837": "",
+"m1758841": "",
+"m1762643": "",
+"m1762653": "",
+"m1764964": "",
+"m1767404": "",
+"m1770836": "",
+"m1772119": "",
+"m1772708": "",
+"m1775636": "",
+"m1776551": "",
+"m1779102": "",
+"m1783023": "",
+"m1783530": "",
+"m1789548": "",
+"m1792017": "",
+"m1797335": "",
+"m1802866": "",
+"m1803165": "",
+"m1804909": "",
+"m1805281": "",
+"m1805774": "",
+"m1807240": "",
+"m1810453": "",
+"m1817330": "",
+"m1820088": "",
+"m1820746": "",
+"m1820774": "",
+"m1821822": "",
+"m1821892": "",
+"m1823802": "",
+"m1824966": "",
+"m1825680": "",
+"m1826533": "",
+"m1828176": "",
+"m1828261": "",
+"m1839723": "",
+"m1839725": "",
+"m1839734": "",
+"m1839796": "",
+"m1844992": "",
+"m1847501": "",
+"m1847695": "",
+"m1847717": "",
+"m1847724": "",
+"m1858633": "",
+"m1859879": "",
+"m1866931": "",
+"m1870103": "",
+"m1872567": "",
+"m1873045": "",
+"m1873055": "",
+"m1874411": "",
+"m1874718": "",
+"m1878357": "",
+"m216527": "",
+"m393209": "",
+"m421892": "",
+"m458896": "",
+"m532652": "",
+"m536097": "",
+"m599015": "",
+"m615121": "",
+"m621304": "",
+"m645708": "",
+"m676670": "",
+"m701244": "",
+"m727389": "",
+"m755679": "",
+"m806704": "",
+"m911916": "",
+"m920708": "",
+"m953295": ""
+},
+"_noticed_g": 1,
+"_noticed_m": 1,
 "_ratings": "2026-12-23",
 "_rec": "v2 2026-12-23 44 1096 0",
 "_recf": [
@@ -1274,6 +2086,407 @@
 "st": "",
 "t": "Ys VIII: Lacrimosa of Dana",
 "y": "2016"
+}
+],
+"_soon": "v2 2026-12-23 44 1096 0",
+"_soonf": [
+{
+"id": "r-m-1372443",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1372443,
+"st": "",
+"t": "Mr. Irrelevant",
+"why": "You often love drama",
+"y": "2026"
+},
+{
+"id": "r-m-1378746",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1378746,
+"st": "",
+"t": "The Night of Broken Glass",
+"why": "You often love history and thriller",
+"y": "2027"
+},
+{
+"id": "r-m-1735284",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1735284,
+"st": "",
+"t": "Lion Queen",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1870103",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1870103,
+"st": "",
+"t": "Transfervindue",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1655553",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1655553,
+"st": "",
+"t": "Snow Eight",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1523135",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1523135,
+"st": "",
+"t": "The Chaperones",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1470039",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1470039,
+"st": "",
+"t": "Cookery School Schwarz",
+"why": "You often love drama",
+"y": "2026"
+},
+{
+"id": "r-m-458896",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 458896,
+"st": "",
+"t": "The Nightingale",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-532652",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 532652,
+"st": "",
+"t": "The Resurrection of the Christ: Part One",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1642283",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1642283,
+"st": "",
+"t": "Philosophy of the Porch",
+"why": "You often love drama",
+"y": "2026"
+},
+{
+"id": "r-m-1522183",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1522183,
+"st": "",
+"t": "I Rarely Wake Up Dreaming",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1700881",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1700881,
+"st": "",
+"t": "The Ballad from Wednesday to Thursday",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1731453",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1731453,
+"st": "",
+"t": "Fencing Teacher",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1407480",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1407480,
+"st": "",
+"t": "Hidden Hills",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1029639",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1029639,
+"st": "",
+"t": "Billy Knight",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1691999",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1691999,
+"st": "",
+"t": "National Theatre at Home: Electra/Persona (Version 1)",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1772708",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1772708,
+"st": "",
+"t": "The Child",
+"why": "You often love drama",
+"y": "2027"
+},
+{
+"id": "r-m-1487395",
+"k": "movie",
+"new": false,
+"r": 0,
+"ref": 1487395,
+"st": "",
+"t": "The Chosen Crucifixion",
+"why": "You often love drama",
+"y": "2027"
+}
+],
+"_soong": [
+{
+"id": "r-g-165432",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 165432,
+"st": "",
+"t": "Spine",
+"why": "Similar to Pragmata and 007 First Light",
+"y": ""
+},
+{
+"id": "r-g-354865",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 354865,
+"st": "",
+"t": "Godforge",
+"why": "You often love role-playing",
+"y": ""
+},
+{
+"id": "r-g-252840",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 252840,
+"st": "",
+"t": "Clockwork Revolution",
+"why": "You often love role-playing",
+"y": ""
+},
+{
+"id": "r-g-279621",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 279621,
+"st": "",
+"t": "Exodus",
+"why": "You often love role-playing and adventure",
+"y": ""
+},
+{
+"id": "r-g-370112",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 370112,
+"st": "",
+"t": "PUBG: Black Budget",
+"why": "You often love shooter",
+"y": ""
+},
+{
+"id": "r-g-348199",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 348199,
+"st": "",
+"t": "Mudang: Two Hearts",
+"why": "Similar to 007 First Light",
+"y": ""
+},
+{
+"id": "r-g-142520",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 142520,
+"st": "",
+"t": "Ill",
+"why": "You often love shooter and adventure",
+"y": ""
+},
+{
+"id": "r-g-1936",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 1936,
+"st": "",
+"t": "Beyond Good & Evil 2",
+"why": "You often love adventure",
+"y": ""
+},
+{
+"id": "r-g-381205",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 381205,
+"st": "",
+"t": "No Law",
+"why": "You often love role-playing and shooter",
+"y": ""
+},
+{
+"id": "r-g-28029",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 28029,
+"st": "",
+"t": "Half-Life 3",
+"why": "You often love shooter",
+"y": ""
+},
+{
+"id": "r-g-216315",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 216315,
+"st": "",
+"t": "Marvel 1943: Rise of Hydra",
+"why": "You often love adventure",
+"y": ""
+},
+{
+"id": "r-g-350503",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 350503,
+"st": "",
+"t": "Blood Message",
+"why": "You often love adventure",
+"y": ""
+},
+{
+"id": "r-g-404690",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 404690,
+"st": "",
+"t": "Gundam Rogue Orbit",
+"why": "Similar to Pragmata",
+"y": ""
+},
+{
+"id": "r-g-389419",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 389419,
+"st": "",
+"t": "Kena: Scars of Kosmora",
+"why": "You often love role-playing and adventure",
+"y": ""
+},
+{
+"id": "r-g-9687",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 9687,
+"st": "",
+"t": "Little Devil Inside",
+"why": "You often love role-playing and adventure",
+"y": ""
+},
+{
+"id": "r-g-325593",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 325593,
+"st": "",
+"t": "Gen Atlas",
+"why": "You often love adventure",
+"y": ""
+},
+{
+"id": "r-g-279655",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 279655,
+"st": "",
+"t": "Light No Fire",
+"why": "You often love role-playing",
+"y": ""
+},
+{
+"id": "r-g-218272",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 218272,
+"st": "",
+"t": "Marvel's Iron Man",
+"why": "Similar to Pragmata",
+"y": ""
 }
 ],
 "g--hack-z-e-r-o-": {
@@ -13661,6 +14874,27 @@
 "trailer": "https://www.youtube.com/watch?v=YS8n-pZQWWc",
 "url": "https://www.igdb.com/games/avowed"
 },
+"r-g-142520": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+31188,
+"CLOUT Games"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"igdb": 142520,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xio.jpg",
+"ov": "Unleash your survival instincts. Step into the sinister town, face a growing horror and uncover the unsettling truth behind the town's descent into madness. Are you ready to confront your deepest fears?",
+"trailer": "https://www.youtube.com/watch?v=FVZuF5WkVG0",
+"url": "https://www.igdb.com/games/ill"
+},
 "r-g-15": {
 "at": "2026-12-23T06:45:49.029339+00:00",
 "cols": [
@@ -13748,6 +14982,28 @@
 "ov": "The Penitent One awakens as Blasphemous 2 joins him once again in an endless struggle against The Miracle. Dive into a perilous new world filled with mysteries and secrets to discover, and tear your way through monstrous foes that stand between you and your quest to end the cycle one and for all.",
 "trailer": "https://www.youtube.com/watch?v=sXAajmfuUeo",
 "url": "https://www.igdb.com/games/blasphemous-ii"
+},
+"r-g-165432": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+13469,
+"Nekki"
+]
+],
+"genres": [
+"Shooter",
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"igdb": 165432,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrsi.jpg",
+"ov": "Experience Gun Fu like never before with SPINE, an immersive and highly cinematic action game set in a cyberpunk world. Explore the realistic vision of a near-future with a rebellious street artist Redline and her sentient combat implant, Spine, as they challenge a totalitarian AI regime in search of Redline’s captured brother. Participate in epic gunfights against charismatic opponents, while performing spectacular ",
+"trailer": "https://www.youtube.com/watch?v=RSdsHVTLu_A",
+"url": "https://www.igdb.com/games/spine"
 },
 "r-g-17001": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -13879,6 +15135,31 @@
 "trailer": "https://www.youtube.com/watch?v=KUVwqbhEEGE",
 "url": "https://www.igdb.com/games/dragon-age-inquisition"
 },
+"r-g-1936": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [
+[
+361,
+"Beyond Good & Evil"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+702,
+"Ubisoft Montpellier"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 1936,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2pjv.jpg",
+"ov": "Beyond Good & Evil 2 marks the return of one of Ubisoftís most beloved games. The prequel will transport players into a profoundly multicultural world, capturing the spirit of the original with unforgettable characters, grandiose decors and intense dramas that play out across a vast universe. Players will rise from lowly pirate to legendary captain at the helm of massive star-faring vessels, adventuring alongside cre",
+"trailer": "https://www.youtube.com/watch?v=iJ-Vyz7eiLA",
+"url": "https://www.igdb.com/games/beyond-good-evil-2"
+},
 "r-g-194821": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [],
@@ -13903,6 +15184,67 @@
 "ov": "Nine Sols is a hand-drawn 2D action-platformer set in a science fiction world influenced by Asian fantasy and Taoist imagery. The game follows a vengeful protagonist on a quest to defeat the nine Sols, the rulers of a ruined realm once inhabited by an ancient alien civilization. Gameplay focuses on exploration, story progression, and combat built around timed deflection mechanics.",
 "trailer": "https://www.youtube.com/watch?v=luKV9hpDvw8",
 "url": "https://www.igdb.com/games/nine-sols"
+},
+"r-g-209643": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": "2024-11-07",
+"datekind": "PC",
+"devs": [
+[
+17,
+"Digital Extremes"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 209643,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6dw.jpg",
+"ov": "This free-to-play open world adventure heavily influenced by themes of nature, restoration, and exploration.\n\nSoulframe will deliver its own independent and uniquely immersive experience led by the creative and imaginative minds behind Warframe.",
+"trailer": "https://www.youtube.com/watch?v=7O95JgXgqbQ",
+"url": "https://www.igdb.com/games/soulframe"
+},
+"r-g-216315": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+65029,
+"Skydance New Media"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 216315,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1rh.jpg",
+"ov": "This narrative-driven ensemble game stars Captain America Steve Rogers, Black Panther Azzuri (T'Challa's grandfather), U.S. soldier and member of the Howling Commandos Gabriel Jones, and leader of the fledgling Wakandan Spy Network, Nanali.\n\nAll four characters will be playable at different parts of the story. According to Skydance, players can look forward to \"intuitive controls and exhilarating second-to-second gam",
+"trailer": "https://www.youtube.com/watch?v=XXHuJ2QY0JQ",
+"url": "https://www.igdb.com/games/marvel-1943-rise-of-hydra--1"
+},
+"r-g-218272": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+12478,
+"Motive Studios"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 218272,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codugj.jpg",
+"ov": "Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man. Soar around the globe in the world's most advanced technology and engage in pulse-pounding combat as the legendary Super Hero.",
+"trailer": "https://www.youtube.com/watch?v=2UO3eWl7dUA",
+"url": "https://www.igdb.com/games/marvels-iron-man"
 },
 "r-g-2240": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -13984,6 +15326,26 @@
 "ov": "Tunic is an action adventure about a tiny fox in a big world. Explore the wilderness, discover spooky ruins, and fight terrible creatures from long ago.",
 "trailer": "https://www.youtube.com/watch?v=nIZLXzX0YSo",
 "url": "https://www.igdb.com/games/tunic"
+},
+"r-g-252840": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+393,
+"inXile Entertainment"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 252840,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwq.jpg",
+"ov": "Clockwork Revolution is a time-bending steampunk first-person RPG. After stumbling across an incredible invention that allows you to travel into the past, you discover the city you call home—the vibrant steam-powered metropolis of Avalon—has been carefully crafted through the alteration of historical events. By traveling back to key moments, your interactions and choices will have a butterfly effect on the deep, narr",
+"trailer": "https://www.youtube.com/watch?v=DDFuhaYxeMU",
+"url": "https://www.igdb.com/games/clockwork-revolution"
 },
 "r-g-2591": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14093,6 +15455,88 @@
 "trailer": "https://www.youtube.com/watch?v=YlL5F3O1MAQ",
 "url": "https://www.igdb.com/games/a-plague-tale-innocence"
 },
+"r-g-278790": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": "2023-12-15",
+"datekind": "Android, iOS, PC",
+"devs": [
+[
+51232,
+"KAP Games"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure",
+"Indie"
+],
+"igdb": 278790,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7fwn.jpg",
+"ov": "Find fortune, foes, and friends for life in Captain & Company: the ultimate swashbuckling adventure game. Set sail with friends into epic naval battles with massive multiplayer crews, and pillage your way to becoming the wealthiest pirates on the high seas.",
+"trailer": "https://www.youtube.com/watch?v=okhPjlt6QFk",
+"url": "https://www.igdb.com/games/captain-and-company--1"
+},
+"r-g-279621": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": "2027-04-07",
+"datekind": "PC, PS5, Series X|S",
+"devs": [
+[
+51428,
+"Archetype Entertainment"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 279621,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaott.jpg",
+"ov": "Step forward into Exodus — a cinematic, single-player action RPG set in a new, far-future sci-fi universe. Rise from salvager to Traveler, discover new worlds ravaged by the effects of time, and search for the key to humanity’s survival across the most dangerous reaches of space.",
+"trailer": "https://www.youtube.com/watch?v=iX0eEZvCJcg",
+"url": "https://www.igdb.com/games/exodus--5"
+},
+"r-g-279655": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+1641,
+"Hello Games"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 279655,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h94.jpg",
+"ov": "A game about adventure, building, survival and exploration together. Set on a fantasy planet the size of Earth.",
+"trailer": "https://www.youtube.com/watch?v=EurwCUKajdc",
+"url": "https://www.igdb.com/games/light-no-fire"
+},
+"r-g-28029": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+56,
+"Valve"
+]
+],
+"genres": [
+"Shooter"
+],
+"igdb": 28029,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1t0u.jpg",
+"ov": "The long awaited final part of the Half-Life saga.",
+"url": "https://www.igdb.com/games/half-life-3"
+},
 "r-g-3025": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -14122,6 +15566,127 @@
 "ov": "Middle-earth: Shadow of Mordor is a open world third-person action role-playing video game developed by Monolith Productions and published by Warner Bros. Interactive Entertainment, which takes place in the world of J.R.R. Tolkien's Legendarium.\n\nThe game takes place in the 60-year gap between the events of Tolkien's The Hobbit and The Lord of The Rings. It is a story of revenge, slaughter, and mystery set entirely i",
 "trailer": "https://www.youtube.com/watch?v=0oyQkIbifRg",
 "url": "https://www.igdb.com/games/middle-earth-shadow-of-mordor"
+},
+"r-g-322131": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": "2024-11-15",
+"datekind": "PC",
+"devs": [
+[
+59640,
+"Kai Cenat"
+]
+],
+"genres": [
+"Puzzle"
+],
+"igdb": 322131,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91h2.jpg",
+"ov": "The AMP mansion has never been crazier in Escaping Agent! Agent00 has lost his precious hats, and he’s gone off the rails. Your mission? Collect them all while avoiding a very angry—and very determined—Agent. Fail, and you’ll be in for quite the surprise. Succeed and you’ll save the day by bringing Agent back to his senses!",
+"url": "https://www.igdb.com/games/escaping-agent"
+},
+"r-g-325593": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+13071,
+"genDESIGN"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 325593,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mh.jpg",
+"ov": "This planet… is still alive.\nWithout knowing why, you awaken on an abandoned planet.\n\nBefore you lies a vast, silent world. Colossal structures stretch over endless plains, deserted facilities, and an ever-changing sea. The remnants of some grand design litter the planet’s surface.",
+"trailer": "https://www.youtube.com/watch?v=qBnYtK1stCk",
+"url": "https://www.igdb.com/games/gen-atlas"
+},
+"r-g-347869": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": "2026-04-22",
+"datekind": "PC, PS5, Series X|S",
+"devs": [
+[
+13310,
+"Owlcat Games"
+]
+],
+"genres": [
+"Shooter",
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 347869,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
+"ov": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time, trying to hold your crew together and keep the ship up and running. Your choices will shape your story.",
+"trailer": "https://www.youtube.com/watch?v=pIQifuOTTe8",
+"url": "https://www.igdb.com/games/the-expanse-osiris-reborn"
+},
+"r-g-348199": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+53877,
+"EVR Studio"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"igdb": 348199,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xzl.jpg",
+"ov": "MUDANG: Two Hearts is a narrative-driven, third-person action adventure that blends tactical stealth, visceral combat, and cinematic storytelling set on a politically volatile Korean peninsula.",
+"url": "https://www.igdb.com/games/mudang-two-hearts"
+},
+"r-g-350503": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+22935,
+"24 Entertainment"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 350503,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa0oc.jpg",
+"ov": "Blood Message is a narrative-driven, linear action-adventure single-player game based on the true historical event of \"Dunhuang's Uprising\".\n\nSet in the late Tang Dynasty in 848 AD, players take on the role of Dunhuang, a messager who embarks on a perilous eastward journey to deliver a message that holds the fate of his homeland.\n\nAlongside his son, they must survive relentless enemy sieges and a treacherous three-th",
+"trailer": "https://www.youtube.com/watch?v=n6IwsMWTVGI",
+"url": "https://www.igdb.com/games/blood-message"
+},
+"r-g-354865": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+65451,
+"Fateless"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 354865,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4is.jpg",
+"ov": "Godforge is a cinematic hero collector RPG where myths and legends clash in a battle for divine power. Collect over 250 legendary heroes inspired by gods, warriors, and monsters from across the world. Build your squad, forge powerful gear, and unleash game-changing abilities in strategic turn-based combat. Born from a thriving community of millions, Godforge is the ultimate test of skill, synergy, and mythic might.",
+"trailer": "https://www.youtube.com/watch?v=_4ETfU0ppR8",
+"url": "https://www.igdb.com/games/godforge"
 },
 "r-g-36926": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14182,6 +15747,48 @@
 "trailer": "https://www.youtube.com/watch?v=S7VvKGlVZu8",
 "url": "https://www.igdb.com/games/dead-space"
 },
+"r-g-370112": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+13579,
+"PUBG Corp"
+]
+],
+"genres": [
+"Shooter"
+],
+"igdb": 370112,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavdk.jpg",
+"ov": "PUBG: Black Budget is an extraction shooter built around tension, survival, and the unknown. Join a classified operation and uncover the secrets of a mysterious island trapped in a time loop.",
+"trailer": "https://www.youtube.com/watch?v=Qj7x7iBAax4",
+"url": "https://www.igdb.com/games/pubg-black-budget--1"
+},
+"r-g-381205": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+25396,
+"Neon Giant"
+]
+],
+"genres": [
+"Shooter",
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 381205,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrjj.jpg",
+"ov": "Welcome to Port Desire, a city that doesn't belong to anyone, but where everyone wants a piece. You’re Grey Harker, an ex-military attempting to live a quiet life after near fatal injuries in the field. All you want now is peace - but in a city of no laws, what you want isn’t always what you get.",
+"trailer": "https://www.youtube.com/watch?v=uD6kFXZlX00",
+"url": "https://www.igdb.com/games/no-law"
+},
 "r-g-382": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -14209,6 +15816,58 @@
 "ov": "Metal Gear Solid: Peace Walker is an action-adventure stealth video game and is the third action-based Metal Gear title made specifically for the PSP. The gameplay consists of two primary modes: Mission and Mother Base. Mission are the actual action sequences of the game where the player must infiltrate an enemy territory or fight a boss, whereas Mother Base is an army management. Some changes have been made to the s",
 "trailer": "https://www.youtube.com/watch?v=0chmJjO8xT4",
 "url": "https://www.igdb.com/games/metal-gear-solid-peace-walker"
+},
+"r-g-389419": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [
+[
+13643,
+"Kena"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+26293,
+"Ember Lab"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 389419,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobny5.jpg",
+"ov": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
+"trailer": "https://www.youtube.com/watch?v=12EQpTwn4lY",
+"url": "https://www.igdb.com/games/kena-scars-of-kosmora"
+},
+"r-g-404690": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [
+[
+3257,
+"Gundam"
+]
+],
+"date": "2027-03-05",
+"datekind": "PC, PS5, Series X|S",
+"devs": [
+[
+22721,
+"Bandai Namco Studios"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"igdb": 404690,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ls.jpg",
+"ov": "Become the pilot you were born to be. Change humanity’s fate in GUNDAM ROGUE ORBIT, a high-mobility action game that delivers a bold new take on Gundam, blending a fast-paced cinematic story with intense, hard-hitting combat in an all-new universe.",
+"trailer": "https://www.youtube.com/watch?v=kJ6YB3tG0xM",
+"url": "https://www.igdb.com/games/gundam-rogue-orbit"
 },
 "r-g-4132": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14457,6 +16116,27 @@
 "trailer": "https://www.youtube.com/watch?v=W86CDz-f7Ro",
 "url": "https://www.igdb.com/games/marvel-vs-capcom-clash-of-super-heroes"
 },
+"r-g-9687": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+19142,
+"Neostream Interactive"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 9687,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2jfa.jpg",
+"ov": "Little Devil Inside is a truly engaging 3D action adventure RPG game where you are thrown into a surreal but somewhat familiar setting with men, creatures and monsters to interact with, learn and hunt – survive and discover the world that exists beyond.",
+"trailer": "https://www.youtube.com/watch?v=Cz29kzKYvQk",
+"url": "https://www.igdb.com/games/little-devil-inside"
+},
 "r-m-1007757": {
 "at": "2026-12-23T06:45:49.029339+00:00",
 "col": null,
@@ -14508,6 +16188,27 @@
 "trailer": "https://www.youtube.com/watch?v=28U4LxdkNWI",
 "tt": "tt1587310",
 "votes": 430861
+},
+"r-m-1029639": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-01-08",
+"datekind": "US date",
+"dirs": [
+[
+3719545,
+"Alec Griffen Roth"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/aiva43A64GM59u2rUYc9HK02NP7.jpg",
+"mins": 90,
+"ov": "After losing his father, Alex discovers a box of unfinished scripts and a handkerchief with the name “Billy Knight” embroidered on it. Consumed with the desire to discover his identity, Alex embarks on a Hollywood adventure to track down this mysterious and reclusive Billy Knight.",
+"tmdb": 1029639,
+"trailer": "https://www.youtube.com/watch?v=u7LPjmId2ZM",
+"tt": "tt22379462"
 },
 "r-m-1119449": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14687,6 +16388,69 @@
 "tt": "tt0796366",
 "votes": 643871
 },
+"r-m-1372443": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2026-12-25",
+"datekind": "US date",
+"dirs": [
+[
+56661,
+"Jonathan Levine"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+"mins": 125,
+"ov": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+"tmdb": 1372443,
+"trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ",
+"tt": "tt30093348"
+},
+"r-m-1378746": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-01-29",
+"datekind": "US date",
+"dirs": [
+[
+15115,
+"Stefan Ruzowitzky"
+]
+],
+"genres": [
+"History",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/fQBxxq4mx5C1tI4wf0Pld8UOOCY.jpg",
+"mins": 95,
+"ov": "Police Lieutenant Krützfeld faces a momentous decision on the night of November 9, 1938, in Berlin. Following the assassination of a German attaché in Paris, wrongfully labelled a Jewish terrorist attack by Nazi propaganda, he receives the order to attack the Jewish quarter. As chaos erupts, Krützfeld must choose whether to obey the command or protect the innocent.",
+"tmdb": 1378746,
+"trailer": "https://www.youtube.com/watch?v=RLQXZNscfcY",
+"tt": "tt8382400"
+},
+"r-m-1407480": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-03-03",
+"datekind": "First release date",
+"dirs": [
+[
+1170602,
+"Virgil Vernier"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/wJNHz97mSCs8so3LAiXQAkocDCn.jpg",
+"mins": 0,
+"ov": "The story takes us beneath the surface of Los Angeles by way of three stories. Laura has just started working as a pest control technician, training under Jason. She doesn’t enjoy the job, but she needs it to pay for cosmetology school. Mira is on a bachelorette weekend with her friends. Everyone is doing their best to make it special and fun, but the upcoming marriage is filling Mira with anxiety. Alex, a funeral ho",
+"tmdb": 1407480,
+"tt": null
+},
 "r-m-1439930": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": null,
@@ -14712,6 +16476,88 @@
 "trailer": "https://www.youtube.com/watch?v=oSeqs_xeqv4",
 "tt": "tt36042156",
 "votes": 62121
+},
+"r-m-1470039": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2026-12-24",
+"datekind": "First release date",
+"dirs": [
+[
+6273,
+"Dani Levy"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+"mins": 105,
+"ov": "Munich, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.",
+"tmdb": 1470039,
+"tt": "tt39119853"
+},
+"r-m-1487395": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": 1861096,
+"date": "2027-03-12",
+"datekind": "US date",
+"dirs": [
+[
+78013,
+"Dallas Jenkins"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/heyWwbBS7AArLLSN8Hh3Oitaod7.jpg",
+"mins": 0,
+"ov": "This was always the plan: by sundown, Jesus will be dead. Yet He stays resolute, meeting His loved ones' grief with conviction and His captors' cruelty with forgiveness. Then, at the foot of the cross, friend and foe alike face a moment that will change them forever.",
+"tmdb": 1487395,
+"trailer": "https://www.youtube.com/watch?v=yWpmfOdYNDE",
+"tt": "tt42833482"
+},
+"r-m-1522183": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-02-25",
+"datekind": "First release date",
+"dirs": [
+[
+32399,
+"Isabelle Stever"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/5uQ3m7Qt4rj73ubBylu0lzElbL8.jpg",
+"mins": 100,
+"ov": "The love of Olya and Oleh, a young queer Ukrainian couple, is put to the test when one partner’s gender transition collides with Russia’s full-scale invasion. As war narrows and challenges the boundaries of masculinity and femininity, they struggle to preserve their bond and sense of self. What does it mean to be a man in a country that is fighting for its identity and survival?",
+"tmdb": 1522183,
+"trailer": "https://www.youtube.com/watch?v=S0OB2kv7oRI",
+"tt": "tt27219293"
+},
+"r-m-1523135": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-01-25",
+"datekind": "First release date",
+"dirs": [
+[
+2355854,
+"India Donaldson"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/cerSsamrPF0rlyu835sjCMddd5s.jpg",
+"mins": 112,
+"ov": "Two wildly unqualified chaperones are tasked with escorting a troubled teen across the country over the holidays.",
+"tmdb": 1523135,
+"tt": "tt37898908"
 },
 "r-m-15370": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14790,6 +16636,148 @@
 "tt": "tt0081398",
 "votes": 417470
 },
+"r-m-1642283": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2026-12-24",
+"datekind": "First release date",
+"dirs": [
+[
+1302396,
+"Affandi Abdul Rachman"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/mKBIwr6I4BP8vye3pklxwKBWu4J.jpg",
+"mins": 112,
+"ov": "A dedicated young woman serving as her family's primary financial provider finds her matrimonial aspirations permanently derailed when she uncovers a debilitating secret: their ancestral home was pawned by her late father to finance her eldest brother's opulent wedding.",
+"tmdb": 1642283,
+"trailer": "https://www.youtube.com/watch?v=NSEh5W0Y4ek",
+"tt": "tt40194341"
+},
+"r-m-1655553": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-01-21",
+"datekind": "First release date",
+"dirs": [
+[
+3584915,
+"Vitaly Dudka"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/cGTUGUlhRw11WhoDqc1nnpdaTWO.jpg",
+"mins": 0,
+"ov": "Mark, a 12-year-old sloppy teenager from a rich family, is sent by his mother from Moscow to Kamchatka to live with his harsh father, Kai, after another scandalous offense. Far from his usual life, the Internet and school friends, the boy finds himself in the world of dog sled racing. Working with animals — the snow eight charming husky dogs — becomes a real challenge for him. Gradually, Mark finds friends — Anya and",
+"tmdb": 1655553,
+"tt": "tt41254282"
+},
+"r-m-1691999": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-01-05",
+"datekind": "First release date",
+"dirs": [
+[
+1369361,
+"Benedict Andrews"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/w7L0Wfc5hptGmarPKwZdGbQmHJh.jpg",
+"mins": 125,
+"ov": "Electra: A daughter consumed by grief and rage, clinging to the idea of justice as her world comes apart. Persona: During a performance of Electra, an actress suddenly falls silent. What follows is a rupture: two women drawn into an intense, unsettling encounter where speech breaks down and the boundaries between self and role give way.",
+"tmdb": 1691999,
+"tt": "tt42747499"
+},
+"r-m-1700881": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-02-24",
+"datekind": "First release date",
+"dirs": [
+[
+3488155,
+"Christoph Otto"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/84XOE0B6KWuYiEDZ11QeMl6CGB2.jpg",
+"mins": 79,
+"ov": "During the course of a single night, various people cross paths in the pubs, bars, and hookah lounges of Cologne. The issues that all of Germany is talking about are put on the table: the patriarchy, the Middle East conflict, rising rents, and whether Jesus would still buy everyone drinks today. Political convictions are stiffened by alcohol, and old wounds are reopened.",
+"tmdb": 1700881,
+"tt": "tt43548253"
+},
+"r-m-1731453": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-04-22",
+"datekind": "First release date",
+"dirs": [
+[
+1674671,
+"Anton Maslov"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/cS7pjXVTDBQInx5OHJ4jltxKWTH.jpg",
+"mins": 0,
+"ov": "Eight years after her defeat in an Olympic final, sabre fencer Marina Yakovleva decides to return to elite-level sport, aiming to win the World Championship and prove that her story is not yet over. She begins training under Adarov—a legendary coach who has since been all but forgotten—who unexpectedly brings her long-time rival, Olympic champion Karina Grigoryan, back onto the national team. Under the guidance of th",
+"tmdb": 1731453,
+"tt": null
+},
+"r-m-1735284": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-02-04",
+"datekind": "First release date",
+"dirs": [
+[
+259989,
+"Khomkrit Treewimol"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/dAM0IyckLbzXL8EyIK6bhxBgfRG.jpg",
+"mins": 120,
+"ov": "After her father's passing, Xin inherits his struggling lion dance company. Blending her contemporary eye for design with the fierce spirit of heritage, Xin reimagines what a lion dance troupe can be – proving that true strength and leadership are not dictated only by traditional rules.",
+"tmdb": 1735284,
+"tt": null
+},
+"r-m-1772708": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-02-04",
+"datekind": "First release date",
+"dirs": [
+[
+2571730,
+"Linda Olte"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/4R4cCFQNZIf9liL4yJLF77xEnq5.jpg",
+"mins": 105,
+"ov": "Thirty-seven-year-old Zane and Kaspars seem to have it all – love, careers, a home, and shared hobbies. Still, for a decade, they have been unable to have a child. After trying fertility clinics, diets, churches, and healers, Kaspars is slowly coming to terms with the idea that life can be fulfilling even without children. Meanwhile, Zane cannot accept the thought of not becoming a mother and is ready to go to any le",
+"tmdb": 1772708,
+"trailer": "https://www.youtube.com/watch?v=sWu8qE9P9t8",
+"tt": "tt49527359"
+},
 "r-m-183011": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": 256287,
@@ -14844,6 +16832,27 @@
 "trailer": "https://www.youtube.com/watch?v=0p0h_YCinMs",
 "tt": "tt0401792",
 "votes": 826822
+},
+"r-m-1870103": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-03-04",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+1335599,
+"Caroline Sascha Cogez"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/bbDE5YuXAFi1Rj0IA0q56cjx4VQ.jpg",
+"mins": 0,
+"ov": "When the young DJ star Lea is diagnosed with incurable cancer, she retreats to the utopian hospice Magnolia, a sanctuary designed to relieve the dying of societal pressure and expectations from their loved ones. Seeking refuge from the pain of losing, Lea shuts out her family and forms a friendship with fellow young patient, Mikkel. But memories of her past keep pulling her back to the life she is trying to leave beh",
+"tmdb": 1870103,
+"trailer": "https://www.youtube.com/watch?v=hya7_-MFiWU",
+"tt": "tt39332403"
 },
 "r-m-228150": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -15061,6 +17070,27 @@
 "tt": "tt6336356",
 "votes": 19888
 },
+"r-m-458896": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": null,
+"date": "2027-03-19",
+"datekind": "US date",
+"dirs": [
+[
+1366450,
+"Michael Morris"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
+"mins": 0,
+"ov": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+"tmdb": 458896,
+"trailer": "https://www.youtube.com/watch?v=gNHr2-JjKRM",
+"tt": "tt4540534"
+},
 "r-m-466420": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": null,
@@ -15164,6 +17194,26 @@
 "trailer": "https://www.youtube.com/watch?v=hy4vAqF9Ko0",
 "tt": "tt2850386",
 "votes": 63999
+},
+"r-m-532652": {
+"at": "2026-12-23T06:59:01.963090+00:00",
+"col": 985311,
+"date": "2027-05-06",
+"datekind": "US date",
+"dirs": [
+[
+2461,
+"Mel Gibson"
+]
+],
+"genres": [
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/qx3QVH1eVqtrdvL1dndXPhCktLq.jpg",
+"mins": 0,
+"ov": "The first part of a two-part sequel to The Passion of the Christ. Plot TBA.",
+"tmdb": 532652,
+"tt": "tt5795232"
 },
 "r-m-539681": {
 "at": "2026-12-23T06:42:54.583040+00:00",
