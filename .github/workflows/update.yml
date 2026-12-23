@@ -1,0 +1,42 @@
+name: Update site
+on:
+  schedule:
+    - cron: '23 * * * *'   # every hour (GitHub may start it late when busy)
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Collect posters, ratings, dates and news
+        run: python3 update.py
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+      - name: Remember what was found
+        run: |
+          git config user.name "site updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site/data.json
+          git diff --cached --quiet || git commit -m "Hourly update"
+          git pull --rebase && git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
