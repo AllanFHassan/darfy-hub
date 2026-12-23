@@ -591,7 +591,7 @@
 }
 ],
 "_ratings": "2026-12-23",
-"_rec": "2026-12-23 44 1096 0",
+"_rec": "v2 2026-12-23 44 1096 0",
 "_recf": [
 {
 "because": [
@@ -607,42 +607,6 @@
 },
 {
 "because": [
-"Gladiator",
-"The Odyssey"
-],
-"id": "r-m-652",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Troy",
-"y": "2004"
-},
-{
-"because": [
-"Schindler's List",
-"Inglourious Basterds"
-],
-"id": "r-m-12900",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Conspiracy",
-"y": "2001"
-},
-{
-"because": [
-"Howl's Moving Castle",
-"Spirited Away"
-],
-"id": "r-m-430447",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Mary and The Witch's Flower",
-"y": "2017"
-},
-{
-"because": [
 "Fight Club",
 "Joker"
 ],
@@ -652,18 +616,6 @@
 "st": "",
 "t": "Sin City",
 "y": "2005"
-},
-{
-"because": [
-"Howl's Moving Castle",
-"Spirited Away"
-],
-"id": "r-m-79707",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Children Who Chase Lost Voices",
-"y": "2011"
 },
 {
 "because": [
@@ -679,25 +631,39 @@
 },
 {
 "because": [
-"Interstellar"
+"Pulp Fiction",
+"Baby Driver"
 ],
-"id": "r-m-13001",
+"id": "r-m-500",
 "k": "movie",
 "r": 0,
 "st": "",
-"t": "Stargate: The Ark of Truth",
-"y": "2008"
+"t": "Reservoir Dogs",
+"y": "1992"
 },
 {
 "because": [
-"Interstellar"
+"Schindler's List",
+"Django Unchained"
 ],
-"id": "r-m-670292",
+"id": "r-m-9361",
 "k": "movie",
 "r": 0,
 "st": "",
-"t": "The Creator",
-"y": "2023"
+"t": "The Last of the Mohicans",
+"y": "1992"
+},
+{
+"because": [
+"Once Upon a Time... in Hollywood",
+"The Grand Budapest Hotel"
+],
+"id": "r-m-290",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Barton Fink",
+"y": "1991"
 },
 {
 "because": [
@@ -723,36 +689,14 @@
 },
 {
 "because": [
-"Schindler's List"
+"Fight Club"
 ],
-"id": "r-m-715931",
+"id": "r-m-1439930",
 "k": "movie",
 "r": 0,
 "st": "",
-"t": "Emancipation",
-"y": "2022"
-},
-{
-"because": [
-"Joker"
-],
-"id": "r-m-801335",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Girl in the Basement",
-"y": "2021"
-},
-{
-"because": [
-"Howl's Moving Castle"
-],
-"id": "r-m-15370",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "The Cat Returns",
-"y": "2002"
+"t": "The Punisher: One Last Kill",
+"y": "2026"
 },
 {
 "because": [
@@ -767,72 +711,6 @@
 },
 {
 "because": [
-"Spider-Man: Across the Spider-Verse"
-],
-"id": "r-m-71689",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Phineas and Ferb the Movie: Across the 2nd Dimension",
-"y": "2011"
-},
-{
-"because": [
-"Spider-Man: Across the Spider-Verse"
-],
-"id": "r-m-556901",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Teen Titans Go! vs. Teen Titans",
-"y": "2019"
-},
-{
-"because": [
-"Howl's Moving Castle"
-],
-"id": "r-m-102651",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Maleficent",
-"y": "2014"
-},
-{
-"because": [
-"Interstellar"
-],
-"id": "r-m-644",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "A.I. Artificial Intelligence",
-"y": "2001"
-},
-{
-"because": [
-"Everything Everywhere All at Once"
-],
-"id": "r-m-6978",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Big Trouble in Little China",
-"y": "1986"
-},
-{
-"because": [
-"Spider-Man: Into the Spider-Verse"
-],
-"id": "r-m-581997",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Batman vs Teenage Mutant Ninja Turtles",
-"y": "2019"
-},
-{
-"because": [
 "Sinners"
 ],
 "id": "r-m-9495",
@@ -841,61 +719,6 @@
 "st": "",
 "t": "The Crow",
 "y": "1994"
-},
-{
-"because": [
-"Fight Club"
-],
-"id": "r-m-1439930",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "The Punisher: One Last Kill",
-"y": "2026"
-},
-{
-"because": [
-"Schindler's List"
-],
-"id": "r-m-9665",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Glory",
-"y": "1989"
-},
-{
-"because": [
-"Everything Everywhere All at Once"
-],
-"id": "r-m-1119449",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Good Luck, Have Fun, Don't Die",
-"y": "2026"
-},
-{
-"because": [
-"Oppenheimer"
-],
-"id": "r-m-466420",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Killers of the Flower Moon",
-"y": "2023"
-},
-{
-"because": [
-"Scott Pilgrim vs. the World"
-],
-"id": "r-m-583083",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "The Kissing Booth 2",
-"y": "2020"
 },
 {
 "because": [
@@ -910,25 +733,201 @@
 },
 {
 "because": [
-"The Dark Knight"
+"Everything Everywhere All at Once"
 ],
-"id": "r-m-242643",
+"id": "r-m-6978",
 "k": "movie",
 "r": 0,
 "st": "",
-"t": "Batman: Assault on Arkham",
+"t": "Big Trouble in Little China",
+"y": "1986"
+},
+{
+"because": [
+"Scott Pilgrim vs. the World"
+],
+"id": "r-m-583083",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "The Kissing Booth 2",
+"y": "2020"
+},
+{
+"because": [
+"Schindler's List"
+],
+"id": "r-m-9665",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Glory",
+"y": "1989"
+},
+{
+"because": [
+"Fight Club"
+],
+"id": "r-m-627",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Trainspotting",
+"y": "1996"
+},
+{
+"because": [
+"Oppenheimer"
+],
+"id": "r-m-466420",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Killers of the Flower Moon",
+"y": "2023"
+},
+{
+"because": [
+"Nope"
+],
+"id": "r-m-1265609",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "War Machine",
+"y": "2026"
+},
+{
+"because": [
+"Marty Supreme"
+],
+"id": "r-m-1578",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Raging Bull",
+"y": "1980"
+},
+{
+"because": [
+"Inglourious Basterds"
+],
+"id": "r-m-228150",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Fury",
 "y": "2014"
 },
 {
 "because": [
-"Spider-Man: Into the Spider-Verse"
+"Fight Club"
 ],
-"id": "r-m-539681",
+"id": "r-m-638",
 "k": "movie",
 "r": 0,
 "st": "",
-"t": "DC League of Super-Pets",
-"y": "2022"
+"t": "Lost Highway",
+"y": "1997"
+},
+{
+"because": [
+"The Batman"
+],
+"id": "r-m-40662",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Batman: Under the Red Hood",
+"y": "2010"
+},
+{
+"because": [
+"Forrest Gump"
+],
+"id": "r-m-840430",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "The Holdovers",
+"y": "2023"
+},
+{
+"because": [
+"Baby Driver"
+],
+"id": "r-m-949",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Heat",
+"y": "1995"
+},
+{
+"because": [
+"Parasite"
+],
+"id": "r-m-37094",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Falling Down",
+"y": "1993"
+},
+{
+"because": [
+"Everything Everywhere All at Once"
+],
+"id": "r-m-618344",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Justice League Dark: Apokolips War",
+"y": "2020"
+},
+{
+"because": [
+"Zootopia"
+],
+"id": "r-m-1007757",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Swapped",
+"y": "2026"
+},
+{
+"because": [
+"Inside Out 2"
+],
+"id": "r-m-529203",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "The Croods: A New Age",
+"y": "2020"
+},
+{
+"because": [
+"Forrest Gump"
+],
+"id": "r-m-2898",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "As Good as It Gets",
+"y": "1997"
+},
+{
+"because": [
+"Gladiator"
+],
+"id": "r-m-348893",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Boyka: Undisputed IV",
+"y": "2016"
 }
 ],
 "_recg": [
@@ -982,18 +981,6 @@
 },
 {
 "because": [
-"The Legend of Zelda: Breath of the Wild",
-"Death Stranding 2: On the Beach"
-],
-"id": "r-g-119388",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "The Legend of Zelda: Tears of the Kingdom",
-"y": "2023"
-},
-{
-"because": [
 "Kingdom Hearts II",
 "Lies of P: Overture"
 ],
@@ -1006,18 +993,6 @@
 },
 {
 "because": [
-"Resident Evil Requiem",
-"Lies of P: Overture"
-],
-"id": "r-g-115060",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Dragon's Dogma II",
-"y": "2024"
-},
-{
-"because": [
 "God of War",
 "Death Stranding 2: On the Beach"
 ],
@@ -1027,28 +1002,6 @@
 "st": "",
 "t": "Horizon Forbidden West",
 "y": "2022"
-},
-{
-"because": [
-"Onimusha: Way of the Sword"
-],
-"id": "r-g-1741",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Mega Man X",
-"y": "1993"
-},
-{
-"because": [
-"Onimusha: Way of the Sword"
-],
-"id": "r-g-6817",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Ghouls 'n Ghosts",
-"y": "1988"
 },
 {
 "because": [
@@ -1073,6 +1026,18 @@
 "st": "",
 "t": "Momodora: Reverie Under the Moonlight",
 "y": "2016"
+},
+{
+"because": [
+"The Legend of Zelda: Ocarina of Time",
+"The Legend of Zelda: Breath of the Wild"
+],
+"id": "r-g-1036",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "The Legend of Zelda: Twilight Princess",
+"y": "2006"
 },
 {
 "because": [
@@ -1124,25 +1089,15 @@
 },
 {
 "because": [
-"The Legend of Zelda: Ocarina of Time"
+"Lies of P: Overture",
+"Onimusha: Way of the Sword"
 ],
-"id": "r-g-1073",
+"id": "r-g-115060",
 "k": "game",
 "r": 0,
 "st": "",
-"t": "Super Mario World 2: Yoshi's Island",
-"y": "1995"
-},
-{
-"because": [
-"Grand Theft Auto VI"
-],
-"id": "r-g-434",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Red Dead Redemption",
-"y": "2010"
+"t": "Dragon's Dogma II",
+"y": "2024"
 },
 {
 "because": [
@@ -1154,17 +1109,6 @@
 "st": "",
 "t": "Divinity: Original Sin II",
 "y": "2017"
-},
-{
-"because": [
-"Onimusha: Way of the Sword"
-],
-"id": "r-g-36926",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Monster Hunter: World",
-"y": "2018"
 },
 {
 "because": [
@@ -1190,50 +1134,6 @@
 },
 {
 "because": [
-"The Legend of Zelda: Ocarina of Time"
-],
-"id": "r-g-2240",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Pikmin 2",
-"y": "2004"
-},
-{
-"because": [
-"Splatoon Raiders"
-],
-"id": "r-g-109462",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Animal Crossing: New Horizons",
-"y": "2020"
-},
-{
-"because": [
-"Resident Evil 4"
-],
-"id": "r-g-4132",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Dino Crisis 2",
-"y": "2000"
-},
-{
-"because": [
-"The Legend of Zelda: Ocarina of Time"
-],
-"id": "r-g-2591",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Star Fox 64",
-"y": "1997"
-},
-{
-"because": [
 "Baldur's Gate III"
 ],
 "id": "r-g-125165",
@@ -1245,36 +1145,135 @@
 },
 {
 "because": [
-"The Legend of Zelda: Ocarina of Time"
+"The Witcher 3: Wild Hunt"
 ],
-"id": "r-g-1089",
+"id": "r-g-478",
 "k": "game",
 "r": 0,
 "st": "",
-"t": "Donkey Kong",
-"y": "1994"
-},
-{
-"because": [
-"Onimusha: Way of the Sword"
-],
-"id": "r-g-8246",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Marvel vs. Capcom: Clash of Super Heroes",
-"y": "1998"
-},
-{
-"because": [
-"Grand Theft Auto VI"
-],
-"id": "r-g-109",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "L.A. Noire",
+"t": "The Witcher 2: Assassins of Kings",
 "y": "2011"
+},
+{
+"because": [
+"Death Stranding 2: On the Beach"
+],
+"id": "r-g-11654",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "P.T.",
+"y": "2014"
+},
+{
+"because": [
+"Persona 5 Royal"
+],
+"id": "r-g-117731",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Persona 5 Strikers",
+"y": "2020"
+},
+{
+"because": [
+"Hollow Knight"
+],
+"id": "r-g-11078",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Shantae: Half-Genie Hero",
+"y": "2016"
+},
+{
+"because": [
+"Hollow Knight"
+],
+"id": "r-g-152071",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Planet of Lana",
+"y": "2023"
+},
+{
+"because": [
+"BioShock"
+],
+"id": "r-g-37",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Dead Space",
+"y": "2008"
+},
+{
+"because": [
+"Sekiro: Shadows Die Twice"
+],
+"id": "r-g-27316",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "A Plague Tale: Innocence",
+"y": "2019"
+},
+{
+"because": [
+"BioShock"
+],
+"id": "r-g-533",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Dishonored",
+"y": "2012"
+},
+{
+"because": [
+"BioShock"
+],
+"id": "r-g-15",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Fallout 3",
+"y": "2008"
+},
+{
+"because": [
+"Bloodborne"
+],
+"id": "r-g-17001",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Ashen",
+"y": "2018"
+},
+{
+"because": [
+"Bloodborne"
+],
+"id": "r-g-7331",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Uncharted 4: A Thief's End",
+"y": "2016"
+},
+{
+"because": [
+"Bloodborne"
+],
+"id": "r-g-27304",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Ys VIII: Lacrimosa of Dana",
+"y": "2016"
 }
 ],
 "g--hack-z-e-r-o-": {
@@ -13178,6 +13177,34 @@
 "trailer": "https://www.youtube.com/watch?v=79sDRvm8yk8",
 "url": "https://www.igdb.com/games/yakuza-like-a-dragon"
 },
+"r-g-1036": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+106,
+"The Legend of Zelda"
+]
+],
+"date": "2006-12-02",
+"datekind": "NGC",
+"devs": [
+[
+1366,
+"Nintendo EAD Software Development Group No.3"
+]
+],
+"genres": [
+"Puzzle",
+"Adventure"
+],
+"hrs": 35,
+"hrs_at": "2026-12-23",
+"igdb": 1036,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3mtv.jpg",
+"ov": "The Legend of Zelda: Twilight Princess is the last Zelda game for GameCube, it was highly anticipated by many members of the gaming community and was regarded as finally fulfilling the dreams of those who wanted a much more realistic and mature game than the ones before. The art is similar to the naturalistic style of Ocarina of Time, rather than the cel-shaded look of The Wind Waker. The main adventure takes place i",
+"trailer": "https://www.youtube.com/watch?v=KqUqxVKd5q0",
+"url": "https://www.igdb.com/games/the-legend-of-zelda-twilight-princess"
+},
 "r-g-1073": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -13303,6 +13330,36 @@
 "trailer": "https://www.youtube.com/watch?v=dEh3MPy4GAU",
 "url": "https://www.igdb.com/games/animal-crossing-new-horizons"
 },
+"r-g-11078": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+1140,
+"Shantae"
+]
+],
+"critics": 81,
+"date": "2016-12-20",
+"datekind": "Vita, PS4, XONE, WiiU, PC",
+"devs": [
+[
+28729,
+"WayForward"
+]
+],
+"genres": [
+"Platform",
+"Adventure",
+"Indie"
+],
+"hrs": 10,
+"hrs_at": "2026-12-23",
+"igdb": 11078,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ymj.jpg",
+"ov": "Shantae embarks on her first full HD adventure! After three highly successful outings with Shantae, Shantae: Risky's Revenge, and Shantae and the Pirate's Curse, Shantae and her friends finally get a full HD console-based sequel! Boasting vivid, detailed high-definition graphics that retain the 2D hand-drawn sprites the series is known for, this newest entry in the Shantae series almost looks like a playable TV show!",
+"trailer": "https://www.youtube.com/watch?v=szhhFGQ3rl0",
+"url": "https://www.igdb.com/games/shantae-half-genie-hero"
+},
 "r-g-112874": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -13360,6 +13417,71 @@
 "ov": "Dragon's Dogma is a single player, narrative driven action-RPG that challenges players to choose their own experience – from the appearance of their Arisen, their vocation, their party, how to approach different situations and more.\n\nOn your journey, you’ll be joined by Pawns, mysterious otherworldly beings, in an adventure so unique you will feel as if accompanied by other players while on your own adventure.\n\nAll o",
 "trailer": "https://www.youtube.com/watch?v=ndLqGPqeQqM",
 "url": "https://www.igdb.com/games/dragons-dogma-ii"
+},
+"r-g-11654": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+63,
+"Silent Hill"
+]
+],
+"date": "2014-08-12",
+"datekind": "PS4",
+"devs": [
+[
+170,
+"Kojima Productions"
+]
+],
+"genres": [
+"Puzzle",
+"Adventure"
+],
+"hrs_at": "2026-12-23",
+"igdb": 11654,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vyw.jpg",
+"ov": "P.T. (Playable Teaser) is a first-person interactive teaser directed by Hideo Kojima and developed by Kojima Productions under the alias of \"7780s Studios\". It is a psychological survival horror that combined simplicity with an anxiety-inducing environment. The player must investigate the gruesome backstory surrounding the house, and solve puzzles to get to the end game where a cut scene will initiate, and reveal the",
+"trailer": "https://www.youtube.com/watch?v=MnMJ0urMz54",
+"url": "https://www.igdb.com/games/pt"
+},
+"r-g-117731": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+552,
+"Persona"
+],
+[
+9216,
+"Persona 5"
+]
+],
+"critics": 81,
+"date": "2021-02-23",
+"datekind": "Switch, PC, PS4",
+"devs": [
+[
+1394,
+"Omega Force"
+],
+[
+9969,
+"P Studio"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"hrs": 60,
+"hrs_at": "2026-12-23",
+"igdb": 117731,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zoq.jpg",
+"ov": "Persona 5 Strikers is a crossover between Koei Tecmo's hack and slash Dynasty Warriors series and Atlus's turn-based role-playing game Persona series. As a result, it features gameplay elements from both, such as the real-time action combat of the former with the turn-based Persona-battling aspect of the latter. The game is set six months after the events of Persona 5, and follows Joker and the rest of the Phantom Th",
+"trailer": "https://www.youtube.com/watch?v=RKEKHvJJ5Mg",
+"url": "https://www.igdb.com/games/persona-5-strikers"
 },
 "r-g-11800": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -13539,6 +13661,64 @@
 "trailer": "https://www.youtube.com/watch?v=YS8n-pZQWWc",
 "url": "https://www.igdb.com/games/avowed"
 },
+"r-g-15": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+3,
+"Fallout"
+]
+],
+"critics": 89,
+"date": "2008-10-31",
+"datekind": "PS3, PC, X360",
+"devs": [
+[
+126,
+"Bethesda Game Studios"
+]
+],
+"genres": [
+"Shooter",
+"Role-playing (RPG)"
+],
+"hrs": 52,
+"hrs_at": "2026-12-23",
+"igdb": 15,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ycw.jpg",
+"ov": "Fallout 3 from the creators of the award-winning Oblivion, featuring one of the most realized game worlds ever created. Create any kind of character you want and explore the open wastes of post-apocalyptic Washington D.C. Every minute is a fight for survival as you encounter Super Mutants, Ghouls, Raiders and other dangers of the Wasteland. Prepare for the future.\n\nThe third game in the Fallout series, Fallout 3 is a",
+"trailer": "https://www.youtube.com/watch?v=H5h-Q5RNzNU",
+"url": "https://www.igdb.com/games/fallout-3"
+},
+"r-g-152071": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+12186,
+"Planet of Lana"
+]
+],
+"date": "2023-05-23",
+"datekind": "XONE, PC, Series X|S",
+"devs": [
+[
+34913,
+"Wishfully"
+]
+],
+"genres": [
+"Platform",
+"Puzzle",
+"Adventure"
+],
+"hrs": 5,
+"hrs_at": "2026-12-23",
+"igdb": 152071,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3910.jpg",
+"ov": "A young girl and her loyal friend embark on a rescue mission through a colorful world full of cold machines and unfamiliar creatures. Planet of Lana is a cinematic puzzle adventure framed by an epic sci-fi saga that stretches across centuries and galaxies.",
+"trailer": "https://www.youtube.com/watch?v=Ft4LDPxxr6E",
+"url": "https://www.igdb.com/games/planet-of-lana"
+},
 "r-g-165390": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -13568,6 +13748,35 @@
 "ov": "The Penitent One awakens as Blasphemous 2 joins him once again in an endless struggle against The Miracle. Dive into a perilous new world filled with mysteries and secrets to discover, and tear your way through monstrous foes that stand between you and your quest to end the cycle one and for all.",
 "trailer": "https://www.youtube.com/watch?v=sXAajmfuUeo",
 "url": "https://www.igdb.com/games/blasphemous-ii"
+},
+"r-g-17001": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+6143,
+"Ashen"
+]
+],
+"critics": 83,
+"date": "2018-12-07",
+"datekind": "PC, XONE",
+"devs": [
+[
+22125,
+"A44"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure",
+"Indie"
+],
+"hrs_at": "2026-12-23",
+"igdb": 17001,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4o0i.jpg",
+"ov": "Set in a sprawling open world, Ashen is a tight, 3rd person, skill-based action RPG about guiding your wanderer through a newly lit world. Fight alongside others, forge friendships and defeat the creatures of shadow determined to cast the world back into darkness.\n\nExplore mysterious dungeons, fight epic bosses and explore diverse regions filled with gorgeous vistas and mythical creatures. Meet characters along the w",
+"trailer": "https://www.youtube.com/watch?v=Sb_hQ1K-CQo",
+"url": "https://www.igdb.com/games/ashen--1"
 },
 "r-g-1741": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -13827,6 +14036,63 @@
 "trailer": "https://www.youtube.com/watch?v=erzgjfU271g",
 "url": "https://www.igdb.com/games/omori"
 },
+"r-g-27304": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+1126,
+"Ys"
+]
+],
+"critics": 85,
+"date": "2017-09-12",
+"datekind": "PS4, Vita",
+"devs": [
+[
+2751,
+"Nihon Falcom"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"hrs": 73,
+"hrs_at": "2026-12-23",
+"igdb": 27304,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co234k.jpg",
+"ov": "Ys returns with a brand new adventure for the first time in 8 years! Adol awakens shipwrecked and stranded on a cursed island. There, he and the other shipwrecked passengers he rescues form a village to challenge fearsome beasts and mysterious ruins on the isolated island.",
+"trailer": "https://www.youtube.com/watch?v=93BjWhCdBZc",
+"url": "https://www.igdb.com/games/ys-viii-lacrimosa-of-dana"
+},
+"r-g-27316": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+7096,
+"A Plague Tale"
+]
+],
+"critics": 81,
+"date": "2019-05-14",
+"datekind": "PC, XONE, PS4",
+"devs": [
+[
+442,
+"Asobo Studio"
+]
+],
+"genres": [
+"Adventure"
+],
+"hrs": 13,
+"hrs_at": "2026-12-23",
+"igdb": 27316,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lat.jpg",
+"ov": "A Plague Tale: Innocence is a third-person action-adventure game set in 14th-century France during the Black Death. Players control Amicia, a young girl protecting her little brother Hugo as they flee the Inquisition and navigate environments overrun by swarms of plague rats. Gameplay combines stealth, puzzle-solving, and light combat, with an emphasis on using fire and light to manage the rat hordes.",
+"trailer": "https://www.youtube.com/watch?v=YlL5F3O1MAQ",
+"url": "https://www.igdb.com/games/a-plague-tale-innocence"
+},
 "r-g-3025": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -13886,6 +14152,35 @@
 "ov": "Welcome to a new world! Take on the role of a hunter and slay ferocious monsters in a living, breathing ecosystem where you can use the landscape and its diverse inhabitants to get the upper hand. Hunt alone or in co-op with up to three other players, and use materials collected from fallen foes to craft new gear and take on even bigger, badder beasts!",
 "trailer": "https://www.youtube.com/watch?v=8nHsMVMRkB0",
 "url": "https://www.igdb.com/games/monster-hunter-world"
+},
+"r-g-37": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+4,
+"Dead Space"
+]
+],
+"critics": 88,
+"date": "2008-10-14",
+"datekind": "PS3, X360",
+"devs": [
+[
+11,
+"EA Redwood Shores"
+]
+],
+"genres": [
+"Shooter",
+"Puzzle"
+],
+"hrs": 20,
+"hrs_at": "2026-12-23",
+"igdb": 37,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g7w.jpg",
+"ov": "Dead Space is a 2008 science fiction survival horror video game developed by EA Redwood Shores (now Visceral Games) for Microsoft Windows, PlayStation 3 and Xbox 360. The game was released on all platforms through October 2008. The game puts the player in control of an engineer named Isaac Clarke, who battles the Necromorphs, reanimated human corpses, aboard an interstellar mining ship, the USG Ishimura.",
+"trailer": "https://www.youtube.com/watch?v=S7VvKGlVZu8",
+"url": "https://www.igdb.com/games/dead-space"
 },
 "r-g-382": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -13981,6 +14276,65 @@
 "trailer": "https://www.youtube.com/watch?v=PD24MkbHQrc",
 "url": "https://www.igdb.com/games/red-dead-redemption"
 },
+"r-g-478": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+62,
+"The Witcher"
+]
+],
+"critics": 86,
+"date": "2012-04-17",
+"datekind": "X360",
+"devs": [
+[
+908,
+"CD Projekt RED"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"hrs": 32,
+"hrs_at": "2026-12-23",
+"igdb": 478,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wy4.jpg",
+"ov": "This third-person dark fantasy Western RPG and sequel to The Witcher (2007), featuring multiple endings and branching narrative paths, follows the travels of Geralt of Rivia, witcher, who, after being falsely accused of regicide, sets out to clear his name and find the real killer, in a time of political turmoil and the brink of war between the imperialistic Nilfgaardian Empire and the Four Kingdoms.",
+"trailer": "https://www.youtube.com/watch?v=wk95gU5vPJg",
+"url": "https://www.igdb.com/games/the-witcher-2-assassins-of-kings"
+},
+"r-g-533": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+1494,
+"Dishonored"
+]
+],
+"critics": 85,
+"date": "2012-10-11",
+"datekind": "PS3, X360, PC",
+"devs": [
+[
+19,
+"Arkane Studios"
+]
+],
+"genres": [
+"Puzzle",
+"Role-playing (RPG)",
+"Adventure"
+],
+"hrs": 16,
+"hrs_at": "2026-12-23",
+"igdb": 533,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgu.jpg",
+"ov": "Dishonored is an immersive first-person action game that casts you as a supernatural assassin driven by revenge. With Dishonored’s flexible combat system, creatively eliminate your targets as you combine the supernatural abilities, weapons and unusual gadgets at your disposal. Pursue your enemies under the cover of darkness or ruthlessly attack them head on with weapons drawn. The outcome of each mission plays out ba",
+"trailer": "https://www.youtube.com/watch?v=TeQDBBi8MdU",
+"url": "https://www.igdb.com/games/dishonored"
+},
 "r-g-6817": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -14011,6 +14365,35 @@
 "ov": "The gameplay for Ghouls 'n Ghosts is similar to that of Ghosts 'n Goblins. The player controls the knight Arthur, who must advance through a series of eerie levels and defeat a number of undead and demonic creatures in his quest to restore the souls stolen by Lucifer (Loki in the English-language Mega Drive and Sega Master System versions), including the soul of his lover, Princess Prin Prin. Along the way, Arthur ca",
 "trailer": "https://www.youtube.com/watch?v=Id2K0XoDqZY",
 "url": "https://www.igdb.com/games/ghouls-n-ghosts"
+},
+"r-g-7331": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"cols": [
+[
+97,
+"Uncharted"
+]
+],
+"critics": 93,
+"date": "2016-05-10",
+"datekind": "PS4",
+"devs": [
+[
+401,
+"Naughty Dog"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"hrs": 17,
+"hrs_at": "2026-12-23",
+"igdb": 7331,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7h.jpg",
+"ov": "Several years after his last adventure, retired fortune hunter, Nathan Drake, is forced back into the world of thieves. With the stakes much more personal, Drake embarks on a globe-trotting journey in pursuit of a historical conspiracy behind a fabled pirate treasure. His greatest adventure will test his physical limits, his resolve, and ultimately what he's willing to sacrifice to save the ones he loves.",
+"trailer": "https://www.youtube.com/watch?v=BcpbnNYh4Fg",
+"url": "https://www.igdb.com/games/uncharted-4-a-thief-s-end"
 },
 "r-g-7444": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14073,6 +14456,32 @@
 "ov": "Marvel vs. Capcom: Clash of Super Heroes is the fifth Marvel Comics-licensed fighting game by Capcom and the third game in the Marvel vs. Capcom series. In contrast to X-Men vs. Street Fighter and Marvel Super Heroes vs. Street Fighter, the game features characters from numerous Capcom franchises such as Mega Man and Strider, rather than just Street Fighter characters. The game takes place within the Marvel comic con",
 "trailer": "https://www.youtube.com/watch?v=W86CDz-f7Ro",
 "url": "https://www.igdb.com/games/marvel-vs-capcom-clash-of-super-heroes"
+},
+"r-m-1007757": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "2026-05-01",
+"datekind": "US date",
+"dirs": [
+[
+121830,
+"Nathan Greno"
+]
+],
+"genres": [
+"Adventure",
+"Animation",
+"Family"
+],
+"imdb": 7.2,
+"img": "https://image.tmdb.org/t/p/w342/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+"mins": 102,
+"ov": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
+"rated": 1,
+"tmdb": 1007757,
+"trailer": "https://www.youtube.com/watch?v=glgmAwRDP8s",
+"tt": "tt29552248",
+"votes": 27381
 },
 "r-m-102651": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14149,7 +14558,33 @@
 "tmdb": 1214931,
 "trailer": "https://www.youtube.com/watch?v=YWlCCVnZ4bo",
 "tt": "tt29567915",
-"votes": 128430
+"votes": 128349
+},
+"r-m-1265609": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 1707178,
+"date": "2026-02-12",
+"datekind": "First release date",
+"dirs": [
+[
+143059,
+"Patrick Hughes"
+]
+],
+"genres": [
+"Action",
+"Science Fiction",
+"Thriller"
+],
+"imdb": 6.3,
+"img": "https://image.tmdb.org/t/p/w342/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
+"mins": 110,
+"ov": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
+"rated": 1,
+"tmdb": 1265609,
+"trailer": "https://www.youtube.com/watch?v=AFuE1LRxm80",
+"tt": "tt15940132",
+"votes": 127866
 },
 "r-m-12900": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14250,7 +14685,7 @@
 "tmdb": 13475,
 "trailer": "https://www.youtube.com/watch?v=iGAHnZ555nI",
 "tt": "tt0796366",
-"votes": 643898
+"votes": 643871
 },
 "r-m-1439930": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14276,7 +14711,7 @@
 "tmdb": 1439930,
 "trailer": "https://www.youtube.com/watch?v=oSeqs_xeqv4",
 "tt": "tt36042156",
-"votes": 62194
+"votes": 62121
 },
 "r-m-15370": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14328,7 +14763,32 @@
 "tmdb": 154,
 "trailer": "https://www.youtube.com/watch?v=vOIYaRb6XpQ",
 "tt": "tt0084726",
-"votes": 137954
+"votes": 137947
+},
+"r-m-1578": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1980-11-14",
+"datekind": "US date",
+"dirs": [
+[
+1032,
+"Martin Scorsese"
+]
+],
+"genres": [
+"Drama",
+"History"
+],
+"imdb": 8.1,
+"img": "https://image.tmdb.org/t/p/w342/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
+"mins": 129,
+"ov": "The life of boxer Jake LaMotta, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
+"rated": 1,
+"tmdb": 1578,
+"trailer": "https://www.youtube.com/watch?v=G5RHRg6zEhY",
+"tt": "tt0081398",
+"votes": 417470
 },
 "r-m-183011": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14354,7 +14814,7 @@
 "tmdb": 183011,
 "trailer": "https://www.youtube.com/watch?v=Q3tochTgPVc",
 "tt": "tt2820466",
-"votes": 67444
+"votes": 67432
 },
 "r-m-187": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14383,7 +14843,33 @@
 "tmdb": 187,
 "trailer": "https://www.youtube.com/watch?v=0p0h_YCinMs",
 "tt": "tt0401792",
-"votes": 826863
+"votes": 826822
+},
+"r-m-228150": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "2014-11-13",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+19769,
+"David Ayer"
+]
+],
+"genres": [
+"War",
+"Drama",
+"Action"
+],
+"imdb": 7.6,
+"img": "https://image.tmdb.org/t/p/w342/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg",
+"mins": 135,
+"ov": "April, 1945. As the Allies make their final push in the European Theater, a battle-hardened army sergeant commands a Sherman tank with a five-man crew on a deadly mission behind enemy lines.",
+"rated": 1,
+"tmdb": 228150,
+"trailer": "https://www.youtube.com/watch?v=09w9MTtZDEM",
+"tt": "tt2713180",
+"votes": 625461
 },
 "r-m-242643": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14414,6 +14900,140 @@
 "trailer": "https://www.youtube.com/watch?v=-6abltUcric",
 "tt": "tt3139086",
 "votes": 40874
+},
+"r-m-2898": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1997-12-19",
+"datekind": "US date",
+"dirs": [
+[
+3388,
+"James L. Brooks"
+]
+],
+"genres": [
+"Drama",
+"Comedy",
+"Romance"
+],
+"imdb": 7.7,
+"img": "https://image.tmdb.org/t/p/w342/xXxuJPNUDZ0vjsAXca0O5p3leVB.jpg",
+"mins": 139,
+"ov": "A misanthropic author, a single mother and waitress, and a gay artist form an unlikely friendship after the artist is assaulted in a robbery.",
+"rated": 1,
+"tmdb": 2898,
+"trailer": "https://www.youtube.com/watch?v=t2d89afgtqg",
+"tt": "tt0119822",
+"votes": 342380
+},
+"r-m-290": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1991-08-01",
+"datekind": "US date",
+"dirs": [
+[
+1223,
+"Joel Coen"
+],
+[
+1224,
+"Ethan Coen"
+]
+],
+"genres": [
+"Comedy",
+"Drama",
+"Thriller"
+],
+"imdb": 7.6,
+"img": "https://image.tmdb.org/t/p/w342/oDkp5iClJ9WKJGtKHz8BydodHC3.jpg",
+"mins": 117,
+"ov": "A renowned New York playwright is enticed to California to write for the movies and discovers the hellish truth of Hollywood.",
+"rated": 1,
+"tmdb": 290,
+"trailer": "https://www.youtube.com/watch?v=yglo5I1znpQ",
+"tt": "tt0101410",
+"votes": 137292
+},
+"r-m-348893": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 117777,
+"date": "2016-08-01",
+"datekind": "First release date",
+"dirs": [
+[
+100234,
+"Todor Chapkanov"
+]
+],
+"genres": [
+"Action",
+"Drama",
+"Thriller"
+],
+"imdb": 6.9,
+"img": "https://image.tmdb.org/t/p/w342/7QGdIJWWTkPhVjpQ0zA6z69khod.jpg",
+"mins": 87,
+"ov": "In the fourth installment of the fighting franchise, Boyka is shooting for the big leagues when an accidental death in the ring makes him question everything he stands for. When he finds out the wife of the man he accidentally killed is in trouble, Boyka offers to fight in a series of impossible battles to free her from a life of servitude.",
+"rated": 1,
+"tmdb": 348893,
+"trailer": "https://www.youtube.com/watch?v=Lo-OXY1iXVU",
+"tt": "tt3344680",
+"votes": 35566
+},
+"r-m-37094": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1993-02-26",
+"datekind": "US date",
+"dirs": [
+[
+5572,
+"Joel Schumacher"
+]
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"imdb": 7.5,
+"img": "https://image.tmdb.org/t/p/w342/7ujqyF96Zg3rfrsh9M0cEF0Yzqj.jpg",
+"mins": 113,
+"ov": "An ordinary man frustrated with the various flaws he sees in society begins to psychotically and violently lash out against them.",
+"rated": 1,
+"tmdb": 37094,
+"trailer": "https://www.youtube.com/watch?v=IBLKb8GSjW4",
+"tt": "tt0106856",
+"votes": 231833
+},
+"r-m-40662": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 1737864,
+"date": "2010-07-27",
+"datekind": "First release date",
+"dirs": [
+[
+124279,
+"Brandon Vietti"
+]
+],
+"genres": [
+"Mystery",
+"Crime",
+"Animation"
+],
+"imdb": 8.0,
+"img": "https://image.tmdb.org/t/p/w342/7lmHqHg1rG9b4U8MjuyQjmJ7Qm0.jpg",
+"mins": 75,
+"ov": "One part vigilante, one part criminal kingpin, Red Hood begins cleaning up Gotham with the efficiency of Batman, but without following the same ethical code.",
+"rated": 1,
+"tmdb": 40662,
+"trailer": "https://www.youtube.com/watch?v=EcFghlzjEak",
+"tt": "tt1569923",
+"votes": 76365
 },
 "r-m-430447": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14465,7 +15085,7 @@
 "tmdb": 466420,
 "trailer": "https://www.youtube.com/watch?v=1oZUCkJEuvo",
 "tt": "tt5537002",
-"votes": 318346
+"votes": 318292
 },
 "r-m-474395": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14493,6 +15113,57 @@
 "tmdb": 474395,
 "trailer": "https://www.youtube.com/watch?v=r9WhJyyTtqo",
 "tt": "tt7424200"
+},
+"r-m-500": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1993-05-17",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+138,
+"Quentin Tarantino"
+]
+],
+"genres": [
+"Crime",
+"Thriller"
+],
+"imdb": 8.2,
+"img": "https://image.tmdb.org/t/p/w342/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg",
+"mins": 99,
+"ov": "A botched robbery indicates a police informant, and the pressure mounts in the aftermath at a warehouse. Crime begets violence as the survivors -- veteran Mr. White, newcomer Mr. Orange, psychopathic parolee Mr. Blonde, bickering weasel Mr. Pink and Nice Guy Eddie -- unravel.",
+"rated": 1,
+"tmdb": 500,
+"trailer": "https://www.youtube.com/watch?v=2KLZ4fSXtgI",
+"tt": "tt0105236",
+"votes": 1190875
+},
+"r-m-529203": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 464577,
+"date": "2020-11-25",
+"datekind": "US date",
+"dirs": [
+[
+1450348,
+"Joel Crawford"
+]
+],
+"genres": [
+"Animation",
+"Family",
+"Adventure"
+],
+"imdb": 6.9,
+"img": "https://image.tmdb.org/t/p/w342/tbVZ3Sq88dZaCANlUcewQuHQOaE.jpg",
+"mins": 95,
+"ov": "Searching for a safer habitat, the prehistoric Crood family discovers an idyllic, walled-in paradise that meets all of its needs. Unfortunately, they must also learn to live with the Bettermans -- a family that's a couple of steps above the Croods on the evolutionary ladder. As tensions between the new neighbors start to rise, a new threat soon propels both clans on an epic adventure that forces them to embrace their",
+"rated": 1,
+"tmdb": 529203,
+"trailer": "https://www.youtube.com/watch?v=hy4vAqF9Ko0",
+"tt": "tt2850386",
+"votes": 63999
 },
 "r-m-539681": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14595,7 +15266,87 @@
 "tmdb": 583083,
 "trailer": "https://www.youtube.com/watch?v=fjVonI2oVeM",
 "tt": "tt9784456",
-"votes": 45809
+"votes": 45801
+},
+"r-m-618344": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 702342,
+"date": "2020-05-05",
+"datekind": "First release date",
+"dirs": [
+[
+1637776,
+"Matt Peters"
+],
+[
+2579481,
+"Christina Sotta"
+]
+],
+"genres": [
+"Animation",
+"Action",
+"Adventure"
+],
+"imdb": 7.7,
+"img": "https://image.tmdb.org/t/p/w342/c01Y4suApJ1Wic2xLmaq1QYcfoZ.jpg",
+"mins": 90,
+"ov": "Earth is decimated after intergalactic tyrant Darkseid has devastated the Justice League in a poorly executed war by the DC Super Heroes. Now the remaining bastions of good – the Justice League, Teen Titans, Suicide Squad and assorted others – must regroup, strategize and take the war to Darkseid in order to save the planet and its surviving inhabitants.",
+"rated": 1,
+"tmdb": 618344,
+"trailer": "https://www.youtube.com/watch?v=tnCkn5xD2jg",
+"tt": "tt11079148",
+"votes": 31052
+},
+"r-m-627": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 424202,
+"date": "1996-06-28",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+2034,
+"Danny Boyle"
+]
+],
+"genres": [
+"Drama",
+"Crime"
+],
+"imdb": 8.1,
+"img": "https://image.tmdb.org/t/p/w342/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
+"mins": 94,
+"ov": "Heroin addict Mark Renton stumbles through bad ideas and sobriety attempts with his unreliable friends --Sick Boy, Begbie, Spud and Tommy. He also has an underage girlfriend, Diane, along for the ride. After cleaning up and moving from Edinburgh to London, Mark finds he can't escape the life he left behind as Begbie and Sick Boy come knocking.",
+"rated": 1,
+"tmdb": 627,
+"trailer": "https://www.youtube.com/watch?v=bKrbNruyFVE",
+"tt": "tt0117951",
+"votes": 779897
+},
+"r-m-638": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1997-06-13",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+5602,
+"David Lynch"
+]
+],
+"genres": [
+"Drama",
+"Thriller",
+"Mystery"
+],
+"imdb": 7.6,
+"img": "https://image.tmdb.org/t/p/w342/5POhfNeFPIi4VUNwCTaK85sh98r.jpg",
+"mins": 134,
+"ov": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
+"rated": 1,
+"tmdb": 638,
+"tt": "tt0116922",
+"votes": 175348
 },
 "r-m-644": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14698,7 +15449,7 @@
 "tmdb": 6978,
 "trailer": "https://www.youtube.com/watch?v=AXsBBqPb5YE",
 "tt": "tt0090728",
-"votes": 171008
+"votes": 170998
 },
 "r-m-715931": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14808,6 +15559,31 @@
 "tt": "tt13269536",
 "votes": 20008
 },
+"r-m-840430": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "2023-11-10",
+"datekind": "US date",
+"dirs": [
+[
+13235,
+"Alexander Payne"
+]
+],
+"genres": [
+"Drama",
+"Comedy"
+],
+"imdb": 7.9,
+"img": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+"mins": 133,
+"ov": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+"rated": 1,
+"tmdb": 840430,
+"trailer": "https://www.youtube.com/watch?v=AhKLpJmHhIg",
+"tt": "tt14849194",
+"votes": 280080
+},
 "r-m-871": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": 1709,
@@ -14832,7 +15608,7 @@
 "tmdb": 871,
 "trailer": "https://www.youtube.com/watch?v=k0-dUM_A-Cg",
 "tt": "tt0063442",
-"votes": 212633
+"votes": 212627
 },
 "r-m-8741": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14858,7 +15634,59 @@
 "tmdb": 8741,
 "trailer": "https://www.youtube.com/watch?v=ejm0XvT3rB8",
 "tt": "tt0120863",
-"votes": 215464
+"votes": 215451
+},
+"r-m-9361": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": null,
+"date": "1992-08-26",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+638,
+"Michael Mann"
+]
+],
+"genres": [
+"History",
+"War",
+"Drama"
+],
+"imdb": 7.6,
+"img": "https://image.tmdb.org/t/p/w342/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg",
+"mins": 112,
+"ov": "In war-torn colonial America, in the midst of a bloody battle between British, the French and Native American allies, the aristocratic daughter of a British Colonel and her party are captured by a group of Huron warriors. Fortunately, a group of three Mohican trappers comes to their rescue.",
+"rated": 1,
+"tmdb": 9361,
+"trailer": "https://www.youtube.com/watch?v=c9TED2yeoRo",
+"tt": "tt0104691",
+"votes": 211717
+},
+"r-m-949": {
+"at": "2026-12-23T06:45:49.029339+00:00",
+"col": 1048282,
+"date": "1996-02-09",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+638,
+"Michael Mann"
+]
+],
+"genres": [
+"Crime",
+"Drama",
+"Action"
+],
+"imdb": 8.3,
+"img": "https://image.tmdb.org/t/p/w342/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+"mins": 170,
+"ov": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+"rated": 1,
+"tmdb": 949,
+"trailer": "https://www.youtube.com/watch?v=14oNcFxiVaQ",
+"tt": "tt0113277",
+"votes": 828927
 },
 "r-m-9495": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14884,7 +15712,7 @@
 "tmdb": 9495,
 "trailer": "https://www.youtube.com/watch?v=Ltzov6nhud0",
 "tt": "tt0109506",
-"votes": 235953
+"votes": 235941
 },
 "r-m-9665": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14910,7 +15738,7 @@
 "tmdb": 9665,
 "trailer": "https://www.youtube.com/watch?v=-OS-OE1EcHI",
 "tt": "tt0097441",
-"votes": 155357
+"votes": 155348
 },
 "s-g-dark-souls-ii-scholar-of-the-first-sin-": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -14967,6 +15795,8 @@
 "Strategy",
 "Adventure"
 ],
+"hrs": 115,
+"hrs_at": "2026-12-23",
 "igdb": 11800,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5v.jpg",
 "ov": "Divinity: Original Sin II is a single- and multiplayer top-down, party-based role-playing game with pen & paper RPG-like levels of freedom. It features turn-based combat, a strong focus on systematic gameplay and a well-grounded narrative.",
@@ -15094,7 +15924,7 @@
 "tmdb": 11531,
 "trailer": "https://www.youtube.com/watch?v=rxANWqgmsFc",
 "tt": "tt0229260",
-"votes": 42755
+"votes": 42747
 },
 "s-m-hotel-transylvania-3-summer-vacation-2018": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15120,7 +15950,7 @@
 "tmdb": 400155,
 "trailer": "https://www.youtube.com/watch?v=Ku52zNnft8k",
 "tt": "tt5220122",
-"votes": 104302
+"votes": 104284
 },
 "s-m-hotel-transylvania-transformania-2022": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15150,7 +15980,7 @@
 "tmdb": 585083,
 "trailer": "https://www.youtube.com/watch?v=6suJohjIvfo",
 "tt": "tt9848626",
-"votes": 50295
+"votes": 50289
 },
 "s-m-ice-age-collision-course-2016": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15176,7 +16006,7 @@
 "tmdb": 278154,
 "trailer": "https://www.youtube.com/watch?v=Ohq6NmKMja8",
 "tt": "tt3416828",
-"votes": 90024
+"votes": 89996
 },
 "s-m-jumanji-1995": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15202,7 +16032,7 @@
 "tmdb": 8844,
 "trailer": "https://www.youtube.com/watch?v=veszTagaXik",
 "tt": "tt0113497",
-"votes": 424475
+"votes": 424362
 },
 "s-m-the-ice-age-adventures-of-buck-wild-2022": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15254,7 +16084,7 @@
 "tmdb": 639933,
 "trailer": "https://www.youtube.com/watch?v=6WrpvCmv0hk",
 "tt": "tt11138512",
-"votes": 311040
+"votes": 310954
 },
 "w-12-years-a-slave": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15279,7 +16109,7 @@
 "tmdb": 76203,
 "trailer": "https://www.youtube.com/watch?v=z02Ie8wKKRg",
 "tt": "tt2024544",
-"votes": 800215
+"votes": 800165
 },
 "w-1917": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15305,7 +16135,7 @@
 "tmdb": 530915,
 "trailer": "https://www.youtube.com/watch?v=gZjQROMAh_s",
 "tt": "tt8579674",
-"votes": 796067
+"votes": 795954
 },
 "w-2-fast-2-furious": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15331,7 +16161,7 @@
 "tmdb": 584,
 "trailer": "https://www.youtube.com/watch?v=fDooSsgINLQ",
 "tt": "tt0322259",
-"votes": 333940
+"votes": 333897
 },
 "w-2001-a-space-odyssey": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15357,7 +16187,7 @@
 "tmdb": 62,
 "trailer": "https://www.youtube.com/watch?v=kR2r-A9H3Kg",
 "tt": "tt0062622",
-"votes": 799962
+"votes": 799892
 },
 "w-21-jump-street": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15387,7 +16217,7 @@
 "tmdb": 64688,
 "trailer": "https://www.youtube.com/watch?v=BjRs18rV1FI",
 "tt": "tt1232829",
-"votes": 661126
+"votes": 661035
 },
 "w-22-jump-street": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15417,7 +16247,7 @@
 "tmdb": 187017,
 "trailer": "https://www.youtube.com/watch?v=qP755JkDxyM",
 "tt": "tt2294449",
-"votes": 450181
+"votes": 450124
 },
 "w-28-years-later": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15443,7 +16273,7 @@
 "tmdb": 1100988,
 "trailer": "https://www.youtube.com/watch?v=IYGG55qwQZQ",
 "tt": "tt10548174",
-"votes": 234750
+"votes": 234689
 },
 "w-28-years-later-part-iii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15487,7 +16317,7 @@
 "tmdb": 1272837,
 "trailer": "https://www.youtube.com/watch?v=rl_DJZCyEH4",
 "tt": "tt32141377",
-"votes": 140075
+"votes": 139975
 },
 "w-300": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -15513,7 +16343,7 @@
 "tmdb": 1271,
 "trailer": "https://www.youtube.com/watch?v=UrIbxk7idYA",
 "tt": "tt0416449",
-"votes": 926775
+"votes": 926706
 },
 "w-300-rise-of-an-empire": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15539,7 +16369,7 @@
 "tmdb": 53182,
 "trailer": "https://www.youtube.com/watch?v=bsoJaQ2gZh4",
 "tt": "tt1253863",
-"votes": 333515
+"votes": 333491
 },
 "w-8-mile": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15564,7 +16394,7 @@
 "tmdb": 65,
 "trailer": "https://www.youtube.com/watch?v=axGVrfwm9L4",
 "tt": "tt0298203",
-"votes": 357944
+"votes": 357916
 },
 "w-a-bug-s-life": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15590,7 +16420,7 @@
 "tmdb": 9487,
 "trailer": "https://www.youtube.com/watch?v=mE35XQFxbeo",
 "tt": "tt0120623",
-"votes": 343983
+"votes": 343958
 },
 "w-a-complete-unknown": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15615,7 +16445,7 @@
 "tmdb": 661539,
 "trailer": "https://www.youtube.com/watch?v=ob4SHtT6cC0",
 "tt": "tt11563598",
-"votes": 125151
+"votes": 125116
 },
 "w-a-minecraft-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15641,7 +16471,7 @@
 "tmdb": 950387,
 "trailer": "https://www.youtube.com/watch?v=aSh_L6bvaCQ",
 "tt": "tt3566834",
-"votes": 172640
+"votes": 172578
 },
 "w-a-nightmare-on-elm-street": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15665,7 +16495,7 @@
 "tmdb": 377,
 "trailer": "https://www.youtube.com/watch?v=CBcVZcornjI",
 "tt": "tt0087800",
-"votes": 300253
+"votes": 300227
 },
 "w-a-quiet-place": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15691,7 +16521,7 @@
 "tmdb": 447332,
 "trailer": "https://www.youtube.com/watch?v=rqEnM25BsNQ",
 "tt": "tt6644200",
-"votes": 677230
+"votes": 677165
 },
 "w-a-quiet-place-day-one": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15717,7 +16547,7 @@
 "tmdb": 762441,
 "trailer": "https://www.youtube.com/watch?v=E-WIb4ATfT8",
 "tt": "tt13433802",
-"votes": 186460
+"votes": 186418
 },
 "w-a-quiet-place-part-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15743,7 +16573,7 @@
 "tmdb": 520763,
 "trailer": "https://www.youtube.com/watch?v=BpdDN9d9Jio",
 "tt": "tt8332922",
-"votes": 333538
+"votes": 333503
 },
 "w-a-silent-voice-the-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15769,7 +16599,7 @@
 "tmdb": 378064,
 "trailer": "https://www.youtube.com/watch?v=TQK9By9qQiw",
 "tt": "tt5323662",
-"votes": 155166
+"votes": 155102
 },
 "w-adolescence": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -15784,7 +16614,7 @@
 "trailer": "https://www.youtube.com/watch?v=Wk5OxqtpBR4",
 "tt": "tt31806037",
 "tv": 249042,
-"votes": 324061
+"votes": 323991
 },
 "w-akira": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15810,7 +16640,7 @@
 "tmdb": 149,
 "trailer": "https://www.youtube.com/watch?v=Jq4ER-P6NCQ",
 "tt": "tt0094625",
-"votes": 235092
+"votes": 235063
 },
 "w-aladdin": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15836,7 +16666,7 @@
 "tmdb": 420817,
 "trailer": "https://www.youtube.com/watch?v=h44kpghglWw",
 "tt": "tt6139732",
-"votes": 322439
+"votes": 322401
 },
 "w-aladdin-1992": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15866,7 +16696,7 @@
 "tmdb": 812,
 "trailer": "https://www.youtube.com/watch?v=XBrfbWtmvWs",
 "tt": "tt0103639",
-"votes": 509085
+"votes": 509050
 },
 "w-alice-in-wonderland": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15896,7 +16726,7 @@
 "tmdb": 12092,
 "trailer": "https://www.youtube.com/watch?v=JY2rHymtNvc",
 "tt": "tt0043274",
-"votes": 170191
+"votes": 170173
 },
 "w-alien": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15921,7 +16751,7 @@
 "tmdb": 348,
 "trailer": "https://www.youtube.com/watch?v=sVwH0hIvV5k",
 "tt": "tt0078748",
-"votes": 1086681
+"votes": 1086588
 },
 "w-alien-romulus": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15946,7 +16776,7 @@
 "tmdb": 945961,
 "trailer": "https://www.youtube.com/watch?v=x0XDEhP4MQs",
 "tt": "tt18412256",
-"votes": 300208
+"votes": 300152
 },
 "w-alvin-and-the-chipmunks": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15972,7 +16802,7 @@
 "tmdb": 6477,
 "trailer": "https://www.youtube.com/watch?v=sc-C8uumMkw",
 "tt": "tt0952640",
-"votes": 108763
+"votes": 108756
 },
 "w-am-lie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -15997,7 +16827,7 @@
 "tmdb": 194,
 "trailer": "https://www.youtube.com/watch?v=555A7T_kmIc",
 "tt": "tt0211915",
-"votes": 852219
+"votes": 852171
 },
 "w-american-pie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16022,7 +16852,7 @@
 "tmdb": 2105,
 "trailer": "https://www.youtube.com/watch?v=YXd7ruWo9Gg",
 "tt": "tt0163651",
-"votes": 476072
+"votes": 476033
 },
 "w-american-psycho": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16048,7 +16878,7 @@
 "tmdb": 1359,
 "trailer": "https://www.youtube.com/watch?v=81mibtQWWBg",
 "tt": "tt0144084",
-"votes": 869117
+"votes": 869003
 },
 "w-american-reunion": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16076,7 +16906,7 @@
 "tmdb": 71552,
 "trailer": "https://www.youtube.com/watch?v=1akixU65dDY",
 "tt": "tt1605630",
-"votes": 236685
+"votes": 236671
 },
 "w-annabelle": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16100,7 +16930,7 @@
 "tmdb": 250546,
 "trailer": "https://www.youtube.com/watch?v=xabuZwG3XyM",
 "tt": "tt3322940",
-"votes": 202073
+"votes": 202053
 },
 "w-anora": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16126,7 +16956,7 @@
 "tmdb": 1064213,
 "trailer": "https://www.youtube.com/watch?v=8m6UrWMl18M",
 "tt": "tt28607951",
-"votes": 318276
+"votes": 318182
 },
 "w-another-round": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16150,7 +16980,7 @@
 "tmdb": 580175,
 "trailer": "https://www.youtube.com/watch?v=xlwAgvn1e5E",
 "tt": "tt10288566",
-"votes": 234251
+"votes": 234213
 },
 "w-ant-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16176,7 +17006,7 @@
 "tmdb": 102899,
 "trailer": "https://www.youtube.com/watch?v=cx3joJnXydc",
 "tt": "tt0478970",
-"votes": 805278
+"votes": 805005
 },
 "w-ant-man-and-the-wasp": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16202,7 +17032,7 @@
 "tmdb": 363088,
 "trailer": "https://www.youtube.com/watch?v=UUkn-enk2RU",
 "tt": "tt5095030",
-"votes": 515550
+"votes": 515303
 },
 "w-ant-man-and-the-wasp-quantumania": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16228,7 +17058,7 @@
 "tmdb": 640146,
 "trailer": "https://www.youtube.com/watch?v=5WfTEZJnv_8",
 "tt": "tt10954600",
-"votes": 287486
+"votes": 287230
 },
 "w-arrival": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16254,7 +17084,7 @@
 "tmdb": 329865,
 "trailer": "https://www.youtube.com/watch?v=7W1m5ER3I1Y",
 "tt": "tt2543164",
-"votes": 891560
+"votes": 891405
 },
 "w-as-above-so-below": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16279,7 +17109,7 @@
 "tmdb": 256274,
 "trailer": "https://www.youtube.com/watch?v=lVGDpcNmZxs",
 "tt": "tt2870612",
-"votes": 136094
+"votes": 136073
 },
 "w-asteroid-city": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16304,7 +17134,7 @@
 "tmdb": 747188,
 "trailer": "https://www.youtube.com/watch?v=9FXCSXuGTF4",
 "tt": "tt14230388",
-"votes": 148626
+"votes": 148601
 },
 "w-avatar": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16330,7 +17160,7 @@
 "tmdb": 19995,
 "trailer": "https://www.youtube.com/watch?v=jm2sNLIPPvA",
 "tt": "tt0499549",
-"votes": 1525370
+"votes": 1525220
 },
 "w-avatar-4": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16402,7 +17232,7 @@
 "tmdb": 980431,
 "trailer": "https://www.youtube.com/watch?v=7b20GRFZBFE",
 "tt": "tt18259538",
-"votes": 35997
+"votes": 35934
 },
 "w-avatar-fire-and-ash": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16428,7 +17258,7 @@
 "tmdb": 83533,
 "trailer": "https://www.youtube.com/watch?v=Ma1x7ikpid8",
 "tt": "tt1757678",
-"votes": 224329
+"votes": 224144
 },
 "w-avatar-the-way-of-water": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16454,7 +17284,7 @@
 "tmdb": 76600,
 "trailer": "https://www.youtube.com/watch?v=o5F8MOz_IDw",
 "tt": "tt1630029",
-"votes": 655164
+"votes": 655049
 },
 "w-avengers-age-of-ultron": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16480,7 +17310,7 @@
 "tmdb": 99861,
 "trailer": "https://www.youtube.com/watch?v=JAUoeqvedMo",
 "tt": "tt2395427",
-"votes": 1039704
+"votes": 1039023
 },
 "w-avengers-doomsday": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16502,7 +17332,7 @@
 "Action",
 "Adventure"
 ],
-"imdb": 6.7,
+"imdb": 6.8,
 "img": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
 "mins": 152,
 "ov": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
@@ -16510,7 +17340,7 @@
 "tmdb": 1003596,
 "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
 "tt": "tt21357150",
-"votes": 201220
+"votes": 184651
 },
 "w-avengers-endgame": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16540,7 +17370,7 @@
 "tmdb": 299534,
 "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
 "tt": "tt4154796",
-"votes": 1525171
+"votes": 1524106
 },
 "w-avengers-infinity-war": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16570,7 +17400,7 @@
 "tmdb": 299536,
 "trailer": "https://www.youtube.com/watch?v=QwievZ1Tx-8",
 "tt": "tt4154756",
-"votes": 1438547
+"votes": 1437514
 },
 "w-avengers-secret-wars": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16622,7 +17452,7 @@
 "tmdb": 339403,
 "trailer": "https://www.youtube.com/watch?v=jGGptGEAo2U",
 "tt": "tt3890160",
-"votes": 702351
+"votes": 702272
 },
 "w-back-to-the-future": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16648,7 +17478,7 @@
 "tmdb": 105,
 "trailer": "https://www.youtube.com/watch?v=ez6WQ7IX72U",
 "tt": "tt0088763",
-"votes": 1493240
+"votes": 1493053
 },
 "w-back-to-the-future-part-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16674,7 +17504,7 @@
 "tmdb": 165,
 "trailer": "https://www.youtube.com/watch?v=MdENmefJRpw",
 "tt": "tt0096874",
-"votes": 635542
+"votes": 635474
 },
 "w-back-to-the-future-part-iii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16700,7 +17530,7 @@
 "tmdb": 196,
 "trailer": "https://www.youtube.com/watch?v=DTdBq1fQOBU",
 "tt": "tt0099088",
-"votes": 530908
+"votes": 530849
 },
 "w-backrooms": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16726,7 +17556,7 @@
 "tmdb": 1083381,
 "trailer": "https://www.youtube.com/watch?v=0HjdiohVOik",
 "tt": "tt26657236",
-"votes": 267946
+"votes": 267455
 },
 "w-bad-boys-for-life": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16756,7 +17586,7 @@
 "tmdb": 38700,
 "trailer": "https://www.youtube.com/watch?v=R228yPrwqTo",
 "tt": "tt1502397",
-"votes": 201347
+"votes": 201329
 },
 "w-bad-boys-ride-or-die": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16786,7 +17616,7 @@
 "tmdb": 573435,
 "trailer": "https://www.youtube.com/watch?v=uWLNl_KQCAU",
 "tt": "tt4919268",
-"votes": 118349
+"votes": 118321
 },
 "w-bad-teacher": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16810,7 +17640,7 @@
 "tmdb": 52449,
 "trailer": "https://www.youtube.com/watch?v=GahC5cVsU6A",
 "tt": "tt1284575",
-"votes": 225957
+"votes": 225947
 },
 "w-ballerina": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16836,7 +17666,7 @@
 "tmdb": 541671,
 "trailer": "https://www.youtube.com/watch?v=b9Rr9ygb-ac",
 "tt": "tt7181546",
-"votes": 168156
+"votes": 168079
 },
 "w-bambi": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16862,7 +17692,7 @@
 "tmdb": 3170,
 "trailer": "https://www.youtube.com/watch?v=-jXX-EYTAis",
 "tt": "tt0034492",
-"votes": 168312
+"votes": 168302
 },
 "w-barbie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16888,7 +17718,7 @@
 "tmdb": 346698,
 "trailer": "https://www.youtube.com/watch?v=Y1IgAEejvqM",
 "tt": "tt1517268",
-"votes": 713813
+"votes": 713713
 },
 "w-batman": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16914,7 +17744,7 @@
 "tmdb": 268,
 "trailer": "https://www.youtube.com/watch?v=ygK7sAavO0c",
 "tt": "tt0096895",
-"votes": 439532
+"votes": 439488
 },
 "w-batman-begins": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16940,7 +17770,7 @@
 "tmdb": 272,
 "trailer": "https://www.youtube.com/watch?v=lirBhHXvDSg",
 "tt": "tt0372784",
-"votes": 1761117
+"votes": 1760860
 },
 "w-batman-returns": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16965,7 +17795,7 @@
 "tmdb": 364,
 "trailer": "https://www.youtube.com/watch?v=TlbtLfWvFbo",
 "tt": "tt0103776",
-"votes": 355911
+"votes": 355866
 },
 "w-baywatch": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -16991,7 +17821,7 @@
 "tmdb": 339846,
 "trailer": "https://www.youtube.com/watch?v=eyKOgnaf0BU",
 "tt": "tt1469304",
-"votes": 223673
+"votes": 223654
 },
 "w-beau-is-afraid": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17017,7 +17847,7 @@
 "tmdb": 798286,
 "trailer": "https://www.youtube.com/watch?v=XrCg9G_OHAA",
 "tt": "tt13521006",
-"votes": 81691
+"votes": 81675
 },
 "w-beauty-and-the-beast": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17047,7 +17877,7 @@
 "tmdb": 10020,
 "trailer": "https://www.youtube.com/watch?v=UUVpyeS_fVw",
 "tt": "tt0101414",
-"votes": 512647
+"votes": 512626
 },
 "w-bee-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17077,7 +17907,7 @@
 "tmdb": 5559,
 "trailer": "https://www.youtube.com/watch?v=z3PtI-ljZAU",
 "tt": "tt0389790",
-"votes": 203015
+"votes": 202989
 },
 "w-beetlejuice-beetlejuice": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17103,7 +17933,7 @@
 "tmdb": 917496,
 "trailer": "https://www.youtube.com/watch?v=xnbAxOEiMis",
 "tt": "tt2049403",
-"votes": 184314
+"votes": 184283
 },
 "w-big-hero-6": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17133,7 +17963,7 @@
 "tmdb": 177572,
 "trailer": "https://www.youtube.com/watch?v=8IdMPpKMdcc",
 "tt": "tt2245084",
-"votes": 566788
+"votes": 566732
 },
 "w-bird-box": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17159,7 +17989,7 @@
 "tmdb": 405774,
 "trailer": "https://www.youtube.com/watch?v=INJ2bPFy108",
 "tt": "tt2737304",
-"votes": 431218
+"votes": 431178
 },
 "w-birds-of-prey": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17184,7 +18014,7 @@
 "tmdb": 495764,
 "trailer": "https://www.youtube.com/watch?v=q2u2raiIlm0",
 "tt": "tt7713068",
-"votes": 288030
+"votes": 288002
 },
 "w-black-panther": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17210,7 +18040,7 @@
 "tmdb": 284054,
 "trailer": "https://www.youtube.com/watch?v=xjDjIWPwcPU",
 "tt": "tt1825683",
-"votes": 938143
+"votes": 937829
 },
 "w-black-panther-wakanda-forever": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17236,7 +18066,7 @@
 "tmdb": 505642,
 "trailer": "https://www.youtube.com/watch?v=_Z3QKkl1WyM",
 "tt": "tt9114286",
-"votes": 412447
+"votes": 412183
 },
 "w-black-phone-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17261,7 +18091,7 @@
 "tmdb": 1197137,
 "trailer": "https://www.youtube.com/watch?v=pWNucAcRoBY",
 "tt": "tt29644189",
-"votes": 74256
+"votes": 74223
 },
 "w-black-swan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17287,7 +18117,7 @@
 "tmdb": 44214,
 "trailer": "https://www.youtube.com/watch?v=2Pxc_5f27Kg",
 "tt": "tt0947798",
-"votes": 904153
+"votes": 904075
 },
 "w-black-widow": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17313,7 +18143,7 @@
 "tmdb": 497698,
 "trailer": "https://www.youtube.com/watch?v=Fp9pNPdNwjI",
 "tt": "tt3480822",
-"votes": 499032
+"votes": 498783
 },
 "w-blade-runner-2049": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17338,7 +18168,7 @@
 "tmdb": 335984,
 "trailer": "https://www.youtube.com/watch?v=geFtxCSz8xI",
 "tt": "tt1856101",
-"votes": 783191
+"votes": 783020
 },
 "w-blair-witch": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17363,7 +18193,7 @@
 "tmdb": 351211,
 "trailer": "https://www.youtube.com/watch?v=tRsYzxjLmm0",
 "tt": "tt1540011",
-"votes": 54876
+"votes": 54864
 },
 "w-bo-burnham-inside": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17386,7 +18216,7 @@
 "rated": 1,
 "tmdb": 823754,
 "tt": "tt14544192",
-"votes": 60691
+"votes": 60686
 },
 "w-bohemian-rhapsody": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17411,7 +18241,7 @@
 "tmdb": 424694,
 "trailer": "https://www.youtube.com/watch?v=27zlBpzdOZg",
 "tt": "tt1727824",
-"votes": 659471
+"votes": 659416
 },
 "w-bolt": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17441,7 +18271,7 @@
 "tmdb": 13053,
 "trailer": "https://www.youtube.com/watch?v=T_yzxWNEOu8",
 "tt": "tt0397892",
-"votes": 253529
+"votes": 253508
 },
 "w-borat-cultural-learnings-of-america-for-make-benefit-gloriou": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17465,7 +18295,7 @@
 "tmdb": 496,
 "trailer": "https://www.youtube.com/watch?v=vlnUa_dNsRQ",
 "tt": "tt0443453",
-"votes": 487333
+"votes": 487291
 },
 "w-borat-subsequent-moviefilm": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17489,7 +18319,7 @@
 "tmdb": 740985,
 "trailer": "https://www.youtube.com/watch?v=0Rsa4U8mqkw",
 "tt": "tt13143964",
-"votes": 168605
+"votes": 168592
 },
 "w-bright": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17515,7 +18345,7 @@
 "tmdb": 400106,
 "trailer": "https://www.youtube.com/watch?v=MUY3GVByRUs",
 "tt": "tt5519340",
-"votes": 212178
+"votes": 212172
 },
 "w-bring-her-back": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17543,7 +18373,7 @@
 "tmdb": 1151031,
 "trailer": "https://www.youtube.com/watch?v=1I15ttCedfY",
 "tt": "tt32246771",
-"votes": 148631
+"votes": 148571
 },
 "w-brokeback-mountain": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17568,7 +18398,7 @@
 "tmdb": 142,
 "trailer": "https://www.youtube.com/watch?v=xZvu-SczR1Y",
 "tt": "tt0388795",
-"votes": 425155
+"votes": 425119
 },
 "w-brother-bear": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17598,7 +18428,7 @@
 "tmdb": 10009,
 "trailer": "https://www.youtube.com/watch?v=_w897MMkjPA",
 "tt": "tt0328880",
-"votes": 140027
+"votes": 140015
 },
 "w-bugonia": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17624,7 +18454,7 @@
 "tmdb": 701387,
 "trailer": "https://www.youtube.com/watch?v=7VBigr-JHB0",
 "tt": "tt12300742",
-"votes": 239698
+"votes": 239563
 },
 "w-bullet-train": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17650,7 +18480,7 @@
 "tmdb": 718930,
 "trailer": "https://www.youtube.com/watch?v=EGeJczJvWns",
 "tt": "tt12593682",
-"votes": 555795
+"votes": 555691
 },
 "w-camp-rock": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17676,7 +18506,7 @@
 "tmdb": 13655,
 "trailer": "https://www.youtube.com/watch?v=UpmE5h_6Jb0",
 "tt": "tt1055366",
-"votes": 42883
+"votes": 42878
 },
 "w-captain-america-brave-new-world": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17702,7 +18532,7 @@
 "tmdb": 822119,
 "trailer": "https://www.youtube.com/watch?v=5PSzFLV-EyQ",
 "tt": "tt14513804",
-"votes": 205110
+"votes": 204780
 },
 "w-captain-america-civil-war": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17732,7 +18562,7 @@
 "tmdb": 271110,
 "trailer": "https://www.youtube.com/watch?v=dKrVegVI0Us",
 "tt": "tt3498820",
-"votes": 964342
+"votes": 963913
 },
 "w-captain-america-the-first-avenger": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17758,7 +18588,7 @@
 "tmdb": 1771,
 "trailer": "https://www.youtube.com/watch?v=W4DlMggBPvc",
 "tt": "tt0458339",
-"votes": 1001256
+"votes": 1000871
 },
 "w-captain-america-the-winter-soldier": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17788,7 +18618,7 @@
 "tmdb": 100402,
 "trailer": "https://www.youtube.com/watch?v=7SlILk2WMTI",
 "tt": "tt1843866",
-"votes": 1002795
+"votes": 1002410
 },
 "w-captain-marvel": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17818,7 +18648,7 @@
 "tmdb": 299537,
 "trailer": "https://www.youtube.com/watch?v=GX33bIOA5aA",
 "tt": "tt4154664",
-"votes": 682490
+"votes": 682255
 },
 "w-cars": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17844,7 +18674,7 @@
 "tmdb": 920,
 "trailer": "https://www.youtube.com/watch?v=XszNWHhpaTc",
 "tt": "tt0317219",
-"votes": 556910
+"votes": 556816
 },
 "w-cars-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17870,7 +18700,7 @@
 "tmdb": 49013,
 "trailer": "https://www.youtube.com/watch?v=lg5hj2c5Nkk",
 "tt": "tt1216475",
-"votes": 268392
+"votes": 268330
 },
 "w-casino-royale": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17896,7 +18726,7 @@
 "tmdb": 36557,
 "trailer": "https://www.youtube.com/watch?v=p7D4U5YsZlM",
 "tt": "tt0381061",
-"votes": 764416
+"votes": 764303
 },
 "w-castle-in-the-sky": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17922,7 +18752,7 @@
 "tmdb": 10515,
 "trailer": "https://www.youtube.com/watch?v=6s_wR3uuWec",
 "tt": "tt0092067",
-"votes": 202473
+"votes": 202449
 },
 "w-catch-me-if-you-can": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17947,7 +18777,7 @@
 "tmdb": 640,
 "trailer": "https://www.youtube.com/watch?v=71rDQ7z4eFg",
 "tt": "tt0264464",
-"votes": 1279889
+"votes": 1279721
 },
 "w-chainsaw-man-the-movie-reze-arc": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17973,7 +18803,7 @@
 "tmdb": 1218925,
 "trailer": "https://www.youtube.com/watch?v=GJ1jrCnm-t8",
 "tt": "tt30472557",
-"votes": 75766
+"votes": 75675
 },
 "w-challengers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -17998,7 +18828,7 @@
 "tmdb": 937287,
 "trailer": "https://www.youtube.com/watch?v=-2N3hmRmwHQ",
 "tt": "tt16426418",
-"votes": 187713
+"votes": 187682
 },
 "w-charlie-and-the-chocolate-factory": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18024,7 +18854,7 @@
 "tmdb": 118,
 "trailer": "https://www.youtube.com/watch?v=p6JAQ2aoXm0",
 "tt": "tt0367594",
-"votes": 584506
+"votes": 584414
 },
 "w-chicken-little": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18050,7 +18880,7 @@
 "tmdb": 9982,
 "trailer": "https://www.youtube.com/watch?v=PPuk2JQgMkU",
 "tt": "tt0371606",
-"votes": 111924
+"votes": 111911
 },
 "w-child-s-play": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18074,7 +18904,7 @@
 "tmdb": 10585,
 "trailer": "https://www.youtube.com/watch?v=sjiyV8mtXiU",
 "tt": "tt0094862",
-"votes": 136839
+"votes": 136823
 },
 "w-cinderella": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18104,7 +18934,7 @@
 "tmdb": 11224,
 "trailer": "https://www.youtube.com/watch?v=rPTMApBFfcI",
 "tt": "tt0042332",
-"votes": 190999
+"votes": 190985
 },
 "w-city-of-god": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18129,7 +18959,7 @@
 "tmdb": 598,
 "trailer": "https://www.youtube.com/watch?v=dcUOO4Itgmw",
 "tt": "tt0317248",
-"votes": 890239
+"votes": 890162
 },
 "w-clayface": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18155,7 +18985,7 @@
 "tmdb": 1400940,
 "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
 "tt": "tt34890576",
-"votes": 88913
+"votes": 87920
 },
 "w-cloudy-with-a-chance-of-meatballs": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18185,7 +19015,7 @@
 "tmdb": 22794,
 "trailer": "https://www.youtube.com/watch?v=BPH0ct2oXBg",
 "tt": "tt0844471",
-"votes": 293019
+"votes": 292992
 },
 "w-cloudy-with-a-chance-of-meatballs-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18215,7 +19045,7 @@
 "tmdb": 109451,
 "trailer": "https://www.youtube.com/watch?v=3QCJTbHU60U",
 "tt": "tt1985966",
-"votes": 128943
+"votes": 128924
 },
 "w-coco": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18241,7 +19071,7 @@
 "tmdb": 354912,
 "trailer": "https://www.youtube.com/watch?v=Rvr68u6k5sI",
 "tt": "tt2380307",
-"votes": 739406
+"votes": 739274
 },
 "w-companion": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18267,7 +19097,7 @@
 "tmdb": 1084199,
 "trailer": "https://www.youtube.com/watch?v=Qr_kX0D3DNA",
 "tt": "tt26584495",
-"votes": 199234
+"votes": 199178
 },
 "w-conclave": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18292,7 +19122,7 @@
 "tmdb": 974576,
 "trailer": "https://www.youtube.com/watch?v=t915aZmyEBg",
 "tt": "tt20215234",
-"votes": 293029
+"votes": 292977
 },
 "w-coraline": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18318,7 +19148,7 @@
 "tmdb": 14836,
 "trailer": "https://www.youtube.com/watch?v=T6iQnnHNF50",
 "tt": "tt0327597",
-"votes": 316333
+"votes": 316272
 },
 "w-coyote-vs-acme": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18344,7 +19174,7 @@
 "tmdb": 1204680,
 "trailer": "https://www.youtube.com/watch?v=kMsiD1Nky5I",
 "tt": "tt1756855",
-"votes": 59220
+"votes": 58840
 },
 "w-creed": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18368,7 +19198,7 @@
 "tmdb": 312221,
 "trailer": "https://www.youtube.com/watch?v=JQ9OhBYjTds",
 "tt": "tt3076658",
-"votes": 343744
+"votes": 343679
 },
 "w-creed-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18392,7 +19222,7 @@
 "tmdb": 480530,
 "trailer": "https://www.youtube.com/watch?v=cPNVNqn4T9I",
 "tt": "tt6343314",
-"votes": 176794
+"votes": 176745
 },
 "w-creed-iii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18416,7 +19246,7 @@
 "tmdb": 677179,
 "trailer": "https://www.youtube.com/watch?v=xTaIZo8OJYE",
 "tt": "tt11145118",
-"votes": 113323
+"votes": 113288
 },
 "w-daddy-s-home-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18440,7 +19270,7 @@
 "tmdb": 419680,
 "trailer": "https://www.youtube.com/watch?v=hTKMUn87SxA",
 "tt": "tt5657846",
-"votes": 95386
+"votes": 95348
 },
 "w-dawn-of-the-planet-of-the-apes": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18466,7 +19296,7 @@
 "tmdb": 119450,
 "trailer": "https://www.youtube.com/watch?v=DpSaTrW4leg",
 "tt": "tt2103281",
-"votes": 518266
+"votes": 518227
 },
 "w-dead-poets-society": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18490,7 +19320,7 @@
 "tmdb": 207,
 "trailer": "https://www.youtube.com/watch?v=l8TYfccpdEU",
 "tt": "tt0097165",
-"votes": 680463
+"votes": 680356
 },
 "w-deadpool": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18516,7 +19346,7 @@
 "tmdb": 293660,
 "trailer": "https://www.youtube.com/watch?v=9vN6DHB6bJc",
 "tt": "tt1431045",
-"votes": 1284085
+"votes": 1283876
 },
 "w-deadpool-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18542,7 +19372,7 @@
 "tmdb": 383498,
 "trailer": "https://www.youtube.com/watch?v=20bpjtCbCz0",
 "tt": "tt5463162",
-"votes": 767725
+"votes": 767547
 },
 "w-deadpool-wolverine": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18568,7 +19398,7 @@
 "tmdb": 533535,
 "trailer": "https://www.youtube.com/watch?v=Idh8n5XuYIA",
 "tt": "tt6263850",
-"votes": 611744
+"votes": 611210
 },
 "w-death-note": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18594,7 +19424,7 @@
 "tmdb": 351460,
 "trailer": "https://www.youtube.com/watch?v=gvxNaSIB_WI",
 "tt": "tt1241317",
-"votes": 98034
+"votes": 98027
 },
 "w-demon-slayer-kimetsu-no-yaiba-infinity-castle": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18620,7 +19450,7 @@
 "tmdb": 1311031,
 "trailer": "https://www.youtube.com/watch?v=EpAlHmuA2YM",
 "tt": "tt32820897",
-"votes": 93134
+"votes": 93054
 },
 "w-demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18646,7 +19476,7 @@
 "tmdb": 635302,
 "trailer": "https://www.youtube.com/watch?v=v30H0qj_b9E",
 "tt": "tt11032374",
-"votes": 104942
+"votes": 104920
 },
 "w-despicable-me": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18676,7 +19506,7 @@
 "tmdb": 20352,
 "trailer": "https://www.youtube.com/watch?v=zzCZ1W_CUoI",
 "tt": "tt1323594",
-"votes": 645295
+"votes": 645240
 },
 "w-despicable-me-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18706,7 +19536,7 @@
 "tmdb": 93456,
 "trailer": "https://www.youtube.com/watch?v=EK3j98PHaGM",
 "tt": "tt1690953",
-"votes": 468802
+"votes": 468757
 },
 "w-despicable-me-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18736,7 +19566,7 @@
 "tmdb": 324852,
 "trailer": "https://www.youtube.com/watch?v=oagwBHoh6Rs",
 "tt": "tt3469046",
-"votes": 188648
+"votes": 188610
 },
 "w-despicable-me-4": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18762,7 +19592,7 @@
 "tmdb": 519182,
 "trailer": "https://www.youtube.com/watch?v=LtNYaH61dXY",
 "tt": "tt7510222",
-"votes": 86674
+"votes": 86642
 },
 "w-diary-of-a-wimpy-kid": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18787,7 +19617,7 @@
 "tmdb": 33217,
 "trailer": "https://www.youtube.com/watch?v=CnzjbsyY4lY",
 "tt": "tt1196141",
-"votes": 70017
+"votes": 69992
 },
 "w-diary-of-a-wimpy-kid-dog-days": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18812,7 +19642,7 @@
 "tmdb": 82650,
 "trailer": "https://www.youtube.com/watch?v=1-ixtBsoq2M",
 "tt": "tt2023453",
-"votes": 36040
+"votes": 36031
 },
 "w-diary-of-a-wimpy-kid-rodrick-rules": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18837,7 +19667,7 @@
 "tmdb": 60307,
 "trailer": "https://www.youtube.com/watch?v=U3gnyS-n7SE",
 "tt": "tt1650043",
-"votes": 45305
+"votes": 45289
 },
 "w-digger": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18863,7 +19693,7 @@
 "tmdb": 1248832,
 "trailer": "https://www.youtube.com/watch?v=job8V254NAE",
 "tt": "tt31450459",
-"votes": 53034
+"votes": 52805
 },
 "w-disclosure-day": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18888,7 +19718,7 @@
 "tmdb": 1275779,
 "trailer": "https://www.youtube.com/watch?v=icDuEHSxE-w",
 "tt": "tt15047880",
-"votes": 196273
+"votes": 195934
 },
 "w-district-9": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18912,7 +19742,7 @@
 "tmdb": 17654,
 "trailer": "https://www.youtube.com/watch?v=_BjWEn5yvmw",
 "tt": "tt1136608",
-"votes": 761710
+"votes": 761659
 },
 "w-django-unchained": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18937,7 +19767,7 @@
 "tmdb": 68718,
 "trailer": "https://www.youtube.com/watch?v=_iH0UBYDI4g",
 "tt": "tt1853728",
-"votes": 1933334
+"votes": 1933100
 },
 "w-doctor-sleep": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18962,7 +19792,7 @@
 "tmdb": 501170,
 "trailer": "https://www.youtube.com/watch?v=6u8ggerDcwg",
 "tt": "tt5606664",
-"votes": 253487
+"votes": 253441
 },
 "w-doctor-strange": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -18988,7 +19818,7 @@
 "tmdb": 284052,
 "trailer": "https://www.youtube.com/watch?v=HSzx-zryEgM",
 "tt": "tt1211837",
-"votes": 910088
+"votes": 909769
 },
 "w-doctor-strange-in-the-multiverse-of-madness": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19014,7 +19844,7 @@
 "tmdb": 453395,
 "trailer": "https://www.youtube.com/watch?v=Rf8LAYJSOL8",
 "tt": "tt9419884",
-"votes": 574245
+"votes": 573875
 },
 "w-don-t-look-up": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19040,7 +19870,7 @@
 "tmdb": 646380,
 "trailer": "https://www.youtube.com/watch?v=RbIxYm3mKzI",
 "tt": "tt11286314",
-"votes": 688851
+"votes": 688770
 },
 "w-drive": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19066,7 +19896,7 @@
 "tmdb": 64690,
 "trailer": "https://www.youtube.com/watch?v=inTc4Q_gEWQ",
 "tt": "tt0780504",
-"votes": 781226
+"votes": 781149
 },
 "w-dumb-and-dumber": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19090,7 +19920,7 @@
 "tmdb": 8467,
 "trailer": "https://www.youtube.com/watch?v=OyJhN2Es7Cw",
 "tt": "tt0109686",
-"votes": 451575
+"votes": 451532
 },
 "w-dumb-and-dumber-to": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19118,7 +19948,7 @@
 "tmdb": 100042,
 "trailer": "https://www.youtube.com/watch?v=dmNddThxi4c",
 "tt": "tt2096672",
-"votes": 156471
+"votes": 156462
 },
 "w-dumbo": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19147,7 +19977,7 @@
 "tmdb": 11360,
 "trailer": "https://www.youtube.com/watch?v=GPY-g86tcS4",
 "tt": "tt0033563",
-"votes": 152897
+"votes": 152891
 },
 "w-dune": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19172,7 +20002,7 @@
 "tmdb": 438631,
 "trailer": "https://www.youtube.com/watch?v=w0HgHet0sxg",
 "tt": "tt1160419",
-"votes": 1125719
+"votes": 1124013
 },
 "w-dune-part-three": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19198,7 +20028,7 @@
 "tmdb": 1170608,
 "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
 "tt": "tt31378509",
-"votes": 83008
+"votes": 73232
 },
 "w-dune-part-two": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19223,7 +20053,7 @@
 "tmdb": 693134,
 "trailer": "https://www.youtube.com/watch?v=U2Qp5pL3ovA",
 "tt": "tt15239678",
-"votes": 829086
+"votes": 827308
 },
 "w-dunkirk": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19249,7 +20079,7 @@
 "tmdb": 374720,
 "trailer": "https://www.youtube.com/watch?v=T7O7BtBnsG4",
 "tt": "tt5013056",
-"votes": 836259
+"votes": 836163
 },
 "w-easy-a": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19273,7 +20103,7 @@
 "tmdb": 37735,
 "trailer": "https://www.youtube.com/watch?v=KNbPnqyvItk",
 "tt": "tt1282140",
-"votes": 450844
+"votes": 450808
 },
 "w-edward-scissorhands": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19299,7 +20129,7 @@
 "tmdb": 162,
 "trailer": "https://www.youtube.com/watch?v=S8bBjpUBbro",
 "tt": "tt0099487",
-"votes": 576321
+"votes": 576236
 },
 "w-el-camino-a-breaking-bad-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19325,7 +20155,7 @@
 "tmdb": 559969,
 "trailer": "https://www.youtube.com/watch?v=rklOejPnD3Y",
 "tt": "tt9243946",
-"votes": 358391
+"votes": 358341
 },
 "w-elemental": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19351,7 +20181,7 @@
 "tmdb": 976573,
 "trailer": "https://www.youtube.com/watch?v=hXzcyx9V0xw",
 "tt": "tt15789038",
-"votes": 172373
+"votes": 172339
 },
 "w-elf": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19377,7 +20207,7 @@
 "tmdb": 10719,
 "trailer": "https://www.youtube.com/watch?v=14o38xfHlXc",
 "tt": "tt0319343",
-"votes": 357767
+"votes": 357407
 },
 "w-elio": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19407,7 +20237,7 @@
 "tmdb": 1022787,
 "trailer": "https://www.youtube.com/watch?v=yH5zbV7eweM",
 "tt": "tt4900148",
-"votes": 50012
+"votes": 49987
 },
 "w-eternal-sunshine-of-the-spotless-mind": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19433,7 +20263,7 @@
 "tmdb": 38,
 "trailer": "https://www.youtube.com/watch?v=c2e-bj6qy8Y",
 "tt": "tt0338013",
-"votes": 1206300
+"votes": 1206193
 },
 "w-eternals": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19459,7 +20289,7 @@
 "tmdb": 524434,
 "trailer": "https://www.youtube.com/watch?v=x_me3xsvDgk",
 "tt": "tt9032400",
-"votes": 444572
+"votes": 444384
 },
 "w-everything-everywhere-all-at-once": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19489,7 +20319,7 @@
 "tmdb": 545611,
 "trailer": "https://www.youtube.com/watch?v=wxN1T1uxQ2g",
 "tt": "tt6710474",
-"votes": 669287
+"votes": 669218
 },
 "w-evil-dead": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19513,7 +20343,7 @@
 "tmdb": 109428,
 "trailer": "https://www.youtube.com/watch?v=ocisB70gHl8",
 "tt": "tt1288558",
-"votes": 222268
+"votes": 222243
 },
 "w-evil-dead-rise": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19538,7 +20368,7 @@
 "tmdb": 713704,
 "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
 "tt": "tt13345606",
-"votes": 182597
+"votes": 182568
 },
 "w-f9": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19564,7 +20394,7 @@
 "tmdb": 385128,
 "trailer": "https://www.youtube.com/watch?v=TfJkFsCn8Zw",
 "tt": "tt5433138",
-"votes": 186541
+"votes": 186506
 },
 "w-fantastic-beasts-and-where-to-find-them": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19589,7 +20419,7 @@
 "tmdb": 259316,
 "trailer": "https://www.youtube.com/watch?v=Vso5o11LuGU",
 "tt": "tt3183660",
-"votes": 549876
+"votes": 549807
 },
 "w-fantastic-four": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19615,7 +20445,7 @@
 "tmdb": 9738,
 "trailer": "https://www.youtube.com/watch?v=QIx2jkXYu34",
 "tt": "tt0120667",
-"votes": 383208
+"votes": 383123
 },
 "w-fantastic-four-rise-of-the-silver-surfer": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19641,7 +20471,7 @@
 "tmdb": 1979,
 "trailer": "https://www.youtube.com/watch?v=7whodtti908",
 "tt": "tt0486576",
-"votes": 306241
+"votes": 306182
 },
 "w-fantastic-mr-fox": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19667,7 +20497,7 @@
 "tmdb": 10315,
 "trailer": "https://www.youtube.com/watch?v=VuIaCvIFWIA",
 "tt": "tt0432283",
-"votes": 315180
+"votes": 315138
 },
 "w-fast-five": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19693,7 +20523,7 @@
 "tmdb": 51497,
 "trailer": "https://www.youtube.com/watch?v=P1UVXvKnCLM",
 "tt": "tt1596343",
-"votes": 441938
+"votes": 441886
 },
 "w-fast-furious": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19719,7 +20549,7 @@
 "tmdb": 13804,
 "trailer": "https://www.youtube.com/watch?v=ne5E7hOQqn0",
 "tt": "tt1013752",
-"votes": 343880
+"votes": 343838
 },
 "w-fast-furious-6": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19745,7 +20575,7 @@
 "tmdb": 82992,
 "trailer": "https://www.youtube.com/watch?v=-1ysq_lKovg",
 "tt": "tt1905041",
-"votes": 447663
+"votes": 447624
 },
 "w-fast-furious-presents-hobbs-shaw": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19771,7 +20601,7 @@
 "tmdb": 384018,
 "trailer": "https://www.youtube.com/watch?v=b736ZM_KfEk",
 "tt": "tt6806448",
-"votes": 264154
+"votes": 264120
 },
 "w-fast-x": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19797,7 +20627,7 @@
 "tmdb": 385687,
 "trailer": "https://www.youtube.com/watch?v=eoOaKN4qCKw",
 "tt": "tt5433140",
-"votes": 152636
+"votes": 152600
 },
 "w-fifty-shades-of-grey": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19823,7 +20653,7 @@
 "tmdb": 216015,
 "trailer": "https://www.youtube.com/watch?v=6FDTMRK7-24",
 "tt": "tt2322441",
-"votes": 361946
+"votes": 361928
 },
 "w-fight-club": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19848,7 +20678,7 @@
 "tmdb": 550,
 "trailer": "https://www.youtube.com/watch?v=dfeUzm6KF4g",
 "tt": "tt0137523",
-"votes": 2695139
+"votes": 2694746
 },
 "w-final-destination-bloodlines": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19877,7 +20707,7 @@
 "tmdb": 574475,
 "trailer": "https://www.youtube.com/watch?v=xitSoRbHJ50",
 "tt": "tt9619824",
-"votes": 177804
+"votes": 177754
 },
 "w-finding-nemo": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19903,7 +20733,7 @@
 "tmdb": 12,
 "trailer": "https://www.youtube.com/watch?v=SPHfeNgogVs",
 "tt": "tt0266543",
-"votes": 1235378
+"votes": 1235259
 },
 "w-five-nights-at-freddy-s": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19928,7 +20758,7 @@
 "tmdb": 507089,
 "trailer": "https://www.youtube.com/watch?v=X4d_v-HyR4o",
 "tt": "tt4589218",
-"votes": 146572
+"votes": 146538
 },
 "w-five-nights-at-freddy-s-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19953,7 +20783,7 @@
 "tmdb": 1228246,
 "trailer": "https://www.youtube.com/watch?v=NQypHE9_Fm4",
 "tt": "tt30274401",
-"votes": 50172
+"votes": 50139
 },
 "w-flow": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -19979,7 +20809,7 @@
 "tmdb": 823219,
 "trailer": "https://www.youtube.com/watch?v=shsVQvHUTxw",
 "tt": "tt4772188",
-"votes": 157352
+"votes": 157306
 },
 "w-forrest-gump": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20005,7 +20835,7 @@
 "tmdb": 13,
 "trailer": "https://www.youtube.com/watch?v=Mj9IA9tTfio",
 "tt": "tt0109830",
-"votes": 2561756
+"votes": 2561477
 },
 "w-frankenstein": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20031,7 +20861,7 @@
 "tmdb": 1062722,
 "trailer": "https://www.youtube.com/watch?v=9WZllcEgWrM",
 "tt": "tt1312221",
-"votes": 352689
+"votes": 352535
 },
 "w-free-guy": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20057,7 +20887,7 @@
 "tmdb": 550988,
 "trailer": "https://www.youtube.com/watch?v=cttnRmcr_ME",
 "tt": "tt6264654",
-"votes": 503883
+"votes": 503795
 },
 "w-friday-the-13th": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20081,7 +20911,7 @@
 "tmdb": 4488,
 "trailer": "https://www.youtube.com/watch?v=8nYuu5jpWVs",
 "tt": "tt0080761",
-"votes": 184603
+"votes": 184588
 },
 "w-frozen": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20111,7 +20941,7 @@
 "tmdb": 109445,
 "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
 "tt": "tt2294629",
-"votes": 726579
+"votes": 726502
 },
 "w-frozen-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20141,7 +20971,7 @@
 "tmdb": 330457,
 "trailer": "https://www.youtube.com/watch?v=vSKlICmmi98",
 "tt": "tt4520988",
-"votes": 226370
+"votes": 226336
 },
 "w-furiosa-a-mad-max-saga": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20167,7 +20997,7 @@
 "tmdb": 786892,
 "trailer": "https://www.youtube.com/watch?v=LYV3001u574",
 "tt": "tt12037194",
-"votes": 333055
+"votes": 332969
 },
 "w-furious-7": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20193,7 +21023,7 @@
 "tmdb": 168259,
 "trailer": "https://www.youtube.com/watch?v=B3Ms2yFvus0",
 "tt": "tt2820852",
-"votes": 448160
+"votes": 448114
 },
 "w-garfield": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20218,7 +21048,7 @@
 "tmdb": 8920,
 "trailer": "https://www.youtube.com/watch?v=5g1SLGRM6qU",
 "tt": "tt0356634",
-"votes": 102800
+"votes": 102791
 },
 "w-get-out": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20244,7 +21074,7 @@
 "tmdb": 419430,
 "trailer": "https://www.youtube.com/watch?v=gsB70ZRY-hI",
 "tt": "tt5052448",
-"votes": 850429
+"votes": 850310
 },
 "w-ghost-in-the-shell": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20270,7 +21100,7 @@
 "tmdb": 9323,
 "trailer": "https://www.youtube.com/watch?v=R1K__7QhLaA",
 "tt": "tt0113568",
-"votes": 179169
+"votes": 179143
 },
 "w-ghost-rider": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20296,7 +21126,7 @@
 "tmdb": 1250,
 "trailer": "https://www.youtube.com/watch?v=nu6R7ypaz5g",
 "tt": "tt0259324",
-"votes": 276862
+"votes": 276816
 },
 "w-ghost-rider-spirit-of-vengeance": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20326,7 +21156,7 @@
 "tmdb": 71676,
 "trailer": "https://www.youtube.com/watch?v=ibZPd9MX0zg",
 "tt": "tt1071875",
-"votes": 137708
+"votes": 137687
 },
 "w-gladiator": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20352,7 +21182,7 @@
 "tmdb": 98,
 "trailer": "https://www.youtube.com/watch?v=P5ieIbInFpg",
 "tt": "tt0172495",
-"votes": 1901198
+"votes": 1901006
 },
 "w-gladiator-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20378,7 +21208,7 @@
 "tmdb": 558449,
 "trailer": "https://www.youtube.com/watch?v=TQwSz88ITAE",
 "tt": "tt9218128",
-"votes": 320023
+"votes": 319952
 },
 "w-glass-onion": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -20404,7 +21234,7 @@
 "tmdb": 661374,
 "trailer": "https://www.youtube.com/watch?v=gj5ibYSz8C0",
 "tt": "tt11564570",
-"votes": 539951
+"votes": 539870
 },
 "w-godzilla": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20430,7 +21260,7 @@
 "tmdb": 124905,
 "trailer": "https://www.youtube.com/watch?v=oHKGx1pzczg",
 "tt": "tt0831387",
-"votes": 472166
+"votes": 472130
 },
 "w-godzilla-king-of-the-monsters": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20455,7 +21285,7 @@
 "tmdb": 373571,
 "trailer": "https://www.youtube.com/watch?v=QFxN2oDKk0E",
 "tt": "tt3741700",
-"votes": 235546
+"votes": 235511
 },
 "w-godzilla-kong-the-new-empire": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -20481,7 +21311,7 @@
 "tmdb": 823464,
 "trailer": "https://www.youtube.com/watch?v=m2u6RfmTXt0",
 "tt": "tt14539740",
-"votes": 142160
+"votes": 142129
 },
 "w-godzilla-minus-one": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20507,7 +21337,7 @@
 "tmdb": 940721,
 "trailer": "https://www.youtube.com/watch?v=MSp68m8OJus",
 "tt": "tt23289160",
-"votes": 245880
+"votes": 245771
 },
 "w-godzilla-vs-kong": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20533,7 +21363,7 @@
 "tmdb": 399566,
 "trailer": "https://www.youtube.com/watch?v=odM92ap8_c0",
 "tt": "tt5034838",
-"votes": 274584
+"votes": 274552
 },
 "w-gone-girl": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20559,7 +21389,7 @@
 "tmdb": 210577,
 "trailer": "https://www.youtube.com/watch?v=2-_-1nJf8Vg",
 "tt": "tt2267998",
-"votes": 1200375
+"votes": 1200233
 },
 "w-good-will-hunting": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20583,7 +21413,7 @@
 "tmdb": 489,
 "trailer": "https://www.youtube.com/watch?v=ReIJ1lbL-Q8",
 "tt": "tt0119217",
-"votes": 1259784
+"votes": 1259605
 },
 "w-grave-of-the-fireflies": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20609,7 +21439,7 @@
 "tmdb": 12477,
 "trailer": "https://www.youtube.com/watch?v=QZbcx0WNrMU",
 "tt": "tt0095327",
-"votes": 404092
+"votes": 404009
 },
 "w-green-book": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20635,7 +21465,7 @@
 "tmdb": 490132,
 "trailer": "https://www.youtube.com/watch?v=QkZxoko_HC0",
 "tt": "tt6966692",
-"votes": 716399
+"votes": 716260
 },
 "w-grown-ups": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20659,7 +21489,7 @@
 "tmdb": 38365,
 "trailer": "https://www.youtube.com/watch?v=Nk1ERmswxsY",
 "tt": "tt1375670",
-"votes": 322830
+"votes": 322793
 },
 "w-grown-ups-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20683,7 +21513,7 @@
 "tmdb": 109418,
 "trailer": "https://www.youtube.com/watch?v=EClDbUb-bgc",
 "tt": "tt2191701",
-"votes": 197207
+"votes": 197179
 },
 "w-guardians-of-the-galaxy": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20709,7 +21539,7 @@
 "tmdb": 118340,
 "trailer": "https://www.youtube.com/watch?v=3CqymRQ1uUU",
 "tt": "tt2015381",
-"votes": 1398720
+"votes": 1398399
 },
 "w-guardians-of-the-galaxy-vol-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20735,7 +21565,7 @@
 "tmdb": 283995,
 "trailer": "https://www.youtube.com/watch?v=wUn05hdkhjM",
 "tt": "tt3896198",
-"votes": 858522
+"votes": 858239
 },
 "w-guardians-of-the-galaxy-vol-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20761,7 +21591,7 @@
 "tmdb": 447365,
 "trailer": "https://www.youtube.com/watch?v=AAE5VZktooM",
 "tt": "tt6791350",
-"votes": 499551
+"votes": 499259
 },
 "w-guillermo-del-toro-s-pinocchio": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20791,7 +21621,7 @@
 "tmdb": 555604,
 "trailer": "https://www.youtube.com/watch?v=Od2NW1sfRdA",
 "tt": "tt1488589",
-"votes": 168793
+"votes": 168776
 },
 "w-hacksaw-ridge": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20817,7 +21647,7 @@
 "tmdb": 324786,
 "trailer": "https://www.youtube.com/watch?v=s2-1hz1juBI",
 "tt": "tt2119532",
-"votes": 706783
+"votes": 706662
 },
 "w-halloween": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20842,7 +21672,7 @@
 "tmdb": 948,
 "trailer": "https://www.youtube.com/watch?v=NT0loXUv-ks",
 "tt": "tt0077651",
-"votes": 350822
+"votes": 350791
 },
 "w-halloween-2018": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20867,7 +21697,7 @@
 "tmdb": 424139,
 "trailer": "https://www.youtube.com/watch?v=x_-x4Dwz-rU",
 "tt": "tt1502407",
-"votes": 192629
+"votes": 192610
 },
 "w-halloween-ends": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20892,7 +21722,7 @@
 "tmdb": 616820,
 "trailer": "https://www.youtube.com/watch?v=s0vtbxLa-N8",
 "tt": "tt10665342",
-"votes": 86263
+"votes": 86248
 },
 "w-halloween-kills": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20917,7 +21747,7 @@
 "tmdb": 610253,
 "trailer": "https://www.youtube.com/watch?v=hL6R3HmQfPc",
 "tt": "tt10665338",
-"votes": 112155
+"votes": 112138
 },
 "w-hamnet": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20942,7 +21772,7 @@
 "tmdb": 858024,
 "trailer": "https://www.youtube.com/watch?v=xYcgQMxQwmk",
 "tt": "tt14905854",
-"votes": 145754
+"votes": 145664
 },
 "w-hancock": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20967,7 +21797,7 @@
 "tmdb": 8960,
 "trailer": "https://www.youtube.com/watch?v=vexi9xLS-bQ",
 "tt": "tt0448157",
-"votes": 547210
+"votes": 547172
 },
 "w-hannibal": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -20993,7 +21823,7 @@
 "tmdb": 9740,
 "trailer": "https://www.youtube.com/watch?v=20rd9VQ1Wx0",
 "tt": "tt0212985",
-"votes": 319557
+"votes": 319534
 },
 "w-happy-death-day": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21019,7 +21849,7 @@
 "tmdb": 440021,
 "trailer": "https://www.youtube.com/watch?v=v3lXYAzf5TQ",
 "tt": "tt5308322",
-"votes": 192084
+"votes": 192060
 },
 "w-happy-death-day-2u": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21045,7 +21875,7 @@
 "tmdb": 512196,
 "trailer": "https://www.youtube.com/watch?v=MT9MBytHuOI",
 "tt": "tt8155288",
-"votes": 98963
+"votes": 98949
 },
 "w-happy-feet": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21071,7 +21901,7 @@
 "tmdb": 9836,
 "trailer": "https://www.youtube.com/watch?v=ThMZMdH3gVA",
 "tt": "tt0366548",
-"votes": 217557
+"votes": 217536
 },
 "w-happy-gilmore-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21095,7 +21925,7 @@
 "tmdb": 1263256,
 "trailer": "https://www.youtube.com/watch?v=YKzRPFvky9Y",
 "tt": "tt31868189",
-"votes": 125340
+"votes": 125311
 },
 "w-harry-potter-and-the-chamber-of-secrets": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21120,7 +21950,7 @@
 "tmdb": 672,
 "trailer": "https://www.youtube.com/watch?v=nE11U5iBnH0",
 "tt": "tt0295297",
-"votes": 788587
+"votes": 788399
 },
 "w-harry-potter-and-the-deathly-hallows-part-1": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21145,7 +21975,7 @@
 "tmdb": 12444,
 "trailer": "https://www.youtube.com/watch?v=Su1LOpjvdZ4",
 "tt": "tt0926084",
-"votes": 683730
+"votes": 683584
 },
 "w-harry-potter-and-the-deathly-hallows-part-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21170,7 +22000,7 @@
 "tmdb": 12445,
 "trailer": "https://www.youtube.com/watch?v=kwM3kN8PNOc",
 "tt": "tt1201607",
-"votes": 1074815
+"votes": 1074634
 },
 "w-harry-potter-and-the-goblet-of-fire": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21195,7 +22025,7 @@
 "tmdb": 674,
 "trailer": "https://www.youtube.com/watch?v=4xkFJgcCQRE",
 "tt": "tt0330373",
-"votes": 775114
+"votes": 774931
 },
 "w-harry-potter-and-the-half-blood-prince": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21220,7 +22050,7 @@
 "tmdb": 767,
 "trailer": "https://www.youtube.com/watch?v=tAiy66Xrsz4",
 "tt": "tt0417741",
-"votes": 679671
+"votes": 679516
 },
 "w-harry-potter-and-the-order-of-the-phoenix": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21245,7 +22075,7 @@
 "tmdb": 675,
 "trailer": "https://www.youtube.com/watch?v=47PHbQTmw5g",
 "tt": "tt0373889",
-"votes": 720892
+"votes": 720726
 },
 "w-harry-potter-and-the-philosopher-s-stone": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21270,7 +22100,7 @@
 "tmdb": 671,
 "trailer": "https://www.youtube.com/watch?v=l91Km49W9qI",
 "tt": "tt0241527",
-"votes": 980938
+"votes": 980678
 },
 "w-harry-potter-and-the-prisoner-of-azkaban": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21295,7 +22125,7 @@
 "tmdb": 673,
 "trailer": "https://www.youtube.com/watch?v=VwErvYgoH70",
 "tt": "tt0304141",
-"votes": 789689
+"votes": 789510
 },
 "w-hawkeye": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -21311,7 +22141,7 @@
 "trailer": "https://www.youtube.com/watch?v=5VYb3B1ETlk",
 "tt": "tt10160804",
 "tv": 88329,
-"votes": 254579
+"votes": 254480
 },
 "w-her": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21337,7 +22167,7 @@
 "tmdb": 152601,
 "trailer": "https://www.youtube.com/watch?v=ne6p6MfLBxc",
 "tt": "tt1798709",
-"votes": 739677
+"votes": 739611
 },
 "w-hercules": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21367,7 +22197,7 @@
 "tmdb": 11970,
 "trailer": "https://www.youtube.com/watch?v=mXRDoJqg5Oo",
 "tt": "tt0119282",
-"votes": 286760
+"votes": 286735
 },
 "w-hereditary": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21393,7 +22223,7 @@
 "tmdb": 493922,
 "trailer": "https://www.youtube.com/watch?v=MJNR58zaStE",
 "tt": "tt7784604",
-"votes": 480673
+"votes": 480590
 },
 "w-heretic": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21422,7 +22252,7 @@
 "tmdb": 1138194,
 "trailer": "https://www.youtube.com/watch?v=jpWUOxRozZg",
 "tt": "tt28015403",
-"votes": 248109
+"votes": 248047
 },
 "w-high-school-musical": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21448,7 +22278,7 @@
 "tmdb": 10947,
 "trailer": "https://www.youtube.com/watch?v=mpgel-TjMKk",
 "tt": "tt0475293",
-"votes": 108076
+"votes": 108061
 },
 "w-high-school-musical-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21474,7 +22304,7 @@
 "tmdb": 13649,
 "trailer": "https://www.youtube.com/watch?v=8UiHFHF-Nqk",
 "tt": "tt0810900",
-"votes": 73861
+"votes": 73854
 },
 "w-high-school-musical-3-senior-year": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21500,7 +22330,7 @@
 "tmdb": 11887,
 "trailer": "https://www.youtube.com/watch?v=1S8RTKL5cW8",
 "tt": "tt0962726",
-"votes": 74140
+"votes": 74137
 },
 "w-home-alone": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21525,7 +22355,7 @@
 "tmdb": 771,
 "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
 "tt": "tt0099785",
-"votes": 771305
+"votes": 770681
 },
 "w-home-alone-2-lost-in-new-york": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21551,7 +22381,7 @@
 "tmdb": 772,
 "trailer": "https://www.youtube.com/watch?v=k0kJieJ1k6k",
 "tt": "tt0104431",
-"votes": 471334
+"votes": 470970
 },
 "w-hoppers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21577,7 +22407,7 @@
 "tmdb": 1327819,
 "trailer": "https://www.youtube.com/watch?v=PypDSyIRRSs",
 "tt": "tt26443616",
-"votes": 93563
+"votes": 93489
 },
 "w-hotel-transylvania": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21603,7 +22433,7 @@
 "tmdb": 76492,
 "trailer": "https://www.youtube.com/watch?v=q4RK3jY7AVk",
 "tt": "tt0837562",
-"votes": 323875
+"votes": 323832
 },
 "w-hotel-transylvania-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21629,7 +22459,7 @@
 "tmdb": 159824,
 "trailer": "https://www.youtube.com/watch?v=65YG3cGGj5A",
 "tt": "tt2510894",
-"votes": 168320
+"votes": 168292
 },
 "w-how-to-train-your-dragon": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21655,7 +22485,7 @@
 "tmdb": 1087192,
 "trailer": "https://www.youtube.com/watch?v=OWEq2Pf8qpk",
 "tt": "tt26743210",
-"votes": 145678
+"votes": 145606
 },
 "w-how-to-train-your-dragon-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21681,7 +22511,7 @@
 "tmdb": 82702,
 "trailer": "https://www.youtube.com/watch?v=1Y0erVF9cLI",
 "tt": "tt1646971",
-"votes": 410861
+"votes": 410805
 },
 "w-how-to-train-your-dragon-2010": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21711,7 +22541,7 @@
 "tmdb": 10191,
 "trailer": "https://www.youtube.com/watch?v=KZtbJ_I9IFM",
 "tt": "tt0892769",
-"votes": 917795
+"votes": 917682
 },
 "w-how-to-train-your-dragon-the-hidden-world": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21737,7 +22567,7 @@
 "tmdb": 166428,
 "trailer": "https://www.youtube.com/watch?v=5DEdq57E5ls",
 "tt": "tt2386490",
-"votes": 185964
+"votes": 185928
 },
 "w-howl-s-moving-castle": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21763,7 +22593,7 @@
 "tmdb": 4935,
 "trailer": "https://www.youtube.com/watch?v=ARCQf2CEr8k",
 "tt": "tt0347149",
-"votes": 528170
+"votes": 528106
 },
 "w-hush": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21788,7 +22618,7 @@
 "tmdb": 376570,
 "trailer": "https://www.youtube.com/watch?v=asCMNUPggf4",
 "tt": "tt5022702",
-"votes": 174753
+"votes": 174735
 },
 "w-i-am-legend": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21814,7 +22644,7 @@
 "tmdb": 6479,
 "trailer": "https://www.youtube.com/watch?v=4uDU6SUpr8k",
 "tt": "tt0480249",
-"votes": 896107
+"votes": 896015
 },
 "w-i-believe-in-unicorns": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21838,7 +22668,7 @@
 "tmdb": 253257,
 "trailer": "https://www.youtube.com/watch?v=EFfkK0AeZ9U",
 "tt": "tt1141702",
-"votes": 2516
+"votes": 2513
 },
 "w-ice-age": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21864,7 +22694,7 @@
 "tmdb": 425,
 "trailer": "https://www.youtube.com/watch?v=i4noiCRJRoE",
 "tt": "tt0268380",
-"votes": 577955
+"votes": 577891
 },
 "w-ice-age-continental-drift": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21894,7 +22724,7 @@
 "tmdb": 57800,
 "trailer": "https://www.youtube.com/watch?v=uDvtgm2REGI",
 "tt": "tt1667889",
-"votes": 249302
+"votes": 249270
 },
 "w-ice-age-dawn-of-the-dinosaurs": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21920,7 +22750,7 @@
 "tmdb": 8355,
 "trailer": "https://www.youtube.com/watch?v=byUCa2vjDik",
 "tt": "tt1080016",
-"votes": 292693
+"votes": 292658
 },
 "w-ice-age-the-meltdown": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21946,7 +22776,7 @@
 "tmdb": 950,
 "trailer": "https://www.youtube.com/watch?v=SNMXO74bw9M",
 "tt": "tt0438097",
-"votes": 325313
+"votes": 325274
 },
 "w-inception": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21972,7 +22802,7 @@
 "tmdb": 27205,
 "trailer": "https://www.youtube.com/watch?v=JE9z-gy4De4",
 "tt": "tt1375666",
-"votes": 2901027
+"votes": 2900622
 },
 "w-incredibles-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -21998,7 +22828,7 @@
 "tmdb": 260513,
 "trailer": "https://www.youtube.com/watch?v=i5qOzqD9Rms",
 "tt": "tt3606756",
-"votes": 381864
+"votes": 381791
 },
 "w-inglourious-basterds": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22024,7 +22854,7 @@
 "tmdb": 16869,
 "trailer": "https://www.youtube.com/watch?v=uSEDz-my7XQ",
 "tt": "tt0361748",
-"votes": 1837337
+"votes": 1837107
 },
 "w-inside-out": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22050,7 +22880,7 @@
 "tmdb": 150540,
 "trailer": "https://www.youtube.com/watch?v=1HFv47QHWJU",
 "tt": "tt2096673",
-"votes": 942606
+"votes": 942476
 },
 "w-inside-out-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22076,7 +22906,7 @@
 "tmdb": 1022789,
 "trailer": "https://www.youtube.com/watch?v=u69y5Ie519M",
 "tt": "tt22022452",
-"votes": 265451
+"votes": 265377
 },
 "w-insidious": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22101,7 +22931,7 @@
 "tmdb": 49018,
 "trailer": "https://www.youtube.com/watch?v=62rpZcMYa0A",
 "tt": "tt1591095",
-"votes": 378412
+"votes": 378370
 },
 "w-insidious-chapter-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22126,7 +22956,7 @@
 "tmdb": 91586,
 "trailer": "https://www.youtube.com/watch?v=aEByNYajexQ",
 "tt": "tt2226417",
-"votes": 208973
+"votes": 208956
 },
 "w-insidious-chapter-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22151,7 +22981,7 @@
 "tmdb": 280092,
 "trailer": "https://www.youtube.com/watch?v=eiDph99MdZ4",
 "tt": "tt3195644",
-"votes": 133530
+"votes": 133513
 },
 "w-interstellar": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22177,7 +23007,7 @@
 "tmdb": 157336,
 "trailer": "https://www.youtube.com/watch?v=LY19rHKAaAg",
 "tt": "tt0816692",
-"votes": 2649994
+"votes": 2649442
 },
 "w-iron-lung": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22203,7 +23033,7 @@
 "tmdb": 1116201,
 "trailer": "https://www.youtube.com/watch?v=7qRf_f_bbUk",
 "tt": "tt27564844",
-"votes": 34507
+"votes": 34487
 },
 "w-iron-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22229,7 +23059,7 @@
 "tmdb": 1726,
 "trailer": "https://www.youtube.com/watch?v=8ugaeA-nMTc",
 "tt": "tt0371746",
-"votes": 1266001
+"votes": 1265557
 },
 "w-iron-man-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22255,7 +23085,7 @@
 "tmdb": 10138,
 "trailer": "https://www.youtube.com/watch?v=5fUQkLdJ2kE",
 "tt": "tt1228705",
-"votes": 969972
+"votes": 969612
 },
 "w-iron-man-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22281,7 +23111,7 @@
 "tmdb": 68721,
 "trailer": "https://www.youtube.com/watch?v=YLorLVa95Xo",
 "tt": "tt1300854",
-"votes": 995879
+"votes": 995537
 },
 "w-it": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22307,7 +23137,7 @@
 "tmdb": 346364,
 "trailer": "https://www.youtube.com/watch?v=xKJmEC5ieOk",
 "tt": "tt1396484",
-"votes": 720145
+"votes": 720051
 },
 "w-it-chapter-two": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22333,7 +23163,7 @@
 "tmdb": 474350,
 "trailer": "https://www.youtube.com/watch?v=xhJ5P7Up3jA",
 "tt": "tt7349950",
-"votes": 369019
+"votes": 368972
 },
 "w-jackass-2-5": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22384,7 +23214,7 @@
 "tmdb": 65851,
 "trailer": "https://www.youtube.com/watch?v=bR26swEzZ84",
 "tt": "tt1753968",
-"votes": 25769
+"votes": 25770
 },
 "w-jackass-3d": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22410,7 +23240,7 @@
 "tmdb": 16290,
 "trailer": "https://www.youtube.com/watch?v=fKwjU_pSSW4",
 "tt": "tt1116184",
-"votes": 72182
+"votes": 72180
 },
 "w-jackass-4-5": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22436,7 +23266,7 @@
 "tmdb": 828853,
 "trailer": "https://www.youtube.com/watch?v=p74bzf-beGc",
 "tt": "tt18258584",
-"votes": 16407
+"votes": 16404
 },
 "w-jackass-forever": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22462,7 +23292,7 @@
 "tmdb": 656663,
 "trailer": "https://www.youtube.com/watch?v=p74bzf-beGc",
 "tt": "tt11466222",
-"votes": 56778
+"votes": 56775
 },
 "w-jackass-number-two": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22488,7 +23318,7 @@
 "tmdb": 12094,
 "trailer": "https://www.youtube.com/watch?v=qBZPCE0jr6M",
 "tt": "tt0493430",
-"votes": 85058
+"votes": 85055
 },
 "w-jackass-presents-bad-grandpa": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22512,7 +23342,7 @@
 "tmdb": 208134,
 "trailer": "https://www.youtube.com/watch?v=_MSrAwfagG4",
 "tt": "tt3063516",
-"votes": 101868
+"votes": 101864
 },
 "w-jackass-the-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22538,7 +23368,7 @@
 "tmdb": 9012,
 "trailer": "https://www.youtube.com/watch?v=dCp40n0T11Y",
 "tt": "tt0322802",
-"votes": 108274
+"votes": 108272
 },
 "w-jaws": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22564,7 +23394,7 @@
 "tmdb": 578,
 "trailer": "https://www.youtube.com/watch?v=N9hzLQUGr34",
 "tt": "tt0073195",
-"votes": 756975
+"votes": 756886
 },
 "w-john-wick": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22589,7 +23419,7 @@
 "tmdb": 245891,
 "trailer": "https://www.youtube.com/watch?v=6r0s41Ju5XA",
 "tt": "tt2911666",
-"votes": 849472
+"votes": 849371
 },
 "w-john-wick-chapter-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22615,7 +23445,7 @@
 "tmdb": 324552,
 "trailer": "https://www.youtube.com/watch?v=LZrX9mffH8Y",
 "tt": "tt4425200",
-"votes": 584838
+"votes": 584770
 },
 "w-john-wick-chapter-3-parabellum": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22641,7 +23471,7 @@
 "tmdb": 458156,
 "trailer": "https://www.youtube.com/watch?v=pU8-7BX9uxs",
 "tt": "tt6146586",
-"votes": 493719
+"votes": 493649
 },
 "w-john-wick-chapter-4": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22667,7 +23497,7 @@
 "tmdb": 603692,
 "trailer": "https://www.youtube.com/watch?v=yjRHZEUamCc",
 "tt": "tt10366206",
-"votes": 425348
+"votes": 425271
 },
 "w-john-wick-chapter-5": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22715,7 +23545,7 @@
 "tmdb": 515001,
 "trailer": "https://www.youtube.com/watch?v=tL4McUzXfFI",
 "tt": "tt2584384",
-"votes": 499342
+"votes": 499289
 },
 "w-joker": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22741,7 +23571,7 @@
 "tmdb": 475557,
 "trailer": "https://www.youtube.com/watch?v=-RFFRxcoKfA",
 "tt": "tt7286456",
-"votes": 1743690
+"votes": 1743462
 },
 "w-joker-folie-deux": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22767,7 +23597,7 @@
 "tmdb": 889737,
 "trailer": "https://www.youtube.com/watch?v=fiqqAI0e4Nc",
 "tt": "tt11315808",
-"votes": 191983
+"votes": 191934
 },
 "w-jumanji-the-next-level": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22793,7 +23623,7 @@
 "tmdb": 512200,
 "trailer": "https://www.youtube.com/watch?v=F6QaLsw8EWY",
 "tt": "tt7975244",
-"votes": 329906
+"votes": 329802
 },
 "w-jumanji-welcome-to-the-jungle": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22819,7 +23649,7 @@
 "tmdb": 353486,
 "trailer": "https://www.youtube.com/watch?v=10VphsyJhbU",
 "tt": "tt2283362",
-"votes": 518695
+"votes": 518540
 },
 "w-jurassic-park": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22844,7 +23674,7 @@
 "tmdb": 329,
 "trailer": "https://www.youtube.com/watch?v=Rz_FvTXa_qY",
 "tt": "tt0107290",
-"votes": 1210534
+"votes": 1210414
 },
 "w-jurassic-world": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22870,7 +23700,7 @@
 "tmdb": 135397,
 "trailer": "https://www.youtube.com/watch?v=aJJrkyHas78",
 "tt": "tt0369610",
-"votes": 743062
+"votes": 743005
 },
 "w-jurassic-world-dominion": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22896,7 +23726,7 @@
 "tmdb": 507086,
 "trailer": "https://www.youtube.com/watch?v=DtQycgMD4HQ",
 "tt": "tt8041270",
-"votes": 254577
+"votes": 254549
 },
 "w-jurassic-world-fallen-kingdom": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22922,7 +23752,7 @@
 "tmdb": 351286,
 "trailer": "https://www.youtube.com/watch?v=1FJD7jZqZEk",
 "tt": "tt4881806",
-"votes": 391367
+"votes": 391326
 },
 "w-jurassic-world-rebirth": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22948,7 +23778,7 @@
 "tmdb": 1234821,
 "trailer": "https://www.youtube.com/watch?v=2ZhB-YO5Tnk",
 "tt": "tt31036941",
-"votes": 210860
+"votes": 210798
 },
 "w-kick-ass": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22973,7 +23803,7 @@
 "tmdb": 23483,
 "trailer": "https://www.youtube.com/watch?v=RdBiTjy7AEI",
 "tt": "tt1250777",
-"votes": 627600
+"votes": 627560
 },
 "w-kick-ass-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -22999,7 +23829,7 @@
 "tmdb": 59859,
 "trailer": "https://www.youtube.com/watch?v=1zcMLxIuuww",
 "tt": "tt1650554",
-"votes": 303632
+"votes": 303614
 },
 "w-kiki-s-delivery-service": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23025,7 +23855,7 @@
 "tmdb": 16859,
 "trailer": "https://www.youtube.com/watch?v=nu4OX6RKeLY",
 "tt": "tt0097814",
-"votes": 194758
+"votes": 194723
 },
 "w-kill-bill-vol-1": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23050,7 +23880,7 @@
 "tmdb": 24,
 "trailer": "https://www.youtube.com/watch?v=sXwXk3jcrfU",
 "tt": "tt0266697",
-"votes": 1336758
+"votes": 1336646
 },
 "w-kill-bill-vol-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23076,7 +23906,7 @@
 "tmdb": 393,
 "trailer": "https://www.youtube.com/watch?v=q2h6EFk36kI",
 "tt": "tt0378194",
-"votes": 887280
+"votes": 887209
 },
 "w-king-kong": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23102,7 +23932,7 @@
 "tmdb": 254,
 "trailer": "https://www.youtube.com/watch?v=9extfjDZCts",
 "tt": "tt0360717",
-"votes": 477935
+"votes": 477896
 },
 "w-kingdom-of-the-planet-of-the-apes": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23128,7 +23958,7 @@
 "tmdb": 653346,
 "trailer": "https://www.youtube.com/watch?v=Tg1FesR8X90",
 "tt": "tt11389872",
-"votes": 174936
+"votes": 174900
 },
 "w-kingsman-the-golden-circle": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23154,7 +23984,7 @@
 "tmdb": 343668,
 "trailer": "https://www.youtube.com/watch?v=0fvqnGmr9S8",
 "tt": "tt4649466",
-"votes": 409280
+"votes": 409233
 },
 "w-kingsman-the-secret-service": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23180,7 +24010,7 @@
 "tmdb": 207703,
 "trailer": "https://www.youtube.com/watch?v=Th_KrhqmHk8",
 "tt": "tt2802144",
-"votes": 789529
+"votes": 789467
 },
 "w-knives-out": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23206,7 +24036,7 @@
 "tmdb": 546554,
 "trailer": "https://www.youtube.com/watch?v=qOg3AoRc4nI",
 "tt": "tt8946378",
-"votes": 900853
+"votes": 900737
 },
 "w-kong-skull-island": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23232,7 +24062,7 @@
 "tmdb": 293167,
 "trailer": "https://www.youtube.com/watch?v=dBLdPIp-BuY",
 "tt": "tt3731562",
-"votes": 382621
+"votes": 382575
 },
 "w-kpop-demon-hunters": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23262,7 +24092,7 @@
 "tmdb": 803796,
 "trailer": "https://www.youtube.com/watch?v=AzCAwdp1uIQ",
 "tt": "tt14205554",
-"votes": 147805
+"votes": 147745
 },
 "w-kung-fu-panda": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23292,7 +24122,7 @@
 "tmdb": 9502,
 "trailer": "https://www.youtube.com/watch?v=NRc-ze7Wrxw",
 "tt": "tt0441773",
-"votes": 595920
+"votes": 595845
 },
 "w-kung-fu-panda-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23318,7 +24148,7 @@
 "tmdb": 49444,
 "trailer": "https://www.youtube.com/watch?v=FQ63rqSRrEI",
 "tt": "tt1302011",
-"votes": 367666
+"votes": 367614
 },
 "w-kung-fu-panda-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23348,7 +24178,7 @@
 "tmdb": 140300,
 "trailer": "https://www.youtube.com/watch?v=yqN7nHM1YTA",
 "tt": "tt2267968",
-"votes": 226473
+"votes": 226428
 },
 "w-kung-fu-panda-4": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23374,7 +24204,7 @@
 "tmdb": 1011985,
 "trailer": "https://www.youtube.com/watch?v=d2OONzqh2jk",
 "tt": "tt21692408",
-"votes": 87933
+"votes": 87905
 },
 "w-la-la-land": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23400,7 +24230,7 @@
 "tmdb": 313369,
 "trailer": "https://www.youtube.com/watch?v=Zfy4rGzZDes",
 "tt": "tt3783958",
-"votes": 788296
+"votes": 788181
 },
 "w-lady-and-the-tramp": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23430,7 +24260,7 @@
 "tmdb": 10340,
 "trailer": "https://www.youtube.com/watch?v=SAoLpLXvGN0",
 "tt": "tt0048280",
-"votes": 165520
+"votes": 165500
 },
 "w-lady-bird": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23455,7 +24285,7 @@
 "tmdb": 391713,
 "trailer": "https://www.youtube.com/watch?v=cNi_HC839Wo",
 "tt": "tt4925292",
-"votes": 372364
+"votes": 372328
 },
 "w-life-of-pi": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23480,7 +24310,7 @@
 "tmdb": 87827,
 "trailer": "https://www.youtube.com/watch?v=j9Hjrs6WQ8M",
 "tt": "tt0454876",
-"votes": 709761
+"votes": 709718
 },
 "w-lilo-stitch": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23506,7 +24336,7 @@
 "tmdb": 552524,
 "trailer": "https://www.youtube.com/watch?v=VWqJifMMgZE",
 "tt": "tt11655566",
-"votes": 100213
+"votes": 100195
 },
 "w-lilo-stitch-2002": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23536,7 +24366,7 @@
 "tmdb": 11544,
 "trailer": "https://www.youtube.com/watch?v=wAtaSKQ4-T0",
 "tt": "tt0275847",
-"votes": 249237
+"votes": 249215
 },
 "w-little-miss-sunshine": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23565,7 +24395,7 @@
 "tmdb": 773,
 "trailer": "https://www.youtube.com/watch?v=oabGaaCLZ5g",
 "tt": "tt0449059",
-"votes": 570587
+"votes": 570542
 },
 "w-logan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23591,7 +24421,7 @@
 "tmdb": 263115,
 "trailer": "https://www.youtube.com/watch?v=XaE_9pfybL4",
 "tt": "tt3315342",
-"votes": 952068
+"votes": 951874
 },
 "w-loki": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -23606,7 +24436,7 @@
 "trailer": "https://www.youtube.com/watch?v=nW948Va-l10",
 "tt": "tt9140554",
 "tv": 84958,
-"votes": 506409
+"votes": 505982
 },
 "w-longlegs": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23632,7 +24462,7 @@
 "tmdb": 1226578,
 "trailer": "https://www.youtube.com/watch?v=FXOtkvx25gI",
 "tt": "tt23468450",
-"votes": 239589
+"votes": 239513
 },
 "w-mad-max-fury-road": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23658,7 +24488,7 @@
 "tmdb": 76341,
 "trailer": "https://www.youtube.com/watch?v=MonFNCgK4WE",
 "tt": "tt1392190",
-"votes": 1231508
+"votes": 1231372
 },
 "w-madagascar": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23688,7 +24518,7 @@
 "tmdb": 953,
 "trailer": "https://www.youtube.com/watch?v=fq5zU9T_Hl4",
 "tt": "tt0351283",
-"votes": 491844
+"votes": 491797
 },
 "w-madagascar-3-europe-s-most-wanted": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23718,7 +24548,7 @@
 "tmdb": 80321,
 "trailer": "https://www.youtube.com/watch?v=PlkWVkpP59U",
 "tt": "tt1277953",
-"votes": 223678
+"votes": 223649
 },
 "w-madagascar-escape-2-africa": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23748,7 +24578,7 @@
 "tmdb": 10527,
 "trailer": "https://www.youtube.com/watch?v=hLVjIhPYq7s",
 "tt": "tt0479952",
-"votes": 278143
+"votes": 278111
 },
 "w-man-of-steel": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23774,7 +24604,7 @@
 "tmdb": 49521,
 "trailer": "https://www.youtube.com/watch?v=vGrBV1C4hgo",
 "tt": "tt0770828",
-"votes": 883495
+"votes": 883367
 },
 "w-man-of-tomorrow": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23823,7 +24653,7 @@
 "tmdb": 869626,
 "trailer": "https://www.youtube.com/watch?v=k98Afd7Nf3Y",
 "tt": "tt15339456",
-"votes": 34897
+"votes": 34892
 },
 "w-marty-supreme": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23848,7 +24678,7 @@
 "tmdb": 1317288,
 "trailer": "https://www.youtube.com/watch?v=s9gSuKaKcqM",
 "tt": "tt32916440",
-"votes": 236831
+"votes": 236603
 },
 "w-maze-runner-the-death-cure": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23874,7 +24704,7 @@
 "tmdb": 336843,
 "trailer": "https://www.youtube.com/watch?v=Ww1GiTIJF_Y",
 "tt": "tt4500922",
-"votes": 200114
+"votes": 200057
 },
 "w-maze-runner-the-scorch-trials": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23900,7 +24730,7 @@
 "tmdb": 294254,
 "trailer": "https://www.youtube.com/watch?v=SDofO3P2HpE",
 "tt": "tt4046784",
-"votes": 316882
+"votes": 316821
 },
 "w-megamind": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23926,7 +24756,7 @@
 "tmdb": 38055,
 "trailer": "https://www.youtube.com/watch?v=bixkC-ZrH34",
 "tt": "tt1001526",
-"votes": 333827
+"votes": 333795
 },
 "w-men-in-black": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23952,7 +24782,7 @@
 "tmdb": 607,
 "trailer": "https://www.youtube.com/watch?v=HYUd7AOw_lk",
 "tt": "tt0119654",
-"votes": 677964
+"votes": 677897
 },
 "w-men-in-black-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -23978,7 +24808,7 @@
 "tmdb": 41154,
 "trailer": "https://www.youtube.com/watch?v=aoyV49FfjOU",
 "tt": "tt1409024",
-"votes": 418989
+"votes": 418960
 },
 "w-men-in-black-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24004,7 +24834,7 @@
 "tmdb": 608,
 "trailer": "https://www.youtube.com/watch?v=DMHlNR6x2Sw",
 "tt": "tt0120912",
-"votes": 439976
+"votes": 439934
 },
 "w-michael": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24029,7 +24859,7 @@
 "tmdb": 936075,
 "trailer": "https://www.youtube.com/watch?v=k-YAcjaLuSI",
 "tt": "tt11378946",
-"votes": 208602
+"votes": 208321
 },
 "w-mickey-17": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24055,7 +24885,7 @@
 "tmdb": 696506,
 "trailer": "https://www.youtube.com/watch?v=tA1s65o_kYM",
 "tt": "tt12299608",
-"votes": 276328
+"votes": 276209
 },
 "w-midsommar": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24081,7 +24911,7 @@
 "tmdb": 530385,
 "trailer": "https://www.youtube.com/watch?v=1Vnghdsjmd0",
 "tt": "tt8772262",
-"votes": 507891
+"votes": 507803
 },
 "w-minions": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24111,7 +24941,7 @@
 "tmdb": 211672,
 "trailer": "https://www.youtube.com/watch?v=Wfql_DoHRKc",
 "tt": "tt2293640",
-"votes": 292893
+"votes": 292861
 },
 "w-minions-monsters": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24137,7 +24967,7 @@
 "tmdb": 1315772,
 "trailer": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
 "tt": "tt32890033",
-"votes": 40456
+"votes": 40394
 },
 "w-minions-the-rise-of-gru": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24163,7 +24993,7 @@
 "tmdb": 438148,
 "trailer": "https://www.youtube.com/watch?v=HhIl_XJ-OGA",
 "tt": "tt5113044",
-"votes": 111011
+"votes": 110990
 },
 "w-mission-impossible-dead-reckoning": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24189,7 +25019,7 @@
 "tmdb": 575264,
 "trailer": "https://www.youtube.com/watch?v=HurjfO_TDlQ",
 "tt": "tt9603212",
-"votes": 336735
+"votes": 336671
 },
 "w-mission-impossible-fallout": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24214,7 +25044,7 @@
 "tmdb": 353081,
 "trailer": "https://www.youtube.com/watch?v=MEOOas3JZt0",
 "tt": "tt4912910",
-"votes": 428549
+"votes": 428506
 },
 "w-mission-impossible-ghost-protocol": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24240,7 +25070,7 @@
 "tmdb": 56292,
 "trailer": "https://www.youtube.com/watch?v=7wkih9Yvxq0",
 "tt": "tt1229238",
-"votes": 572905
+"votes": 572865
 },
 "w-mission-impossible-rogue-nation": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24265,7 +25095,7 @@
 "tmdb": 177677,
 "trailer": "https://www.youtube.com/watch?v=F-qBD17wwrQ",
 "tt": "tt2381249",
-"votes": 453212
+"votes": 453168
 },
 "w-mission-impossible-the-final-reckoning": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24291,7 +25121,7 @@
 "tmdb": 575265,
 "trailer": "https://www.youtube.com/watch?v=G1VBfMCZVkw",
 "tt": "tt9603208",
-"votes": 247444
+"votes": 247250
 },
 "w-moana": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24321,7 +25151,7 @@
 "tmdb": 277834,
 "trailer": "https://www.youtube.com/watch?v=LKFuXETZUsI",
 "tt": "tt3521164",
-"votes": 455039
+"votes": 454989
 },
 "w-moana-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24351,7 +25181,7 @@
 "tmdb": 1241982,
 "trailer": "https://www.youtube.com/watch?v=JdSl4RMNtGE",
 "tt": "tt13622970",
-"votes": 132284
+"votes": 132266
 },
 "w-monkey-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24377,7 +25207,7 @@
 "tmdb": 560016,
 "trailer": "https://www.youtube.com/watch?v=aqa3YTtwvaU",
 "tt": "tt9214772",
-"votes": 102545
+"votes": 102522
 },
 "w-monsters-inc-": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24403,7 +25233,7 @@
 "tmdb": 585,
 "trailer": "https://www.youtube.com/watch?v=6tCxnHCqqxg",
 "tt": "tt0198781",
-"votes": 1101705
+"votes": 1101580
 },
 "w-monsters-vs-aliens": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24433,7 +25263,7 @@
 "tmdb": 15512,
 "trailer": "https://www.youtube.com/watch?v=KrGiuIY-gDc",
 "tt": "tt0892782",
-"votes": 193401
+"votes": 193380
 },
 "w-moon-knight": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -24449,7 +25279,7 @@
 "trailer": "https://www.youtube.com/watch?v=x7Krla_UxRg",
 "tt": "tt10234724",
 "tv": 92749,
-"votes": 326201
+"votes": 326101
 },
 "w-moonlight": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24473,7 +25303,7 @@
 "tmdb": 376867,
 "trailer": "https://www.youtube.com/watch?v=9NJj12tJzqc",
 "tt": "tt4975722",
-"votes": 358756
+"votes": 358721
 },
 "w-mother-": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24498,7 +25328,7 @@
 "tmdb": 381283,
 "trailer": "https://www.youtube.com/watch?v=I26TtPhtqqY",
 "tt": "tt5109784",
-"votes": 273489
+"votes": 273457
 },
 "w-mulan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24528,7 +25358,7 @@
 "tmdb": 10674,
 "trailer": "https://www.youtube.com/watch?v=2z2KsFZs-8I",
 "tt": "tt0120762",
-"votes": 354173
+"votes": 354141
 },
 "w-my-neighbor-totoro": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24554,7 +25384,7 @@
 "tmdb": 8392,
 "trailer": "https://www.youtube.com/watch?v=_nv94fL_IA8",
 "tt": "tt0096283",
-"votes": 445442
+"votes": 445385
 },
 "w-nausica-of-the-valley-of-the-wind": {
 "at": "2026-12-23T06:15:31.473901+00:00",
@@ -24582,7 +25412,7 @@
 "tmdb": 195589,
 "trailer": "https://www.youtube.com/watch?v=VI18Jc2roqY",
 "tt": "tt2004420",
-"votes": 351129
+"votes": 351108
 },
 "w-neighbors-2-sorority-rising": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24606,7 +25436,7 @@
 "tmdb": 325133,
 "trailer": "https://www.youtube.com/watch?v=uldqs2kW25g",
 "tt": "tt4438848",
-"votes": 140133
+"votes": 140128
 },
 "w-night-at-the-museum": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24632,7 +25462,7 @@
 "tmdb": 1593,
 "trailer": "https://www.youtube.com/watch?v=Ltba1_-tRT4",
 "tt": "tt0477347",
-"votes": 421109
+"votes": 421026
 },
 "w-nightcrawler": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24658,7 +25488,7 @@
 "tmdb": 242582,
 "trailer": "https://www.youtube.com/watch?v=7uaYhPpV7G4",
 "tt": "tt2872718",
-"votes": 690145
+"votes": 690062
 },
 "w-no-country-for-old-men": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24688,7 +25518,7 @@
 "tmdb": 6977,
 "trailer": "https://www.youtube.com/watch?v=A0oNrgumrlE",
 "tt": "tt0477348",
-"votes": 1227944
+"votes": 1227792
 },
 "w-no-other-choice": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24714,7 +25544,7 @@
 "tmdb": 639988,
 "trailer": "https://www.youtube.com/watch?v=qlAusp5epFA",
 "tt": "tt1527793",
-"votes": 81260
+"votes": 81208
 },
 "w-no-time-to-die": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24740,7 +25570,7 @@
 "tmdb": 370172,
 "trailer": "https://www.youtube.com/watch?v=N_gD9-Oa0fg",
 "tt": "tt2382320",
-"votes": 501000
+"votes": 500932
 },
 "w-nope": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24766,7 +25596,7 @@
 "tmdb": 762504,
 "trailer": "https://www.youtube.com/watch?v=fJKNxP-tjIQ",
 "tt": "tt10954984",
-"votes": 327487
+"votes": 327452
 },
 "w-nosferatu": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24791,7 +25621,7 @@
 "tmdb": 426063,
 "trailer": "https://www.youtube.com/watch?v=nulvWqYUM8k",
 "tt": "tt5040012",
-"votes": 286650
+"votes": 286530
 },
 "w-not-another-teen-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24815,7 +25645,7 @@
 "tmdb": 11397,
 "trailer": "https://www.youtube.com/watch?v=f1sbQf58B50",
 "tt": "tt0277371",
-"votes": 129748
+"votes": 129738
 },
 "w-now-you-see-me-now-you-don-t": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24840,7 +25670,7 @@
 "tmdb": 425274,
 "trailer": "https://www.youtube.com/watch?v=lLWESUfW-0A",
 "tt": "tt4712810",
-"votes": 84939
+"votes": 84883
 },
 "w-obsession": {
 "at": "2026-12-23T06:11:01.669093+00:00",
@@ -24886,7 +25716,7 @@
 "tmdb": 567604,
 "trailer": "https://www.youtube.com/watch?v=PCf03KXyzIg",
 "tt": "tt31050020",
-"votes": 3053
+"votes": 3048
 },
 "w-once-upon-a-time-in-hollywood": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24912,7 +25742,7 @@
 "tmdb": 466272,
 "trailer": "https://www.youtube.com/watch?v=vKgITiP1UMg",
 "tt": "tt7131622",
-"votes": 992895
+"votes": 992702
 },
 "w-one-battle-after-another": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24938,7 +25768,7 @@
 "tmdb": 1054867,
 "trailer": "https://www.youtube.com/watch?v=u6GVb4p7oD4",
 "tt": "tt30144839",
-"votes": 465679
+"votes": 465336
 },
 "w-one-hundred-and-one-dalmatians": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24968,7 +25798,7 @@
 "tmdb": 12230,
 "trailer": "https://www.youtube.com/watch?v=d2ALWgaLypE",
 "tt": "tt0055254",
-"votes": 200571
+"votes": 200558
 },
 "w-oppenheimer": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -24994,7 +25824,7 @@
 "tmdb": 872585,
 "trailer": "https://www.youtube.com/watch?v=qiuSBWVdgLI",
 "tt": "tt15398776",
-"votes": 1120724
+"votes": 1120447
 },
 "w-over-the-hedge": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25024,7 +25854,7 @@
 "tmdb": 7518,
 "trailer": "https://www.youtube.com/watch?v=ix_bxyRimos",
 "tt": "tt0327084",
-"votes": 207081
+"votes": 207074
 },
 "w-pacific-rim": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25050,7 +25880,7 @@
 "tmdb": 68726,
 "trailer": "https://www.youtube.com/watch?v=hQAQxQop6Io",
 "tt": "tt1663662",
-"votes": 568291
+"votes": 568243
 },
 "w-paddington": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25076,7 +25906,7 @@
 "tmdb": 116149,
 "trailer": "https://www.youtube.com/watch?v=5HiJSERyg2w",
 "tt": "tt1109624",
-"votes": 161118
+"votes": 161081
 },
 "w-paddington-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25102,7 +25932,7 @@
 "tmdb": 346648,
 "trailer": "https://www.youtube.com/watch?v=07Um1PY_P4o",
 "tt": "tt4468740",
-"votes": 118216
+"votes": 118193
 },
 "w-pan-s-labyrinth": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25128,7 +25958,7 @@
 "tmdb": 1417,
 "trailer": "https://www.youtube.com/watch?v=OBGKGm3RYos",
 "tt": "tt0457430",
-"votes": 759158
+"votes": 759117
 },
 "w-paranormal-activity": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -25153,7 +25983,7 @@
 "tmdb": 23827,
 "trailer": "https://www.youtube.com/watch?v=aXp6eO0ZrKM",
 "tt": "tt1179904",
-"votes": 276813
+"votes": 276802
 },
 "w-parasite": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25179,7 +26009,7 @@
 "tmdb": 496243,
 "trailer": "https://www.youtube.com/watch?v=bM9QabAojCg",
 "tt": "tt6751668",
-"votes": 1215792
+"votes": 1215580
 },
 "w-paul": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25205,7 +26035,7 @@
 "tmdb": 39513,
 "trailer": "https://www.youtube.com/watch?v=16Jfld1-kOI",
 "tt": "tt1092026",
-"votes": 287007
+"votes": 286987
 },
 "w-peaky-blinders-the-immortal-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25230,7 +26060,7 @@
 "tmdb": 875828,
 "trailer": "https://www.youtube.com/watch?v=lcvUGs3xaDM",
 "tt": "tt15574124",
-"votes": 94693
+"votes": 94625
 },
 "w-pearl": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25254,7 +26084,7 @@
 "tmdb": 949423,
 "trailer": "https://www.youtube.com/watch?v=L5PW5r3pEOg",
 "tt": "tt18925334",
-"votes": 169064
+"votes": 169036
 },
 "w-perfect-blue": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25279,7 +26109,7 @@
 "tmdb": 10494,
 "trailer": "https://www.youtube.com/watch?v=RrWausp8zDQ",
 "tt": "tt0156887",
-"votes": 130527
+"votes": 130477
 },
 "w-pet-sematary": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25307,7 +26137,7 @@
 "tmdb": 157433,
 "trailer": "https://www.youtube.com/watch?v=XakmsXltPkA",
 "tt": "tt0837563",
-"votes": 107986
+"votes": 107980
 },
 "w-peter-pan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25337,7 +26167,7 @@
 "tmdb": 10693,
 "trailer": "https://www.youtube.com/watch?v=u9crctwuDLk",
 "tt": "tt0046183",
-"votes": 169116
+"votes": 169098
 },
 "w-pinocchio": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25367,7 +26197,7 @@
 "tmdb": 10895,
 "trailer": "https://www.youtube.com/watch?v=_xHYzf_rdGU",
 "tt": "tt0032910",
-"votes": 176106
+"votes": 176100
 },
 "w-pirates-of-the-caribbean-at-world-s-end": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25393,7 +26223,7 @@
 "tmdb": 285,
 "trailer": "https://www.youtube.com/watch?v=HKSZtp_OGHY",
 "tt": "tt0449088",
-"votes": 759000
+"votes": 758928
 },
 "w-pirates-of-the-caribbean-dead-man-s-chest": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25419,7 +26249,7 @@
 "tmdb": 58,
 "trailer": "https://www.youtube.com/watch?v=elqO-GNfStM",
 "tt": "tt0383574",
-"votes": 843864
+"votes": 843779
 },
 "w-pirates-of-the-caribbean-dead-men-tell-no-tales": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25449,7 +26279,7 @@
 "tmdb": 166426,
 "trailer": "https://www.youtube.com/watch?v=jnVk2C2YrSA",
 "tt": "tt1790809",
-"votes": 396418
+"votes": 396363
 },
 "w-pirates-of-the-caribbean-on-stranger-tides": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25475,7 +26305,7 @@
 "tmdb": 1865,
 "trailer": "https://www.youtube.com/watch?v=Ax6md6HoZ2o",
 "tt": "tt1298650",
-"votes": 619627
+"votes": 619572
 },
 "w-pirates-of-the-caribbean-the-curse-of-the-black-pearl": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25501,7 +26331,7 @@
 "tmdb": 22,
 "trailer": "https://www.youtube.com/watch?v=-9HT0l9HV4c",
 "tt": "tt0325980",
-"votes": 1358286
+"votes": 1358131
 },
 "w-pizza-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25531,7 +26361,7 @@
 "tmdb": 1493859,
 "trailer": "https://www.youtube.com/watch?v=fOzF87PFGnw",
 "tt": "tt37209937",
-"votes": 12228
+"votes": 12225
 },
 "w-pocahontas": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25561,7 +26391,7 @@
 "tmdb": 10530,
 "trailer": "https://www.youtube.com/watch?v=mf0JmiI7NXY",
 "tt": "tt0114148",
-"votes": 221869
+"votes": 221852
 },
 "w-pok-mon-detective-pikachu": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25587,7 +26417,7 @@
 "tmdb": 447404,
 "trailer": "https://www.youtube.com/watch?v=S_uE8kX0CkY",
 "tt": "tt5884052",
-"votes": 201648
+"votes": 201619
 },
 "w-ponyo": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25613,7 +26443,7 @@
 "tmdb": 12429,
 "trailer": "https://www.youtube.com/watch?v=h6XP82TyFWw",
 "tt": "tt0876563",
-"votes": 191481
+"votes": 191454
 },
 "w-poor-things": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25639,7 +26469,7 @@
 "tmdb": 792307,
 "trailer": "https://www.youtube.com/watch?v=-EfYJWRw2FM",
 "tt": "tt14230458",
-"votes": 429948
+"votes": 429882
 },
 "w-porco-rosso": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25665,7 +26495,7 @@
 "tmdb": 11621,
 "trailer": "https://www.youtube.com/watch?v=3LRyNwYg1f8",
 "tt": "tt0104652",
-"votes": 120256
+"votes": 120240
 },
 "w-power-rangers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25691,7 +26521,7 @@
 "tmdb": 305470,
 "trailer": "https://www.youtube.com/watch?v=oFkulzWMotY",
 "tt": "tt3717490",
-"votes": 120624
+"votes": 120617
 },
 "w-predator-badlands": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25717,7 +26547,7 @@
 "tmdb": 1242898,
 "trailer": "https://www.youtube.com/watch?v=LkBqjfg8TGM",
 "tt": "tt31227572",
-"votes": 176459
+"votes": 176381
 },
 "w-princess-mononoke": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25743,7 +26573,7 @@
 "tmdb": 128,
 "trailer": "https://www.youtube.com/watch?v=I1dHzoRl0sQ",
 "tt": "tt0119698",
-"votes": 496520
+"votes": 496464
 },
 "w-prisoners": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25769,7 +26599,7 @@
 "tmdb": 146233,
 "trailer": "https://www.youtube.com/watch?v=yszyHq-S9W8",
 "tt": "tt1392214",
-"votes": 975890
+"votes": 975662
 },
 "w-project-hail-mary": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25799,7 +26629,7 @@
 "tmdb": 687163,
 "trailer": "https://www.youtube.com/watch?v=Q2UjkMU_ZWQ",
 "tt": "tt12042730",
-"votes": 633783
+"votes": 632742
 },
 "w-project-x": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25823,7 +26653,7 @@
 "tmdb": 57214,
 "trailer": "https://www.youtube.com/watch?v=X28d7fbRGSQ",
 "tt": "tt1636826",
-"votes": 265332
+"votes": 265291
 },
 "w-pulp-fiction": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25849,7 +26679,7 @@
 "tmdb": 680,
 "trailer": "https://www.youtube.com/watch?v=tGpTpVyI_OQ",
 "tt": "tt0110912",
-"votes": 2490955
+"votes": 2490711
 },
 "w-puss-in-boots": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25875,7 +26705,7 @@
 "tmdb": 417859,
 "trailer": "https://www.youtube.com/watch?v=Znuq-daWfLE",
 "tt": "tt0448694",
-"votes": 217689
+"votes": 217662
 },
 "w-puss-in-boots-the-last-wish": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25901,7 +26731,7 @@
 "tmdb": 315162,
 "trailer": "https://www.youtube.com/watch?v=tHb7WlgyaUc",
 "tt": "tt3915174",
-"votes": 236049
+"votes": 235992
 },
 "w-quantum-of-solace": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25927,7 +26757,7 @@
 "tmdb": 10764,
 "trailer": "https://www.youtube.com/watch?v=BBqYaFEWBxI",
 "tt": "tt0830515",
-"votes": 508625
+"votes": 508565
 },
 "w-ralph-breaks-the-internet": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25957,7 +26787,7 @@
 "tmdb": 404368,
 "trailer": "https://www.youtube.com/watch?v=T73h5bmD8Dc",
 "tt": "tt5848272",
-"votes": 211708
+"votes": 211669
 },
 "w-rango": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -25983,7 +26813,7 @@
 "tmdb": 44896,
 "trailer": "https://www.youtube.com/watch?v=_gQys92pTqM",
 "tt": "tt1192628",
-"votes": 327333
+"votes": 327301
 },
 "w-ratatouille": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26009,7 +26839,7 @@
 "tmdb": 2062,
 "trailer": "https://www.youtube.com/watch?v=NgsQ8mVkN8w",
 "tt": "tt0382932",
-"votes": 978406
+"votes": 978246
 },
 "w-raya-and-the-last-dragon": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26039,7 +26869,7 @@
 "tmdb": 527774,
 "trailer": "https://www.youtube.com/watch?v=3UFWsEY8Hdc",
 "tt": "tt5109280",
-"votes": 191819
+"votes": 191806
 },
 "w-ready-or-not": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26068,7 +26898,7 @@
 "tmdb": 567609,
 "trailer": "https://www.youtube.com/watch?v=LBwfO9Hj6oQ",
 "tt": "tt7798634",
-"votes": 273392
+"votes": 273321
 },
 "w-ready-or-not-2-here-i-come": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26097,7 +26927,7 @@
 "tmdb": 1266127,
 "trailer": "https://www.youtube.com/watch?v=jczr0KCloXk",
 "tt": "tt33978029",
-"votes": 85417
+"votes": 85341
 },
 "w-ready-player-one": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26123,7 +26953,7 @@
 "tmdb": 333339,
 "trailer": "https://www.youtube.com/watch?v=1hrwbc5qCZ4",
 "tt": "tt1677720",
-"votes": 557866
+"votes": 557790
 },
 "w-real-steel": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26149,7 +26979,7 @@
 "tmdb": 39254,
 "trailer": "https://www.youtube.com/watch?v=obYuPJH2oTE",
 "tt": "tt0433035",
-"votes": 387582
+"votes": 387547
 },
 "w-requiem-for-a-dream": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26173,7 +27003,7 @@
 "tmdb": 641,
 "trailer": "https://www.youtube.com/watch?v=NEKjZSTo0Uk",
 "tt": "tt0180093",
-"votes": 992917
+"votes": 992816
 },
 "w-resident-evil": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26199,7 +27029,7 @@
 "tmdb": 1423191,
 "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
 "tt": "tt35538033",
-"votes": 204156
+"votes": 203215
 },
 "w-return-of-the-jedi": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26225,7 +27055,7 @@
 "tmdb": 1892,
 "trailer": "https://www.youtube.com/watch?v=MAW1E3JIQZE",
 "tt": "tt0086190",
-"votes": 1233356
+"votes": 1233231
 },
 "w-rio": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26251,7 +27081,7 @@
 "tmdb": 46195,
 "trailer": "https://www.youtube.com/watch?v=P1GRO31ve5Q",
 "tt": "tt1436562",
-"votes": 280483
+"votes": 280455
 },
 "w-rise-of-the-planet-of-the-apes": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26277,7 +27107,7 @@
 "tmdb": 61791,
 "trailer": "https://www.youtube.com/watch?v=P1yKN0llkrY",
 "tt": "tt1318514",
-"votes": 613550
+"votes": 613517
 },
 "w-robin-hood": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26303,7 +27133,7 @@
 "tmdb": 11886,
 "trailer": "https://www.youtube.com/watch?v=c5Qph47c2uE",
 "tt": "tt0070608",
-"votes": 153322
+"votes": 153301
 },
 "w-rogue-one-a-star-wars-story": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26329,7 +27159,7 @@
 "tmdb": 330459,
 "trailer": "https://www.youtube.com/watch?v=sC9abcLLQpI",
 "tt": "tt3748528",
-"votes": 771995
+"votes": 771908
 },
 "w-rrr": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26355,7 +27185,7 @@
 "tmdb": 579974,
 "trailer": "https://www.youtube.com/watch?v=i4pjiLGUTtk",
 "tt": "tt8178634",
-"votes": 229830
+"votes": 229803
 },
 "w-rush-hour": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26381,7 +27211,7 @@
 "tmdb": 2109,
 "trailer": "https://www.youtube.com/watch?v=Q7RVm5Lc-EE",
 "tt": "tt0120812",
-"votes": 339753
+"votes": 339707
 },
 "w-rush-hour-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26407,7 +27237,7 @@
 "tmdb": 5175,
 "trailer": "https://www.youtube.com/watch?v=FKV99PBBIrQ",
 "tt": "tt0266915",
-"votes": 266997
+"votes": 266975
 },
 "w-saltburn": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26433,7 +27263,7 @@
 "tmdb": 930564,
 "trailer": "https://www.youtube.com/watch?v=s8l0llLj1uM",
 "tt": "tt17351924",
-"votes": 275400
+"votes": 275360
 },
 "w-sausage-party": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26463,7 +27293,7 @@
 "tmdb": 223702,
 "trailer": "https://www.youtube.com/watch?v=GAJrBPUVDJM",
 "tt": "tt1700841",
-"votes": 230803
+"votes": 230787
 },
 "w-saving-private-ryan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26489,7 +27319,7 @@
 "tmdb": 857,
 "trailer": "https://www.youtube.com/watch?v=RYExstiQlLc",
 "tt": "tt0120815",
-"votes": 1678333
+"votes": 1678152
 },
 "w-saw": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26515,7 +27345,7 @@
 "tmdb": 176,
 "trailer": "https://www.youtube.com/watch?v=0bHDblokwv0",
 "tt": "tt0387564",
-"votes": 521841
+"votes": 521792
 },
 "w-saw-3d": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26540,7 +27370,7 @@
 "tmdb": 41439,
 "trailer": "https://www.youtube.com/watch?v=A1PxwwdEXao",
 "tt": "tt1477076",
-"votes": 121151
+"votes": 121137
 },
 "w-saw-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26564,7 +27394,7 @@
 "tmdb": 215,
 "trailer": "https://www.youtube.com/watch?v=y979drB7EEI",
 "tt": "tt0432348",
-"votes": 302509
+"votes": 302478
 },
 "w-saw-iii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26590,7 +27420,7 @@
 "tmdb": 214,
 "trailer": "https://www.youtube.com/watch?v=Whxt7ewIbGo",
 "tt": "tt0489270",
-"votes": 232555
+"votes": 232530
 },
 "w-saw-iv": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26616,7 +27446,7 @@
 "tmdb": 663,
 "trailer": "https://www.youtube.com/watch?v=OxwdZMMymqY",
 "tt": "tt0890870",
-"votes": 180232
+"votes": 180211
 },
 "w-saw-v": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26642,7 +27472,7 @@
 "tmdb": 11917,
 "trailer": "https://www.youtube.com/watch?v=J9TpHotLQk8",
 "tt": "tt1132626",
-"votes": 151476
+"votes": 151455
 },
 "w-scary-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26666,7 +27496,7 @@
 "tmdb": 4247,
 "trailer": "https://www.youtube.com/watch?v=HTLPULt0eJ4",
 "tt": "tt0175142",
-"votes": 339275
+"votes": 339234
 },
 "w-scary-movie-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26690,7 +27520,7 @@
 "tmdb": 4256,
 "trailer": "https://www.youtube.com/watch?v=O21wD8Tzr2k",
 "tt": "tt0306047",
-"votes": 179286
+"votes": 179274
 },
 "w-schindler-s-list": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26716,7 +27546,7 @@
 "tmdb": 424,
 "trailer": "https://www.youtube.com/watch?v=v0RB-3sWbBA",
 "tt": "tt0108052",
-"votes": 1618376
+"votes": 1618212
 },
 "w-school-of-rock": {
 "at": "2026-12-23T06:15:31.473901+00:00",
@@ -26746,7 +27576,7 @@
 "tmdb": 9637,
 "trailer": "https://www.youtube.com/watch?v=lh6v23z6iek",
 "tt": "tt0267913",
-"votes": 146939
+"votes": 146924
 },
 "w-scooby-doo-2-monsters-unleashed": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26772,7 +27602,7 @@
 "tmdb": 11024,
 "trailer": "https://www.youtube.com/watch?v=mwsDWv26sVM",
 "tt": "tt0331632",
-"votes": 76115
+"votes": 76106
 },
 "w-scott-pilgrim-vs-the-world": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26798,7 +27628,7 @@
 "tmdb": 22538,
 "trailer": "https://www.youtube.com/watch?v=j66qP9Larlg",
 "tt": "tt0446029",
-"votes": 504395
+"votes": 504356
 },
 "w-scream": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26824,7 +27654,7 @@
 "tmdb": 4232,
 "trailer": "https://www.youtube.com/watch?v=U0LETmDvuXc",
 "tt": "tt0117571",
-"votes": 461527
+"votes": 461472
 },
 "w-scream-vi": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26854,7 +27684,7 @@
 "tmdb": 934433,
 "trailer": "https://www.youtube.com/watch?v=1Ie2qmAOc6Q",
 "tt": "tt17663992",
-"votes": 158482
+"votes": 158456
 },
 "w-se7en": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26880,7 +27710,7 @@
 "tmdb": 807,
 "trailer": "https://www.youtube.com/watch?v=KPOuJGkpblk",
 "tt": "tt0114369",
-"votes": 2087371
+"votes": 2087023
 },
 "w-shang-chi-and-the-legend-of-the-ten-rings": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26906,7 +27736,7 @@
 "tmdb": 566525,
 "trailer": "https://www.youtube.com/watch?v=8YjFbMbfXaQ",
 "tt": "tt9376612",
-"votes": 516270
+"votes": 515865
 },
 "w-shark-tale": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26936,7 +27766,7 @@
 "tmdb": 10555,
 "trailer": "https://www.youtube.com/watch?v=mp2SbaK8dDg",
 "tt": "tt0307453",
-"votes": 218059
+"votes": 218038
 },
 "w-shrek": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26966,7 +27796,7 @@
 "tmdb": 808,
 "trailer": "https://www.youtube.com/watch?v=ppDwfm6e498",
 "tt": "tt0126029",
-"votes": 829413
+"votes": 829307
 },
 "w-shrek-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -26996,7 +27826,7 @@
 "tmdb": 809,
 "trailer": "https://www.youtube.com/watch?v=iuNghO1XsHI",
 "tt": "tt0298148",
-"votes": 569142
+"votes": 569061
 },
 "w-shrek-5": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27050,7 +27880,7 @@
 "tmdb": 10192,
 "trailer": "https://www.youtube.com/watch?v=WV8bbMxPBdc",
 "tt": "tt0892791",
-"votes": 252520
+"votes": 252478
 },
 "w-shrek-the-third": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27076,7 +27906,7 @@
 "tmdb": 810,
 "trailer": "https://www.youtube.com/watch?v=InR865IDDjU",
 "tt": "tt0413267",
-"votes": 368729
+"votes": 368685
 },
 "w-shutter-island": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27102,7 +27932,7 @@
 "tmdb": 11324,
 "trailer": "https://www.youtube.com/watch?v=qdPw9x9h5CY",
 "tt": "tt1130884",
-"votes": 1706157
+"votes": 1705893
 },
 "w-sing": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27128,7 +27958,7 @@
 "tmdb": 335797,
 "trailer": "https://www.youtube.com/watch?v=GIgXWuLQPFY",
 "tt": "tt3470600",
-"votes": 219740
+"votes": 219705
 },
 "w-sing-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27154,7 +27984,7 @@
 "tmdb": 438695,
 "trailer": "https://www.youtube.com/watch?v=EPZu5MA2uqI",
 "tt": "tt6467266",
-"votes": 105641
+"votes": 105616
 },
 "w-sinister": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27180,7 +28010,7 @@
 "tmdb": 82507,
 "trailer": "https://www.youtube.com/watch?v=apghx7q9oeY",
 "tt": "tt1922777",
-"votes": 329547
+"votes": 329496
 },
 "w-sinners": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27206,7 +28036,7 @@
 "tmdb": 1233413,
 "trailer": "https://www.youtube.com/watch?v=l2h2lC0vlX4",
 "tt": "tt31193180",
-"votes": 551561
+"votes": 551318
 },
 "w-skyfall": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27232,7 +28062,7 @@
 "tmdb": 37724,
 "trailer": "https://www.youtube.com/watch?v=YvV3g8hLlyU",
 "tt": "tt1074638",
-"votes": 787563
+"votes": 787473
 },
 "w-smile": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27257,7 +28087,7 @@
 "tmdb": 882598,
 "trailer": "https://www.youtube.com/watch?v=-8d987Wtkxs",
 "tt": "tt15474916",
-"votes": 256687
+"votes": 256637
 },
 "w-smile-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27282,7 +28112,7 @@
 "tmdb": 1100782,
 "trailer": "https://www.youtube.com/watch?v=FU_bAopCcSE",
 "tt": "tt29268110",
-"votes": 160352
+"votes": 160292
 },
 "w-snow-white-and-the-seven-dwarfs": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27308,7 +28138,7 @@
 "tmdb": 408,
 "trailer": "https://www.youtube.com/watch?v=ZZ38rMz9U14",
 "tt": "tt0029583",
-"votes": 242312
+"votes": 242293
 },
 "w-solo-a-star-wars-story": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27334,7 +28164,7 @@
 "tmdb": 348350,
 "trailer": "https://www.youtube.com/watch?v=jPEYpryMp2s",
 "tt": "tt3778644",
-"votes": 418219
+"votes": 418172
 },
 "w-sonic-the-hedgehog": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27360,7 +28190,7 @@
 "tmdb": 454626,
 "trailer": "https://www.youtube.com/watch?v=szby7ZHLnkA",
 "tt": "tt3794354",
-"votes": 199576
+"votes": 199520
 },
 "w-sonic-the-hedgehog-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27386,7 +28216,7 @@
 "tmdb": 675353,
 "trailer": "https://www.youtube.com/watch?v=47r8FXYZWNU",
 "tt": "tt12412888",
-"votes": 121778
+"votes": 121742
 },
 "w-sonic-the-hedgehog-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27412,7 +28242,7 @@
 "tmdb": 939243,
 "trailer": "https://www.youtube.com/watch?v=LH1J1EbqCaI",
 "tt": "tt18259086",
-"votes": 87582
+"votes": 87541
 },
 "w-soul": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27438,7 +28268,7 @@
 "tmdb": 508442,
 "trailer": "https://www.youtube.com/watch?v=Gs--6c7Hn_A",
 "tt": "tt2948372",
-"votes": 463173
+"votes": 463110
 },
 "w-space-jam": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27464,7 +28294,7 @@
 "tmdb": 2300,
 "trailer": "https://www.youtube.com/watch?v=v98aXG562h4",
 "tt": "tt0117705",
-"votes": 233926
+"votes": 233910
 },
 "w-spectre": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27490,7 +28320,7 @@
 "tmdb": 206647,
 "trailer": "https://www.youtube.com/watch?v=z4UDNzXD3qA",
 "tt": "tt2379713",
-"votes": 506947
+"votes": 506886
 },
 "w-spider-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27515,7 +28345,7 @@
 "tmdb": 557,
 "trailer": "https://www.youtube.com/watch?v=t06RUxPbp_c",
 "tt": "tt0145487",
-"votes": 1008723
+"votes": 1008503
 },
 "w-spider-man-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27541,7 +28371,7 @@
 "tmdb": 558,
 "trailer": "https://www.youtube.com/watch?v=CA5vsCnLm34",
 "tt": "tt0316654",
-"votes": 818034
+"votes": 817861
 },
 "w-spider-man-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27567,7 +28397,7 @@
 "tmdb": 559,
 "trailer": "https://www.youtube.com/watch?v=e5wUilOeOmg",
 "tt": "tt0413300",
-"votes": 728092
+"votes": 727931
 },
 "w-spider-man-across-the-spider-verse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27597,7 +28427,7 @@
 "tmdb": 569094,
 "trailer": "https://www.youtube.com/watch?v=yFrxzaBLDQM",
 "tt": "tt9362722",
-"votes": 568219
+"votes": 567994
 },
 "w-spider-man-beyond-the-spider-verse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27651,7 +28481,7 @@
 "tmdb": 969681,
 "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
 "tt": "tt22084616",
-"votes": 435707
+"votes": 433862
 },
 "w-spider-man-far-from-home": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27677,7 +28507,7 @@
 "tmdb": 429617,
 "trailer": "https://www.youtube.com/watch?v=LFoz8ZJWmPs",
 "tt": "tt6320628",
-"votes": 691456
+"votes": 691120
 },
 "w-spider-man-homecoming": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27703,7 +28533,7 @@
 "tmdb": 315635,
 "trailer": "https://www.youtube.com/watch?v=xEvV3OsE2WM",
 "tt": "tt2250912",
-"votes": 853674
+"votes": 853365
 },
 "w-spider-man-into-the-spider-verse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27733,7 +28563,7 @@
 "tmdb": 324857,
 "trailer": "https://www.youtube.com/watch?v=tg52up16eq0",
 "tt": "tt4633694",
-"votes": 830200
+"votes": 830000
 },
 "w-spider-man-no-way-home": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27759,7 +28589,7 @@
 "tmdb": 634649,
 "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
 "tt": "tt10872600",
-"votes": 1099194
+"votes": 1098684
 },
 "w-spirited-away": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27785,7 +28615,7 @@
 "tmdb": 129,
 "trailer": "https://www.youtube.com/watch?v=GAp2_0JJskk",
 "tt": "tt0245429",
-"votes": 997798
+"votes": 997662
 },
 "w-squid-game": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -27801,7 +28631,7 @@
 "trailer": "https://www.youtube.com/watch?v=oqxAJKy0ii4",
 "tt": "tt10919420",
 "tv": 93405,
-"votes": 786844
+"votes": 786714
 },
 "w-star-wars": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27827,7 +28657,7 @@
 "tmdb": 11,
 "trailer": "https://www.youtube.com/watch?v=i-vsILeJ8_8",
 "tt": "tt0076759",
-"votes": 1602797
+"votes": 1602616
 },
 "w-star-wars-episode-i-the-phantom-menace": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27853,7 +28683,7 @@
 "tmdb": 1893,
 "trailer": "https://www.youtube.com/watch?v=J3kyYFHdRsM",
 "tt": "tt0120915",
-"votes": 946401
+"votes": 946279
 },
 "w-star-wars-episode-ii-attack-of-the-clones": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27879,7 +28709,7 @@
 "tmdb": 1894,
 "trailer": "https://www.youtube.com/watch?v=gYbW1F_c9eM",
 "tt": "tt0121765",
-"votes": 838240
+"votes": 838132
 },
 "w-star-wars-episode-iii-revenge-of-the-sith": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27905,7 +28735,7 @@
 "tmdb": 1895,
 "trailer": "https://www.youtube.com/watch?v=5UnjrG_N8hU",
 "tt": "tt0121766",
-"votes": 941754
+"votes": 941637
 },
 "w-star-wars-the-force-awakens": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27931,7 +28761,7 @@
 "tmdb": 140607,
 "trailer": "https://www.youtube.com/watch?v=sGbxmsDFVnE",
 "tt": "tt2488496",
-"votes": 1041553
+"votes": 1041456
 },
 "w-star-wars-the-last-jedi": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27957,7 +28787,7 @@
 "tmdb": 181808,
 "trailer": "https://www.youtube.com/watch?v=Q0CbN8sfihY",
 "tt": "tt2527336",
-"votes": 732672
+"votes": 732587
 },
 "w-star-wars-the-rise-of-skywalker": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -27983,7 +28813,7 @@
 "tmdb": 181812,
 "trailer": "https://www.youtube.com/watch?v=8Qn_spdM5Zg",
 "tt": "tt2527338",
-"votes": 556587
+"votes": 556502
 },
 "w-street-fighter": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28008,7 +28838,7 @@
 "tmdb": 1153576,
 "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
 "tt": "tt27419420",
-"votes": 39414
+"votes": 39175
 },
 "w-suicide-squad": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28034,7 +28864,7 @@
 "tmdb": 297761,
 "trailer": "https://www.youtube.com/watch?v=m0Xb9BhfVjY",
 "tt": "tt1386697",
-"votes": 771925
+"votes": 771858
 },
 "w-superbad": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28058,7 +28888,7 @@
 "tmdb": 8363,
 "trailer": "https://www.youtube.com/watch?v=LvKvus3vCEY",
 "tt": "tt0829482",
-"votes": 710235
+"votes": 710169
 },
 "w-supergirl": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28084,7 +28914,7 @@
 "tmdb": 1081003,
 "trailer": "https://www.youtube.com/watch?v=rbLyjarG_bU",
 "tt": "tt8814476",
-"votes": 128418
+"votes": 128227
 },
 "w-superman": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28110,7 +28940,7 @@
 "tmdb": 1061474,
 "trailer": "https://www.youtube.com/watch?v=MikgqM0LXr4",
 "tt": "tt5950044",
-"votes": 459478
+"votes": 459306
 },
 "w-tag": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28135,7 +28965,7 @@
 "tmdb": 455980,
 "trailer": "https://www.youtube.com/watch?v=kjC1zmZo30U",
 "tt": "tt2854926",
-"votes": 166661
+"votes": 166648
 },
 "w-talk-to-me": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28158,7 +28988,7 @@
 "rated": 1,
 "tmdb": 1118584,
 "tt": "tt10638522",
-"votes": 232355
+"votes": 232308
 },
 "w-tangled": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28188,7 +29018,7 @@
 "tmdb": 38757,
 "trailer": "https://www.youtube.com/watch?v=gsYKF8ecC8g",
 "tt": "tt0398286",
-"votes": 558740
+"votes": 558690
 },
 "w-tarzan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28218,7 +29048,7 @@
 "tmdb": 37135,
 "trailer": "https://www.youtube.com/watch?v=JYOMf4SS2oA",
 "tt": "tt0120855",
-"votes": 274623
+"votes": 274597
 },
 "w-taxi-driver": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28243,7 +29073,7 @@
 "tmdb": 103,
 "trailer": "https://www.youtube.com/watch?v=zdqCqDSTVNI",
 "tt": "tt0075314",
-"votes": 1052480
+"votes": 1052398
 },
 "w-ted": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28268,7 +29098,7 @@
 "tmdb": 72105,
 "trailer": "https://www.youtube.com/watch?v=xXDAs23aSQc",
 "tt": "tt1637725",
-"votes": 725514
+"votes": 725444
 },
 "w-ted-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28293,7 +29123,7 @@
 "tmdb": 214756,
 "trailer": "https://www.youtube.com/watch?v=mSG3R_2Uisw",
 "tt": "tt2637276",
-"votes": 269329
+"votes": 269287
 },
 "w-teenage-mutant-ninja-turtles-mutant-mayhem": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28319,7 +29149,7 @@
 "tmdb": 614930,
 "trailer": "https://www.youtube.com/watch?v=JhXRNRmuYcc",
 "tt": "tt8589698",
-"votes": 80082
+"votes": 80071
 },
 "w-tenet": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28345,7 +29175,7 @@
 "tmdb": 577922,
 "trailer": "https://www.youtube.com/watch?v=KJP5RunZUKk",
 "tt": "tt6723592",
-"votes": 720895
+"votes": 720778
 },
 "w-terminator-2-judgment-day": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28371,7 +29201,7 @@
 "tmdb": 280,
 "trailer": "https://www.youtube.com/watch?v=BuBD2s2NmEM",
 "tt": "tt0103064",
-"votes": 1315210
+"votes": 1315082
 },
 "w-terrifier": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -28395,7 +29225,7 @@
 "tmdb": 420634,
 "trailer": "https://www.youtube.com/watch?v=fN5j1MtGO2Q",
 "tt": "tt4281724",
-"votes": 101520
+"votes": 101491
 },
 "w-terrifier-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28419,7 +29249,7 @@
 "tmdb": 663712,
 "trailer": "https://www.youtube.com/watch?v=x5DhuDSArTI",
 "tt": "tt10403420",
-"votes": 87021
+"votes": 87004
 },
 "w-terrifier-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28443,7 +29273,7 @@
 "tmdb": 1034541,
 "trailer": "https://www.youtube.com/watch?v=0EDDtgWnSeY",
 "tt": "tt27911000",
-"votes": 67756
+"votes": 67727
 },
 "w-the-40-year-old-virgin": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28468,7 +29298,7 @@
 "tmdb": 6957,
 "trailer": "https://www.youtube.com/watch?v=QVucTi58nA8",
 "tt": "tt0405422",
-"votes": 512354
+"votes": 512318
 },
 "w-the-addams-family": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28493,7 +29323,7 @@
 "tmdb": 2907,
 "trailer": "https://www.youtube.com/watch?v=A6X4VAHdDVg",
 "tt": "tt0101272",
-"votes": 206059
+"votes": 206044
 },
 "w-the-amazing-spider-man-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28519,7 +29349,7 @@
 "tmdb": 102382,
 "trailer": "https://www.youtube.com/watch?v=DlM2CWNTQ84",
 "tt": "tt1872181",
-"votes": 616303
+"votes": 616183
 },
 "w-the-avengers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28545,7 +29375,7 @@
 "tmdb": 24428,
 "trailer": "https://www.youtube.com/watch?v=hIR8Ar-Z4hw",
 "tt": "tt0848228",
-"votes": 1602296
+"votes": 1601561
 },
 "w-the-babadook": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28570,7 +29400,7 @@
 "tmdb": 242224,
 "trailer": "https://www.youtube.com/watch?v=88DDAyYkvis",
 "tt": "tt2321549",
-"votes": 275929
+"votes": 275912
 },
 "w-the-babysitter": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28595,7 +29425,7 @@
 "tmdb": 419479,
 "trailer": "https://www.youtube.com/watch?v=27d5R9BVInU",
 "tt": "tt4225622",
-"votes": 126966
+"votes": 126948
 },
 "w-the-bad-guys-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28621,7 +29451,7 @@
 "tmdb": 1175942,
 "trailer": "https://www.youtube.com/watch?v=HvLHYox_Vq8",
 "tt": "tt30017619",
-"votes": 32937
+"votes": 32919
 },
 "w-the-batman": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28647,7 +29477,7 @@
 "tmdb": 414906,
 "trailer": "https://www.youtube.com/watch?v=vc7_mH2PWHs",
 "tt": "tt1877830",
-"votes": 964492
+"votes": 964268
 },
 "w-the-batman-part-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28695,7 +29525,7 @@
 "tmdb": 756999,
 "trailer": "https://www.youtube.com/watch?v=nQWAVkx8O74",
 "tt": "tt7144666",
-"votes": 276962
+"votes": 276912
 },
 "w-the-blair-witch-project": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28724,7 +29554,7 @@
 "tmdb": 2667,
 "trailer": "https://www.youtube.com/watch?v=AcTh2YItSaM",
 "tt": "tt0185937",
-"votes": 327629
+"votes": 327592
 },
 "w-the-boy-and-the-heron": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28750,7 +29580,7 @@
 "tmdb": 508883,
 "trailer": "https://www.youtube.com/watch?v=A002-b7IH2M",
 "tt": "tt6587046",
-"votes": 153690
+"votes": 153658
 },
 "w-the-boy-in-the-striped-pyjamas": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28776,7 +29606,7 @@
 "tmdb": 14574,
 "trailer": "https://www.youtube.com/watch?v=uwysOfnX2Qg",
 "tt": "tt0914798",
-"votes": 280742
+"votes": 280710
 },
 "w-the-breakfast-club": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28801,7 +29631,7 @@
 "tmdb": 2108,
 "trailer": "https://www.youtube.com/watch?v=c7VUZ29Ezcc",
 "tt": "tt0088847",
-"votes": 480532
+"votes": 480501
 },
 "w-the-brutalist": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28825,7 +29655,7 @@
 "tmdb": 549509,
 "trailer": "https://www.youtube.com/watch?v=GdRXPAHIEW4",
 "tt": "tt8999762",
-"votes": 168365
+"votes": 168324
 },
 "w-the-cabin-in-the-woods": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28850,7 +29680,7 @@
 "tmdb": 22970,
 "trailer": "https://www.youtube.com/watch?v=7NiAWF7VIFY",
 "tt": "tt1259521",
-"votes": 500999
+"votes": 500963
 },
 "w-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28876,7 +29706,7 @@
 "tmdb": 411,
 "trailer": "https://www.youtube.com/watch?v=3mKPrxjwF7A",
 "tt": "tt0363771",
-"votes": 467115
+"votes": 467008
 },
 "w-the-conjuring": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28901,7 +29731,7 @@
 "tmdb": 138843,
 "trailer": "https://www.youtube.com/watch?v=k10ETZ41q5o",
 "tt": "tt1457767",
-"votes": 640976
+"votes": 640900
 },
 "w-the-conjuring-the-devil-made-me-do-it": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28927,7 +29757,7 @@
 "tmdb": 423108,
 "trailer": "https://www.youtube.com/watch?v=tLFnRAzcaEc",
 "tt": "tt7069210",
-"votes": 176836
+"votes": 176804
 },
 "w-the-dark-knight": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28953,7 +29783,7 @@
 "tmdb": 155,
 "trailer": "https://www.youtube.com/watch?v=_PZpmTj1Q8Q",
 "tt": "tt0468569",
-"votes": 3263077
+"votes": 3262568
 },
 "w-the-dark-knight-rises": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -28979,7 +29809,7 @@
 "tmdb": 49026,
 "trailer": "https://www.youtube.com/watch?v=GAjBzu8ggi0",
 "tt": "tt1345836",
-"votes": 2045623
+"votes": 2045314
 },
 "w-the-devil-wears-prada": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29004,7 +29834,7 @@
 "tmdb": 350,
 "trailer": "https://www.youtube.com/watch?v=t4isatjZ0BM",
 "tt": "tt0458352",
-"votes": 579727
+"votes": 579653
 },
 "w-the-devil-wears-prada-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29029,7 +29859,7 @@
 "tmdb": 1314481,
 "trailer": "https://www.youtube.com/watch?v=PMd1at7OwiE",
 "tt": "tt33612209",
-"votes": 129106
+"votes": 128970
 },
 "w-the-dictator": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29053,7 +29883,7 @@
 "tmdb": 76493,
 "trailer": "https://www.youtube.com/watch?v=cYplvwBvGA4",
 "tt": "tt1645170",
-"votes": 376489
+"votes": 376439
 },
 "w-the-drama": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29079,7 +29909,7 @@
 "tmdb": 1325734,
 "trailer": "https://www.youtube.com/watch?v=0ZDzsH3XGFA",
 "tt": "tt33071426",
-"votes": 155595
+"votes": 155242
 },
 "w-the-emperor-s-new-groove": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29105,7 +29935,7 @@
 "tmdb": 11688,
 "trailer": "https://www.youtube.com/watch?v=Hjvy8vc39kw",
 "tt": "tt0120917",
-"votes": 255574
+"votes": 255552
 },
 "w-the-empire-strikes-back": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29131,7 +29961,7 @@
 "tmdb": 1891,
 "trailer": "https://www.youtube.com/watch?v=vU6L3jXt2r8",
 "tt": "tt0080684",
-"votes": 1538142
+"votes": 1537961
 },
 "w-the-falcon-and-the-winter-soldier": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -29147,7 +29977,7 @@
 "trailer": "https://www.youtube.com/watch?v=ojGHE581lsM",
 "tt": "tt9208876",
 "tv": 88396,
-"votes": 292273
+"votes": 292188
 },
 "w-the-fall-guy": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29173,7 +30003,7 @@
 "tmdb": 746036,
 "trailer": "https://www.youtube.com/watch?v=EySdVK0NK1Y",
 "tt": "tt1684562",
-"votes": 279249
+"votes": 279192
 },
 "w-the-fantastic-4-first-steps": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29199,7 +30029,7 @@
 "tmdb": 617126,
 "trailer": "https://www.youtube.com/watch?v=LJa5wv93YGM",
 "tt": "tt10676052",
-"votes": 313067
+"votes": 312333
 },
 "w-the-fast-and-the-furious": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29225,7 +30055,7 @@
 "tmdb": 9799,
 "trailer": "https://www.youtube.com/watch?v=iIU1xlDbbQk",
 "tt": "tt0232500",
-"votes": 471626
+"votes": 471566
 },
 "w-the-fast-and-the-furious-tokyo-drift": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29251,7 +30081,7 @@
 "tmdb": 9615,
 "trailer": "https://www.youtube.com/watch?v=K6RWbKMSDcg",
 "tt": "tt0463985",
-"votes": 342836
+"votes": 342775
 },
 "w-the-fate-of-the-furious": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29277,7 +30107,7 @@
 "tmdb": 337339,
 "trailer": "https://www.youtube.com/watch?v=iVdIiOKBPkg",
 "tt": "tt4630562",
-"votes": 281474
+"votes": 281447
 },
 "w-the-godfather": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29302,7 +30132,7 @@
 "tmdb": 238,
 "trailer": "https://www.youtube.com/watch?v=Ew9ngL1GZvs",
 "tt": "tt0068646",
-"votes": 2280025
+"votes": 2279750
 },
 "w-the-godfather-part-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29327,7 +30157,7 @@
 "tmdb": 240,
 "trailer": "https://www.youtube.com/watch?v=9O1Iy9od7-A",
 "tt": "tt0071562",
-"votes": 1528918
+"votes": 1528766
 },
 "w-the-godfather-part-iii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29353,7 +30183,7 @@
 "tmdb": 242,
 "trailer": "https://www.youtube.com/watch?v=qQR85-nGk2M",
 "tt": "tt0099674",
-"votes": 464641
+"votes": 464590
 },
 "w-the-grand-budapest-hotel": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29378,7 +30208,7 @@
 "tmdb": 120467,
 "trailer": "https://www.youtube.com/watch?v=G1jG8HUY4zI",
 "tt": "tt2278388",
-"votes": 995642
+"votes": 995551
 },
 "w-the-guardians-of-the-galaxy-holiday-special": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29404,7 +30234,7 @@
 "tmdb": 774752,
 "trailer": "https://www.youtube.com/watch?v=OYhFFQl4fLs",
 "tt": "tt13623136",
-"votes": 114229
+"votes": 114176
 },
 "w-the-hangover": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29428,7 +30258,7 @@
 "tmdb": 18785,
 "trailer": "https://www.youtube.com/watch?v=tlize92ffnY",
 "tt": "tt1119646",
-"votes": 954131
+"votes": 954011
 },
 "w-the-hangover-part-ii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29452,7 +30282,7 @@
 "tmdb": 45243,
 "trailer": "https://www.youtube.com/watch?v=ohF5ZO_zOYU",
 "tt": "tt1411697",
-"votes": 591430
+"votes": 591363
 },
 "w-the-hangover-part-iii": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29476,7 +30306,7 @@
 "tmdb": 109439,
 "trailer": "https://www.youtube.com/watch?v=96TelFMZwHc",
 "tt": "tt1951261",
-"votes": 372928
+"votes": 372877
 },
 "w-the-hateful-eight": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29502,7 +30332,7 @@
 "tmdb": 273248,
 "trailer": "https://www.youtube.com/watch?v=GRG7fAPksbg",
 "tt": "tt3460252",
-"votes": 737889
+"votes": 737806
 },
 "w-the-haunting-of-hill-house": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -29517,7 +30347,7 @@
 "trailer": "https://www.youtube.com/watch?v=E9RP7j6ltHM",
 "tt": "tt6763664",
 "tv": 72844,
-"votes": 343868
+"votes": 343812
 },
 "w-the-hobbit-an-unexpected-journey": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29543,7 +30373,7 @@
 "tmdb": 49051,
 "trailer": "https://www.youtube.com/watch?v=CXqZK-nbZ74",
 "tt": "tt0903624",
-"votes": 944705
+"votes": 944600
 },
 "w-the-hobbit-the-battle-of-the-five-armies": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29569,7 +30399,7 @@
 "tmdb": 122917,
 "trailer": "https://www.youtube.com/watch?v=Y6Fv5StfAxA",
 "tt": "tt2310332",
-"votes": 631719
+"votes": 631630
 },
 "w-the-hobbit-the-desolation-of-smaug": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29595,7 +30425,7 @@
 "tmdb": 57158,
 "trailer": "https://www.youtube.com/watch?v=gAo95e7_XKA",
 "tt": "tt1170358",
-"votes": 767996
+"votes": 767901
 },
 "w-the-hunchback-of-notre-dame": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29625,7 +30455,7 @@
 "tmdb": 10545,
 "trailer": "https://www.youtube.com/watch?v=HUGraD-rxjk",
 "tt": "tt0116583",
-"votes": 188327
+"votes": 188310
 },
 "w-the-hunger-games": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29651,7 +30481,7 @@
 "tmdb": 70160,
 "trailer": "https://www.youtube.com/watch?v=wLGOaKY5STw",
 "tt": "tt1392170",
-"votes": 1119153
+"votes": 1118849
 },
 "w-the-hunger-games-catching-fire": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29677,7 +30507,7 @@
 "tmdb": 101299,
 "trailer": "https://www.youtube.com/watch?v=zoKj7TdJk98",
 "tt": "tt1951264",
-"votes": 802124
+"votes": 801907
 },
 "w-the-hunger-games-mockingjay-part-1": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29703,7 +30533,7 @@
 "tmdb": 131631,
 "trailer": "https://www.youtube.com/watch?v=IXshQ5mv1K8",
 "tt": "tt1951265",
-"votes": 569600
+"votes": 569421
 },
 "w-the-hunger-games-mockingjay-part-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29729,7 +30559,7 @@
 "tmdb": 131634,
 "trailer": "https://www.youtube.com/watch?v=SoKIqLEGhI0",
 "tt": "tt1951266",
-"votes": 436270
+"votes": 436114
 },
 "w-the-hunger-games-sunrise-on-the-reaping": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29755,7 +30585,7 @@
 "tmdb": 1300968,
 "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
 "tt": "tt32558705",
-"votes": 74043
+"votes": 73450
 },
 "w-the-hunger-games-the-ballad-of-songbirds-snakes": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29781,7 +30611,7 @@
 "tmdb": 695721,
 "trailer": "https://www.youtube.com/watch?v=NxW_X4kzeus",
 "tt": "tt10545296",
-"votes": 207748
+"votes": 207581
 },
 "w-the-incredible-hulk": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29807,7 +30637,7 @@
 "tmdb": 1724,
 "trailer": "https://www.youtube.com/watch?v=dz6eBeW19Lg",
 "tt": "tt0800080",
-"votes": 585472
+"votes": 585246
 },
 "w-the-incredibles": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29833,7 +30663,7 @@
 "tmdb": 9806,
 "trailer": "https://www.youtube.com/watch?v=sJCjKQQOqT0",
 "tt": "tt0317705",
-"votes": 926727
+"votes": 926591
 },
 "w-the-interview": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29862,7 +30692,7 @@
 "tmdb": 228967,
 "trailer": "https://www.youtube.com/watch?v=BJu0KYd5-_M",
 "tt": "tt2788710",
-"votes": 381997
+"votes": 381967
 },
 "w-the-intouchables": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29891,7 +30721,7 @@
 "tmdb": 77338,
 "trailer": "https://www.youtube.com/watch?v=dvdJ--DV0Uo",
 "tt": "tt1675434",
-"votes": 1052480
+"votes": 1052368
 },
 "w-the-invisible-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29917,7 +30747,7 @@
 "tmdb": 570670,
 "trailer": "https://www.youtube.com/watch?v=WO_FJdiY9dA",
 "tt": "tt1051906",
-"votes": 294498
+"votes": 294462
 },
 "w-the-iron-giant": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29943,7 +30773,7 @@
 "tmdb": 10386,
 "trailer": "https://www.youtube.com/watch?v=2izFEWmzPdk",
 "tt": "tt0129167",
-"votes": 269193
+"votes": 269143
 },
 "w-the-jungle-book": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29969,7 +30799,7 @@
 "tmdb": 9325,
 "trailer": "https://www.youtube.com/watch?v=qdkU9NmI0jA",
 "tt": "tt0061852",
-"votes": 217372
+"votes": 217348
 },
 "w-the-karate-kid": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -29994,7 +30824,7 @@
 "tmdb": 1885,
 "trailer": "https://www.youtube.com/watch?v=r_8Rw16uscg",
 "tt": "tt0087538",
-"votes": 277093
+"votes": 277065
 },
 "w-the-karate-kid-2010": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30020,7 +30850,7 @@
 "tmdb": 38575,
 "trailer": "https://www.youtube.com/watch?v=XY8amUImEu0",
 "tt": "tt1155076",
-"votes": 232237
+"votes": 232203
 },
 "w-the-killer": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30045,7 +30875,7 @@
 "tmdb": 800158,
 "trailer": "https://www.youtube.com/watch?v=5S7FR_HCg9g",
 "tt": "tt1136617",
-"votes": 230871
+"votes": 230828
 },
 "w-the-lighthouse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30071,7 +30901,7 @@
 "tmdb": 503919,
 "trailer": "https://www.youtube.com/watch?v=42_UHhpq530",
 "tt": "tt7984734",
-"votes": 316091
+"votes": 316011
 },
 "w-the-lion-king": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30101,7 +30931,7 @@
 "tmdb": 8587,
 "trailer": "https://www.youtube.com/watch?v=lFzVJEksoDY",
 "tt": "tt0110357",
-"votes": 1289805
+"votes": 1289656
 },
 "w-the-lion-king-1-": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30127,7 +30957,7 @@
 "tmdb": 11430,
 "trailer": "https://www.youtube.com/watch?v=p0DTnqn71WQ",
 "tt": "tt0318403",
-"votes": 52231
+"votes": 52219
 },
 "w-the-lion-king-2019": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30153,7 +30983,7 @@
 "tmdb": 420818,
 "trailer": "https://www.youtube.com/watch?v=7TavVZMewpY",
 "tt": "tt6105098",
-"votes": 297972
+"votes": 297942
 },
 "w-the-lion-king-ii-simba-s-pride": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30179,7 +31009,7 @@
 "tmdb": 9732,
 "trailer": "https://www.youtube.com/watch?v=gxrwh6WNMLU",
 "tt": "tt0120131",
-"votes": 84886
+"votes": 84874
 },
 "w-the-little-mermaid": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30205,7 +31035,7 @@
 "tmdb": 447277,
 "trailer": "https://www.youtube.com/watch?v=kpGo2_d3oYE",
 "tt": "tt5971474",
-"votes": 181563
+"votes": 181544
 },
 "w-the-little-mermaid-1989": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30235,7 +31065,7 @@
 "tmdb": 10144,
 "trailer": "https://www.youtube.com/watch?v=ZGZX5-PAwR8",
 "tt": "tt0097757",
-"votes": 317847
+"votes": 317818
 },
 "w-the-long-walk": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30261,7 +31091,7 @@
 "tmdb": 604079,
 "trailer": "https://www.youtube.com/watch?v=Toj3Zxun7aQ",
 "tt": "tt10374610",
-"votes": 160490
+"votes": 160399
 },
 "w-the-lord-of-the-rings-the-fellowship-of-the-ring": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30287,7 +31117,7 @@
 "tmdb": 120,
 "trailer": "https://www.youtube.com/watch?v=_nZdmwHrcnw",
 "tt": "tt0120737",
-"votes": 2261428
+"votes": 2261103
 },
 "w-the-lord-of-the-rings-the-return-of-the-king": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30313,7 +31143,7 @@
 "tmdb": 122,
 "trailer": "https://www.youtube.com/watch?v=zckJCxYxn1g",
 "tt": "tt0167260",
-"votes": 2215754
+"votes": 2215479
 },
 "w-the-lord-of-the-rings-the-two-towers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30339,7 +31169,7 @@
 "tmdb": 121,
 "trailer": "https://www.youtube.com/watch?v=nuTU5XcZTLA",
 "tt": "tt0167261",
-"votes": 2004378
+"votes": 2004125
 },
 "w-the-machinist": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30364,7 +31194,7 @@
 "tmdb": 4553,
 "trailer": "https://www.youtube.com/watch?v=7HPT9006wT8",
 "tt": "tt0361862",
-"votes": 449849
+"votes": 449817
 },
 "w-the-mandalorian-and-grogu": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30390,7 +31220,7 @@
 "tmdb": 1228710,
 "trailer": "https://www.youtube.com/watch?v=uwild1rw7Aw",
 "tt": "tt30825738",
-"votes": 131726
+"votes": 131535
 },
 "w-the-martian": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30416,7 +31246,7 @@
 "tmdb": 286217,
 "trailer": "https://www.youtube.com/watch?v=ej3ioOneTy8",
 "tt": "tt3659388",
-"votes": 1040300
+"votes": 1040180
 },
 "w-the-marvels": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30442,7 +31272,7 @@
 "tmdb": 609681,
 "trailer": "https://www.youtube.com/watch?v=uwmDH12MAA4",
 "tt": "tt10676048",
-"votes": 177930
+"votes": 177719
 },
 "w-the-mask": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30468,7 +31298,7 @@
 "tmdb": 854,
 "trailer": "https://www.youtube.com/watch?v=uPrUiKgQVQk",
 "tt": "tt0110475",
-"votes": 483673
+"votes": 483604
 },
 "w-the-matrix": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30497,7 +31327,7 @@
 "tmdb": 603,
 "trailer": "https://www.youtube.com/watch?v=FVI84Dfx2-I",
 "tt": "tt0133093",
-"votes": 2302054
+"votes": 2301787
 },
 "w-the-maze-runner": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30523,7 +31353,7 @@
 "tmdb": 198663,
 "trailer": "https://www.youtube.com/watch?v=3b946aGm0zs",
 "tt": "tt1790864",
-"votes": 579034
+"votes": 578920
 },
 "w-the-menu": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30548,7 +31378,7 @@
 "tmdb": 593643,
 "trailer": "https://www.youtube.com/watch?v=C_uTkUGcHv4",
 "tt": "tt9764362",
-"votes": 527229
+"votes": 527108
 },
 "w-the-mitchells-vs-the-machines": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30574,7 +31404,7 @@
 "tmdb": 501929,
 "trailer": "https://www.youtube.com/watch?v=_ak5dFt8Ar0",
 "tt": "tt7979580",
-"votes": 146749
+"votes": 146726
 },
 "w-the-muppets": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30626,7 +31456,7 @@
 "tmdb": 9479,
 "trailer": "https://www.youtube.com/watch?v=IoYahD_xNR0",
 "tt": "tt0107688",
-"votes": 423327
+"votes": 423225
 },
 "w-the-notebook": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30651,7 +31481,7 @@
 "tmdb": 11036,
 "trailer": "https://www.youtube.com/watch?v=FC6biTjEyZw",
 "tt": "tt0332280",
-"votes": 710230
+"votes": 710116
 },
 "w-the-odyssey": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30677,7 +31507,7 @@
 "tmdb": 1368337,
 "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
 "tt": "tt33764258",
-"votes": 638141
+"votes": 636643
 },
 "w-the-perks-of-being-a-wallflower": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30701,7 +31531,7 @@
 "tmdb": 84892,
 "trailer": "https://www.youtube.com/watch?v=x0nTfbg24Qs",
 "tt": "tt1659337",
-"votes": 612324
+"votes": 612250
 },
 "w-the-phoenician-scheme": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30727,7 +31557,7 @@
 "tmdb": 1137350,
 "trailer": "https://www.youtube.com/watch?v=GEuMnPl2WI4",
 "tt": "tt30840798",
-"votes": 76273
+"votes": 76226
 },
 "w-the-pianist": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30752,7 +31582,7 @@
 "tmdb": 423,
 "trailer": "https://www.youtube.com/watch?v=og9hFxxdSOg",
 "tt": "tt0253474",
-"votes": 1035467
+"votes": 1035356
 },
 "w-the-polar-express": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30778,7 +31608,7 @@
 "tmdb": 5255,
 "trailer": "https://www.youtube.com/watch?v=f0oyHtZiJJs",
 "tt": "tt0338348",
-"votes": 279753
+"votes": 279477
 },
 "w-the-prestige": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30804,7 +31634,7 @@
 "tmdb": 1124,
 "trailer": "https://www.youtube.com/watch?v=evIumJkQ8c4",
 "tt": "tt0482571",
-"votes": 1649373
+"votes": 1649132
 },
 "w-the-princess-and-the-frog": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30834,7 +31664,7 @@
 "tmdb": 10198,
 "trailer": "https://www.youtube.com/watch?v=uQBy6jqbmlU",
 "tt": "tt0780521",
-"votes": 192562
+"votes": 192544
 },
 "w-the-purge": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30860,7 +31690,7 @@
 "tmdb": 158015,
 "trailer": "https://www.youtube.com/watch?v=aDLGd42PXls",
 "tt": "tt2184339",
-"votes": 268689
+"votes": 268649
 },
 "w-the-purge-election-year": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30886,7 +31716,7 @@
 "tmdb": 316727,
 "trailer": "https://www.youtube.com/watch?v=9rqIJcY9hMc",
 "tt": "tt4094724",
-"votes": 122330
+"votes": 122311
 },
 "w-the-queen-s-gambit": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -30900,7 +31730,7 @@
 "trailer": "https://www.youtube.com/watch?v=oZn3qSgmLqI",
 "tt": "tt10048342",
 "tv": 87739,
-"votes": 687918
+"votes": 687821
 },
 "w-the-revenant": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30926,7 +31756,7 @@
 "tmdb": 281957,
 "trailer": "https://www.youtube.com/watch?v=EhffABvfAW0",
 "tt": "tt1663202",
-"votes": 972258
+"votes": 972151
 },
 "w-the-road-to-el-dorado": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30956,7 +31786,7 @@
 "tmdb": 10501,
 "trailer": "https://www.youtube.com/watch?v=JcOfJwN0bdY",
 "tt": "tt0138749",
-"votes": 121935
+"votes": 121926
 },
 "w-the-running-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -30982,7 +31812,7 @@
 "tmdb": 798645,
 "trailer": "https://www.youtube.com/watch?v=_iHJHYjq7XI",
 "tt": "tt14107334",
-"votes": 130016
+"votes": 129955
 },
 "w-the-shape-of-water": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31008,7 +31838,7 @@
 "tmdb": 399055,
 "trailer": "https://www.youtube.com/watch?v=oRKnlUanptY",
 "tt": "tt5580390",
-"votes": 483777
+"votes": 483734
 },
 "w-the-shawshank-redemption": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31033,7 +31863,7 @@
 "tmdb": 278,
 "trailer": "https://www.youtube.com/watch?v=PLl99DlL6b4",
 "tt": "tt0111161",
-"votes": 3276938
+"votes": 3276543
 },
 "w-the-shining": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31058,7 +31888,7 @@
 "tmdb": 694,
 "trailer": "https://www.youtube.com/watch?v=jAE7dNurHR4",
 "tt": "tt0081505",
-"votes": 1258704
+"votes": 1258566
 },
 "w-the-silence-of-the-lambs": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31084,7 +31914,7 @@
 "tmdb": 274,
 "trailer": "https://www.youtube.com/watch?v=6iB21hsprAQ",
 "tt": "tt0102926",
-"votes": 1773318
+"votes": 1773077
 },
 "w-the-simpsons-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31110,7 +31940,7 @@
 "tmdb": 35,
 "trailer": "https://www.youtube.com/watch?v=XPG0MqIcby8",
 "tt": "tt0462538",
-"votes": 366990
+"votes": 366979
 },
 "w-the-social-network": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31134,7 +31964,7 @@
 "tmdb": 37799,
 "trailer": "https://www.youtube.com/watch?v=rBCNU0XT9GY",
 "tt": "tt1285016",
-"votes": 837678
+"votes": 837601
 },
 "w-the-spongebob-movie-search-for-squarepants": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31160,7 +31990,7 @@
 "tmdb": 991494,
 "trailer": "https://www.youtube.com/watch?v=wS3mgDtELaU",
 "tt": "tt23572848",
-"votes": 10121
+"votes": 10118
 },
 "w-the-spongebob-movie-sponge-on-the-run": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31186,7 +32016,7 @@
 "tmdb": 400160,
 "trailer": "https://www.youtube.com/watch?v=s4TAfaddV4w",
 "tt": "tt4823776",
-"votes": 26690
+"votes": 26688
 },
 "w-the-spongebob-movie-sponge-out-of-water": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31216,7 +32046,7 @@
 "tmdb": 228165,
 "trailer": "https://www.youtube.com/watch?v=TGjbpO1toTc",
 "tt": "tt2279373",
-"votes": 69459
+"votes": 69452
 },
 "w-the-spongebob-squarepants-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31242,7 +32072,7 @@
 "tmdb": 11836,
 "trailer": "https://www.youtube.com/watch?v=Tv8xk7BKaNM",
 "tt": "tt0345950",
-"votes": 114186
+"votes": 114180
 },
 "w-the-substance": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31267,7 +32097,7 @@
 "tmdb": 933260,
 "trailer": "https://www.youtube.com/watch?v=lR5nlovVgvQ",
 "tt": "tt17526714",
-"votes": 480342
+"votes": 480234
 },
 "w-the-suicide-squad": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31293,7 +32123,7 @@
 "tmdb": 436969,
 "trailer": "https://www.youtube.com/watch?v=eg5ciqQzmK0",
 "tt": "tt6334354",
-"votes": 471438
+"votes": 471373
 },
 "w-the-super-mario-bros-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31323,7 +32153,7 @@
 "tmdb": 502356,
 "trailer": "https://www.youtube.com/watch?v=RjNcTBXTk4I",
 "tt": "tt6718170",
-"votes": 305940
+"votes": 305891
 },
 "w-the-super-mario-galaxy-movie": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31353,7 +32183,7 @@
 "tmdb": 1226863,
 "trailer": "https://www.youtube.com/watch?v=En5QZmL5R1s",
 "tt": "tt28650488",
-"votes": 83445
+"votes": 83316
 },
 "w-the-sword-in-the-stone": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31379,7 +32209,7 @@
 "tmdb": 9078,
 "trailer": "https://www.youtube.com/watch?v=ThOtoGV6ylU",
 "tt": "tt0057546",
-"votes": 116755
+"votes": 116748
 },
 "w-the-terminator": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31405,7 +32235,7 @@
 "tmdb": 218,
 "trailer": "https://www.youtube.com/watch?v=nGrW-OR2uDk",
 "tt": "tt0088247",
-"votes": 1028606
+"votes": 1028507
 },
 "w-the-truman-show": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31430,7 +32260,7 @@
 "tmdb": 37165,
 "trailer": "https://www.youtube.com/watch?v=N1VlDVRiFrk",
 "tt": "tt0120382",
-"votes": 1425886
+"votes": 1425675
 },
 "w-the-twilight-saga-breaking-dawn-part-1": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31456,7 +32286,7 @@
 "tmdb": 50619,
 "trailer": "https://www.youtube.com/watch?v=PQNLfo-SOR4",
 "tt": "tt1324999",
-"votes": 280343
+"votes": 280309
 },
 "w-the-twilight-saga-breaking-dawn-part-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31482,7 +32312,7 @@
 "tmdb": 50620,
 "trailer": "https://www.youtube.com/watch?v=bUXjqQ4GKRg",
 "tt": "tt1673434",
-"votes": 289299
+"votes": 289260
 },
 "w-the-twilight-saga-eclipse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31508,7 +32338,7 @@
 "tmdb": 24021,
 "trailer": "https://www.youtube.com/watch?v=hZxJzhIPTTg",
 "tt": "tt1325004",
-"votes": 289680
+"votes": 289639
 },
 "w-the-twilight-saga-new-moon": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31534,7 +32364,7 @@
 "tmdb": 18239,
 "trailer": "https://www.youtube.com/watch?v=q58iQSHhZGg",
 "tt": "tt1259571",
-"votes": 330572
+"votes": 330527
 },
 "w-the-whale": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31558,7 +32388,7 @@
 "tmdb": 785084,
 "trailer": "https://www.youtube.com/watch?v=nWiQodhMvz4",
 "tt": "tt13833688",
-"votes": 314393
+"votes": 314356
 },
 "w-the-wild-robot": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31584,7 +32414,7 @@
 "tmdb": 1184918,
 "trailer": "https://www.youtube.com/watch?v=VUCNBAmse04",
 "tt": "tt29623480",
-"votes": 245454
+"votes": 245362
 },
 "w-the-wind-rises": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31610,7 +32440,7 @@
 "tmdb": 149870,
 "trailer": "https://www.youtube.com/watch?v=q3kdZpeVbLM",
 "tt": "tt2013293",
-"votes": 116696
+"votes": 116675
 },
 "w-the-witch": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31660,7 +32490,7 @@
 "tmdb": 106646,
 "trailer": "https://www.youtube.com/watch?v=Slj4-Sv-YNA",
 "tt": "tt0993846",
-"votes": 1846163
+"votes": 1845920
 },
 "w-this-is-the-end": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31689,7 +32519,7 @@
 "tmdb": 109414,
 "trailer": "https://www.youtube.com/watch?v=kliQSsD_npo",
 "tt": "tt1245492",
-"votes": 461436
+"votes": 461407
 },
 "w-thor": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31715,7 +32545,7 @@
 "tmdb": 10195,
 "trailer": "https://www.youtube.com/watch?v=uHBnrJowBZE",
 "tt": "tt0800369",
-"votes": 996043
+"votes": 995699
 },
 "w-thor-love-and-thunder": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31741,7 +32571,7 @@
 "tmdb": 616037,
 "trailer": "https://www.youtube.com/watch?v=Go8nTmfrQd8",
 "tt": "tt10648342",
-"votes": 485245
+"votes": 484934
 },
 "w-thor-ragnarok": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31767,7 +32597,7 @@
 "tmdb": 284053,
 "trailer": "https://www.youtube.com/watch?v=ue80QwXMRHg",
 "tt": "tt3501632",
-"votes": 927081
+"votes": 926683
 },
 "w-thor-the-dark-world": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31793,7 +32623,7 @@
 "tmdb": 76338,
 "trailer": "https://www.youtube.com/watch?v=npvJ9FTgZbM",
 "tt": "tt1981115",
-"votes": 802475
+"votes": 802179
 },
 "w-thunderbolts-": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31819,7 +32649,7 @@
 "tmdb": 986056,
 "trailer": "https://www.youtube.com/watch?v=7rs_HhSA7XY",
 "tt": "tt20969586",
-"votes": 326452
+"votes": 325699
 },
 "w-tiger-king": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -31834,7 +32664,7 @@
 "trailer": "https://www.youtube.com/watch?v=acTdxsoa428",
 "tt": "tt11823076",
 "tv": 100698,
-"votes": 92130
+"votes": 92126
 },
 "w-top-gun-maverick": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31859,7 +32689,7 @@
 "tmdb": 361743,
 "trailer": "https://www.youtube.com/watch?v=Klc__shdj88",
 "tt": "tt1745960",
-"votes": 917905
+"votes": 917763
 },
 "w-toy-story": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31885,7 +32715,7 @@
 "tmdb": 862,
 "trailer": "https://www.youtube.com/watch?v=CxwTLktovTU",
 "tt": "tt0114709",
-"votes": 1211401
+"votes": 1211253
 },
 "w-toy-story-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31911,7 +32741,7 @@
 "tmdb": 863,
 "trailer": "https://www.youtube.com/watch?v=xNWSGRD5CzU",
 "tt": "tt0120363",
-"votes": 690654
+"votes": 690577
 },
 "w-toy-story-3": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31937,7 +32767,7 @@
 "tmdb": 10193,
 "trailer": "https://www.youtube.com/watch?v=6c3K7LhA9Yc",
 "tt": "tt0435761",
-"votes": 999801
+"votes": 999689
 },
 "w-toy-story-4": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31963,7 +32793,7 @@
 "tmdb": 301528,
 "trailer": "https://www.youtube.com/watch?v=Pl9JS8-gnWQ",
 "tt": "tt1979376",
-"votes": 335296
+"votes": 335212
 },
 "w-toy-story-5": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -31989,7 +32819,7 @@
 "tmdb": 1084244,
 "trailer": "https://www.youtube.com/watch?v=QftAW9TTmuQ",
 "tt": "tt29355505",
-"votes": 113981
+"votes": 113791
 },
 "w-train-to-busan": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32015,7 +32845,7 @@
 "tmdb": 396535,
 "trailer": "https://www.youtube.com/watch?v=4qm59Rcq1Fw",
 "tt": "tt5700672",
-"votes": 321021
+"votes": 320967
 },
 "w-transformers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32041,7 +32871,7 @@
 "tmdb": 1858,
 "trailer": "https://www.youtube.com/watch?v=ahYjx0rQvqQ",
 "tt": "tt0418279",
-"votes": 732355
+"votes": 732285
 },
 "w-transformers-age-of-extinction": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32067,7 +32897,7 @@
 "tmdb": 91314,
 "trailer": "https://www.youtube.com/watch?v=S30VkLn5a2o",
 "tt": "tt2109248",
-"votes": 356216
+"votes": 356185
 },
 "w-transformers-dark-of-the-moon": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32093,7 +32923,7 @@
 "tmdb": 38356,
 "trailer": "https://www.youtube.com/watch?v=XeUtb5L9iNE",
 "tt": "tt1399103",
-"votes": 463661
+"votes": 463618
 },
 "w-transformers-revenge-of-the-fallen": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32119,7 +32949,7 @@
 "tmdb": 8373,
 "trailer": "https://www.youtube.com/watch?v=fnXzKwUgDhg",
 "tt": "tt1055369",
-"votes": 462082
+"votes": 462038
 },
 "w-transformers-rise-of-the-beasts": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32145,7 +32975,7 @@
 "tmdb": 667538,
 "trailer": "https://www.youtube.com/watch?v=ZtuFgnxQMrA",
 "tt": "tt5090568",
-"votes": 135858
+"votes": 135842
 },
 "w-transformers-the-last-knight": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32171,7 +33001,7 @@
 "tmdb": 335988,
 "trailer": "https://www.youtube.com/watch?v=e_uBTsgRJlk",
 "tt": "tt3371366",
-"votes": 191701
+"votes": 191675
 },
 "w-twilight": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32197,7 +33027,7 @@
 "tmdb": 8966,
 "trailer": "https://www.youtube.com/watch?v=uxjNDE2fMjI",
 "tt": "tt1099212",
-"votes": 541639
+"votes": 541571
 },
 "w-uncharted": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32223,7 +33053,7 @@
 "tmdb": 335787,
 "trailer": "https://www.youtube.com/watch?v=l-LD16Yzi2c",
 "tt": "tt1464335",
-"votes": 311878
+"votes": 311829
 },
 "w-uncut-gems": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32253,7 +33083,7 @@
 "tmdb": 473033,
 "trailer": "https://www.youtube.com/watch?v=sXga1Oy0iRk",
 "tt": "tt5727208",
-"votes": 366206
+"votes": 366168
 },
 "w-untitled-star-wars-new-jedi-order-film": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32301,7 +33131,7 @@
 "tmdb": 14160,
 "trailer": "https://www.youtube.com/watch?v=Ajcdb4FAL7A",
 "tt": "tt1049413",
-"votes": 1267747
+"votes": 1267597
 },
 "w-us": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32326,7 +33156,7 @@
 "tmdb": 458723,
 "trailer": "https://www.youtube.com/watch?v=hNCmb-4oXJA",
 "tt": "tt6857112",
-"votes": 405139
+"votes": 405089
 },
 "w-venom": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32351,7 +33181,7 @@
 "tmdb": 335983,
 "trailer": "https://www.youtube.com/watch?v=xLCn88bfW1o",
 "tt": "tt1270797",
-"votes": 623612
+"votes": 623511
 },
 "w-venom-let-there-be-carnage": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32377,7 +33207,7 @@
 "tmdb": 580489,
 "trailer": "https://www.youtube.com/watch?v=GVwq2HlKYpE",
 "tt": "tt7097896",
-"votes": 316131
+"votes": 316052
 },
 "w-venom-the-last-dance": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32403,7 +33233,7 @@
 "tmdb": 912649,
 "trailer": "https://www.youtube.com/watch?v=FKBN1qAzW3s",
 "tt": "tt16366836",
-"votes": 169627
+"votes": 169557
 },
 "w-wake-up-dead-man": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32429,7 +33259,7 @@
 "tmdb": 812583,
 "trailer": "https://www.youtube.com/watch?v=0hc8yz5-d5Y",
 "tt": "tt14364480",
-"votes": 270495
+"votes": 270376
 },
 "w-wall-e": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32455,7 +33285,7 @@
 "tmdb": 10681,
 "trailer": "https://www.youtube.com/watch?v=geplBr2fcZc",
 "tt": "tt0910970",
-"votes": 1354615
+"votes": 1354455
 },
 "w-wallace-gromit-vengeance-most-fowl": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32485,7 +33315,7 @@
 "tmdb": 929204,
 "trailer": "https://www.youtube.com/watch?v=HUcZBhhzoMw",
 "tt": "tt17163970",
-"votes": 43680
+"votes": 43658
 },
 "w-wandavision": {
 "at": "2026-12-23T05:32:20.551019+00:00",
@@ -32501,7 +33331,7 @@
 "trailer": "https://www.youtube.com/watch?v=UBhlqe2OTt4",
 "tt": "tt9140560",
 "tv": 85271,
-"votes": 436109
+"votes": 435961
 },
 "w-war-for-the-planet-of-the-apes": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32527,7 +33357,7 @@
 "tmdb": 281338,
 "trailer": "https://www.youtube.com/watch?v=1TxqmlIv1Iw",
 "tt": "tt3450958",
-"votes": 332944
+"votes": 332908
 },
 "w-watchmen": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32553,7 +33383,7 @@
 "tmdb": 13183,
 "trailer": "https://www.youtube.com/watch?v=89xoXmHgG00",
 "tt": "tt0409459",
-"votes": 619897
+"votes": 619856
 },
 "w-we-re-the-millers": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32578,7 +33408,7 @@
 "tmdb": 138832,
 "trailer": "https://www.youtube.com/watch?v=O7NHfAzg7Yg",
 "tt": "tt1723121",
-"votes": 535003
+"votes": 534958
 },
 "w-weapons": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32603,7 +33433,7 @@
 "tmdb": 1078605,
 "trailer": "https://www.youtube.com/watch?v=QKHySfXqN0I",
 "tt": "tt26581740",
-"votes": 434525
+"votes": 434281
 },
 "w-werwulf": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32651,7 +33481,7 @@
 "tmdb": 244786,
 "trailer": "https://www.youtube.com/watch?v=Q7kZy3T6vRM",
 "tt": "tt2582802",
-"votes": 1199134
+"votes": 1198956
 },
 "w-whisper-of-the-heart": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32677,7 +33507,7 @@
 "tmdb": 37797,
 "trailer": "https://www.youtube.com/watch?v=J4lXUZTPAXg",
 "tt": "tt0113824",
-"votes": 86033
+"votes": 86022
 },
 "w-white-chicks": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32702,7 +33532,7 @@
 "tmdb": 12153,
 "trailer": "https://www.youtube.com/watch?v=aeVkbNka9HM",
 "tt": "tt0381707",
-"votes": 206000
+"votes": 205954
 },
 "w-wicked": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32728,7 +33558,7 @@
 "tmdb": 402431,
 "trailer": "https://www.youtube.com/watch?v=pqi45Qhq3CI",
 "tt": "tt1262426",
-"votes": 261676
+"votes": 261639
 },
 "w-wicked-for-good": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32754,7 +33584,7 @@
 "tmdb": 967941,
 "trailer": "https://www.youtube.com/watch?v=R2Xubj7lazE",
 "tt": "tt19847976",
-"votes": 77425
+"votes": 77395
 },
 "w-wonder-woman": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32780,7 +33610,7 @@
 "tmdb": 297762,
 "trailer": "https://www.youtube.com/watch?v=VSB4wGIdDwo",
 "tt": "tt0451279",
-"votes": 746894
+"votes": 746811
 },
 "w-wonka": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32806,7 +33636,7 @@
 "tmdb": 787699,
 "trailer": "https://www.youtube.com/watch?v=vCcGYxy6PNA",
 "tt": "tt6166392",
-"votes": 200534
+"votes": 200461
 },
 "w-wreck-it-ralph": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32832,7 +33662,7 @@
 "tmdb": 82690,
 "trailer": "https://www.youtube.com/watch?v=87E6N7ToCxs",
 "tt": "tt1772341",
-"votes": 509849
+"votes": 509791
 },
 "w-wuthering-heights": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32857,7 +33687,7 @@
 "tmdb": 1316092,
 "trailer": "https://www.youtube.com/watch?v=HWFdeoeBNV0",
 "tt": "tt32897959",
-"votes": 99830
+"votes": 99746
 },
 "w-x-men-days-of-future-past": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32883,7 +33713,7 @@
 "tmdb": 127585,
 "trailer": "https://www.youtube.com/watch?v=gsjtg7m1MMM",
 "tt": "tt1877832",
-"votes": 806060
+"votes": 805919
 },
 "w-you-can-see-everything": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32911,7 +33741,7 @@
 "tmdb": 1765072,
 "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
 "tt": "tt45368240",
-"votes": 99334
+"votes": 98451
 },
 "w-zombieland": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32936,7 +33766,7 @@
 "tmdb": 19908,
 "trailer": "https://www.youtube.com/watch?v=8m9EVP8X7N8",
 "tt": "tt1156398",
-"votes": 679122
+"votes": 679079
 },
 "w-zombieland-double-tap": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32962,7 +33792,7 @@
 "tmdb": 338967,
 "trailer": "https://www.youtube.com/watch?v=ZlW9yhUKlkQ",
 "tt": "tt1560220",
-"votes": 232236
+"votes": 232200
 },
 "w-zootopia": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -32992,7 +33822,7 @@
 "tmdb": 269149,
 "trailer": "https://www.youtube.com/watch?v=jWM0ct-OLsM",
 "tt": "tt2948356",
-"votes": 656281
+"votes": 656192
 },
 "w-zootopia-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
@@ -33022,6 +33852,6 @@
 "tmdb": 1084242,
 "trailer": "https://www.youtube.com/watch?v=sEgPQ7HKoBA",
 "tt": "tt26443597",
-"votes": 163212
+"votes": 163104
 }
 }
