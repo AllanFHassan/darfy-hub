@@ -47,6 +47,25 @@ def norm(s):
     return ' '.join(roman.get(w, w) for w in re.sub(r'[^a-z0-9]+', ' ', s).split())
 
 
+slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower())[:50]
+STATES = {'movie': ('Want to watch', 'Watched'), 'game': ('Wishlist', 'Backlog', 'Playing', 'Finished', 'Played', 'Dropped')}
+
+
+def add_log(lib, log):
+    """What was logged on the site itself wins over the copied lists. Returns the library and the titles turned down."""
+    by, no = {x['id']: x for x in lib}, set()
+    for i, v in (log.get('items') or {}).items():
+        k, t = v.get('kind'), str(v.get('title') or '').strip()[:120]
+        if k not in STATES or not t or not re.fullmatch(r'[\w-]{1,120}', i): continue
+        if v.get('gone'): no.add((k, norm(t))); by.pop(i, None); continue
+        x = by.setdefault(i, dict(id=i, t=t, y=str(v.get('year') or '')[:4], k=k, r=0, here=1))
+        x['st'] = v['status'] if v.get('status') in STATES[k] else STATES[k][0]
+        x['r'] = v['rating'] if v.get('rating') in [n / 2 for n in range(11)] else 0
+        if re.fullmatch(r'\d{4}-\d\d-\d\d', str(v.get('on') or '')): x['on'] = v['on']
+        if x['st'] in ('Watched', 'Finished', 'Played', 'Dropped'): x.pop('sn', None)
+    return list(by.values()), no
+
+
 def due(c, soon):
     age = (NOW - dt.datetime.fromisoformat(c['at'])).total_seconds() / 3600 if c.get('at') else 1e9
     return age > (12 if soon else 24 if not c.get('img') else 24 * 7)
@@ -138,7 +157,7 @@ def imdb(films, cache):
     for x in films:
         c = cache[x['id']]
         for t in [c['tt']] if c.get('tt') else [t[0] for t in c.get('_tt', [])]: need.setdefault(t, []).append(c)
-    if not need or (cache.get('_ratings') == TODAY and not todo and all('rated' in cache[x['id']] for x in films if cache[x['id']].get('tt'))): return
+    if not need or (cache.get('_ratings') == TODAY and all('rated' in cache[x['id']] and '_tt' not in cache[x['id']] for x in films if cache[x['id']].get('tt') or cache[x['id']].get('_tt'))): return
     score = {r[0]: (float(r[1]), int(r[2])) for r in tsv('title.ratings') if r[0] in need}
     for x in films:
         c = cache[x['id']]
@@ -157,13 +176,18 @@ class IGDB:
         body = urllib.parse.urlencode({'client_id': cid, 'client_secret': secret, 'grant_type': 'client_credentials'}).encode()
         s.h = {'Client-ID': cid, 'Authorization': 'Bearer ' + json.loads(get('https://id.twitch.tv/oauth2/token', body))['access_token']}
 
-    def games(s, q):
+    def ask(s, what, q):
         time.sleep(.27)
-        return json.loads(get('https://api.igdb.com/v4/games', q.encode(), s.h))
+        return json.loads(get('https://api.igdb.com/v4/' + what, q.encode(), s.h))
+
+    def games(s, q): return s.ask('games', q)
+
+
+GAME = 'fields name,url,summary,first_release_date,aggregated_rating,aggregated_rating_count,total_rating_count,cover.image_id,genres.name,collections.name,involved_companies.developer,involved_companies.company.name,videos.video_id,release_dates.*,release_dates.platform.abbreviation;'
 
 
 def game(x, c, db):
-    F = 'fields name,url,summary,first_release_date,aggregated_rating,aggregated_rating_count,total_rating_count,cover.image_id,genres.name,collections.name,involved_companies.developer,involved_companies.company.name,videos.video_id,release_dates.*,release_dates.platform.abbreviation;'
+    F = GAME
     if c.get('igdb'): hits = db.games(f"{F} where id = {int(c['igdb'])};")
     else:
         name = re.sub(r' \(remake\)$', '', x['t']).replace('"', '').replace('\\', '')
@@ -188,6 +212,77 @@ def game(x, c, db):
         first = max(sorted(set(days)), key=days.count)  # the day most platforms and regions share, not early access
         c['date'] = dt.datetime.fromtimestamp(first, dt.timezone.utc).date().isoformat()
         c['datekind'] = ', '.join(dict.fromkeys(r['platform']['abbreviation'] for r in exact if r['date'] == first and isinstance(r.get('platform'), dict) and r['platform'].get('abbreviation'))) or 'Game'
+
+
+def playtime(games, cache, db):
+    """Average hours to finish, as reported by players on IGDB."""
+    want = {cache[x['id']]['igdb']: cache[x['id']] for x in games if cache[x['id']].get('igdb') and cache[x['id']].get('hrs_at', '') < (NOW - dt.timedelta(days=20)).date().isoformat()}
+    ids = list(want)
+    for n in range(0, len(ids), 200):
+        part = ids[n:n + 200]
+        for h in db.ask('game_time_to_beats', f"fields *; where game_id = ({','.join(map(str, part))}); limit 500;"):
+            secs = h.get('normally') or h.get('hastily') or h.get('completely')
+            if secs and h.get('game_id') in want: want[h['game_id']]['hrs'] = max(1, round(secs / 3600))
+        for i in part: want[i]['hrs_at'] = TODAY
+
+
+# ---------- new titles that fit what you rated highest ----------
+def because(why): return [t for t, _ in sorted(why.items(), key=lambda w: -w[1])][:2]
+
+
+def rec_films(films, cache, key, no):
+    loved = [x for x in films if x['r'] >= 4.5 and cache[x['id']].get('tmdb')]
+    have, names = {cache[x['id']].get('tmdb') for x in films}, {norm(x['t']) for x in films} | {t for k, t in no if k == 'movie'}
+    pool = {}
+    for x in loved:
+        for n, h in enumerate(tmdb(f"/movie/{cache[x['id']]['tmdb']}/recommendations", key).get('results', [])):
+            if h['id'] in have or norm(h.get('title')) in names or h.get('vote_count', 0) < 500 or h.get('vote_average', 0) < 7 or (h.get('release_date') or '9') > TODAY: continue
+            w = (x['r'] - 3.5) * (1 - n / 40)
+            p = pool.setdefault(h['id'], [0, h, {}]); p[0] += w; p[2][x['t']] = w
+    out, series = [], {}
+    for score, h, why in sorted(pool.values(), key=lambda p: -(p[0] + p[1]['vote_average'] / 10)):
+        x = dict(id=f"r-m-{h['id']}", t=h['title'], y=(h.get('release_date') or '')[:4], k='movie', st='', r=0, because=because(why))
+        c = cache.setdefault(x['id'], {}); c['tmdb'] = h['id']
+        if not c.get('at'): movie(x, c, key); c['at'] = NOW.isoformat()
+        if c.get('col'):
+            series[c['col']] = series.get(c['col'], 0) + 1
+            if series[c['col']] > 1: continue  # only the first of a series
+        out.append(x)
+        if len(out) == 30: break
+    return out
+
+
+def rec_games(games, cache, db, no):
+    loved = {cache[x['id']]['igdb']: x for x in games if x['r'] >= 4.5 and cache[x['id']].get('igdb')}
+    if not loved: return []
+    have, names = {cache[x['id']].get('igdb') for x in games}, {norm(x['t']) for x in games} | {t for k, t in no if k == 'game'}
+    pool = {}
+    def vote(i, x, w):
+        if i in have: return
+        p = pool.setdefault(i, [0, {}]); p[0] += w; p[1][x['t']] = max(w, p[1].get(x['t'], 0))
+    for g in db.games(f"fields similar_games; where id = ({','.join(map(str, loved))}); limit 100;"):
+        for n, i in enumerate(g.get('similar_games', [])): vote(i, loved[g['id']], (loved[g['id']]['r'] - 3.5) * (1 - n / 30))
+    devs = {}
+    for x in loved.values():
+        for i, _ in cache[x['id']].get('devs', []): devs.setdefault(i, x)
+    base = f"first_release_date < {int(NOW.timestamp())} & version_parent = null & parent_game = null & total_rating_count > 60 & total_rating >= 78"
+    for g in db.games(f"fields involved_companies.company,involved_companies.developer; where involved_companies.company = ({','.join(map(str, devs))}) & {base}; sort total_rating desc; limit 200;") if devs else []:
+        for i in g.get('involved_companies', []):
+            if i.get('developer') and i.get('company') in devs: vote(g['id'], devs[i['company']], 1.3)
+    out, series, ids = [], {}, sorted(pool, key=lambda i: -pool[i][0])[:300]
+    rows = {g['id']: g for g in db.games(f"fields name,total_rating,first_release_date,collections; where id = ({','.join(map(str, ids))}) & {base}; limit 500;")} if ids else {}
+    for i in sorted(rows, key=lambda i: -(pool[i][0] + rows[i]['total_rating'] / 50)):
+        g, n = rows[i], norm(rows[i]['name'])
+        if n in names or any(len(m) > 6 and n.startswith(m + ' ') and re.search(r'edition|remaster|definitive|complete|director', n) for m in names): continue
+        cs = g.get('collections', [])
+        if any(series.get(q, 0) > 0 for q in cs): continue
+        for q in cs: series[q] = 1
+        x = dict(id=f'r-g-{i}', t=g['name'], y=str(dt.datetime.fromtimestamp(g['first_release_date'], dt.timezone.utc).year), k='game', st='', r=0, because=because(pool[i][1]))
+        c = cache.setdefault(x['id'], {}); c['igdb'] = i
+        if not c.get('at'): game(x, c, db); c['at'] = NOW.isoformat()
+        out.append(x)
+        if len(out) == 30: break
+    return out
 
 
 # ---------- what to play or watch next: sequels, and new work by people you like ----------
@@ -332,8 +427,17 @@ def merge_news(old, new, curated):
 def main():
     lib, cur, taste = load('library.json', []), load('curated.json', {}), load('taste.json', {'keywords': {}, 'needs_full_title': []})
     cache, old = load('cache.json', {}), load('news.json', [])
-    for x in lib: cache.setdefault(x['id'], {})
+    lib, no = add_log(lib, load('log.json', {}))
+    names = {(x['k'], norm(x['t'])) for x in lib}
+    steps = {}  # catch-up titles that are not in the library still deserve a picture and a length
+    for n in cur.get('next', []) + cache.get('_nextf', []) + cache.get('_nextg', []):
+        for q in n['steps']:
+            if (n['k'], norm(q['t'])) not in names:
+                i = f"s-{n['k'][0]}-{slug(q['t'])}-{q.get('y') or ''}"
+                steps[i] = dict(id=i, t=q['t'], y=q.get('y') or '', k=n['k'], st='Backlog', r=0)
+    for x in lib + list(steps.values()): cache.setdefault(x['id'], {})
     films, games = [x for x in lib if x['k'] == 'movie'], [x for x in lib if x['k'] == 'game']
+    more = lambda k: [x for x in steps.values() if x['k'] == k]
     status = {}
 
     def run(rows, fn, *a):
@@ -349,7 +453,13 @@ def main():
                 if bad > 8: raise RuntimeError('too many failures')
 
     key, cid, sec = (os.environ.get(k, '').strip() for k in ('TMDB_KEY', 'TWITCH_CLIENT_ID', 'TWITCH_CLIENT_SECRET'))
-    jobs = [('posters', key, lambda: run(films, movie, key)), ('games', cid and sec, lambda: run(games, game, IGDB(cid, sec))), ('imdb', True, lambda: imdb(films, cache))]
+    jobs = [('posters', key, lambda: run(films + more('movie'), movie, key)), ('games', cid and sec, lambda: run(games + more('game'), game, IGDB(cid, sec)))]
+    tried = f"{TODAY} {sum(x['r'] >= 4.5 for x in lib)} {len(lib)} {len(no)}"  # again tomorrow, or when something new is logged
+    if cache.get('_rec') != tried:
+        jobs += [('film ideas', key, lambda: cache.__setitem__('_recf', rec_films(films, cache, key, no))), ('game ideas', cid and sec, lambda: cache.__setitem__('_recg', rec_games(games, cache, IGDB(cid, sec), no)))]
+    ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
+    jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
+             ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []), cache))]
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
         jobs += [('next films', key, lambda: fresh('_nextf', lambda: next_films(films, cache, key))), ('next games', cid and sec, lambda: fresh('_nextg', lambda: next_games(games, cache, IGDB(cid, sec))))]
@@ -359,7 +469,8 @@ def main():
         except Exception as e: status[name] = 'failed'; log(name, 'failed:', type(e).__name__)  # no details: a URL could hold a key
 
     if status.get('next films') == 'ok' or status.get('next games') == 'ok': cache['_next'] = TODAY
-    extra = ('img', 'imdb', 'votes', 'critics', 'ov', 'trailer', 'date', 'datekind', 'genres', 'mins', 'url', 'tt')
+    if 'ok' in (status.get('film ideas'), status.get('game ideas')): cache['_rec'] = tried
+    extra = ('hrs', 'img', 'imdb', 'votes', 'critics', 'ov', 'trailer', 'date', 'datekind', 'genres', 'mins', 'url', 'tt')
     for x in lib: x.update({k: cache[x['id']][k] for k in extra if cache[x['id']].get(k)})
     idx = {(x['k'], norm(x['t'])): x for x in reversed(lib)}
 
@@ -392,13 +503,13 @@ def main():
         auto += [dict(t=r['t'], k='game', why='On your wishlist', note='Coming soon on ' + r['p'] + '.', score=None, url=r['url'], img=r.get('img'), id=r.get('id')) for r in soon]
         picks = auto or picks
     paths = [n for n in cur.get('next', []) if not n['d'] or n['d'] >= TODAY]
-    names = lambda n: norm(re.sub(r'^untitled ', '', n['t'], flags=re.I))
-    known = {(n['k'], names(n)): n for n in paths}
+    plain = lambda n: norm(re.sub(r'^untitled ', '', n['t'], flags=re.I))
+    known = {(n['k'], plain(n)): n for n in paths}
     for n in cache.get('_nextf', []) + cache.get('_nextg', []):
-        same = known.get((n['k'], names(n)))
+        same = known.get((n['k'], plain(n)))
         if same:  # keep the hand-written reason, take the picture and any new game date
             if n.get('img'): same['img'] = n['img']
-        elif not n['d'] or n['d'] >= TODAY: paths.append(n); known[(n['k'], names(n))] = n
+        elif not n['d'] or n['d'] >= TODAY: paths.append(n); known[(n['k'], plain(n))] = n
     for n in paths:
         x = find(n['k'], n['t'])
         if x:
@@ -407,11 +518,14 @@ def main():
             if x.get('date') and x['date'] >= TODAY and not near and not (n['when'] == 'Danish cinemas' and x['datekind'] != 'Danish cinemas'): n['d'], n['when'] = x['date'], x['datekind']
         for st in n['steps']:
             y = next((x for x in lib if x['k'] == n['k'] and x['t'] == st['t'] and (not st.get('y') or x['y'] == st['y'])), None)
-            if y: st.update({k: y[k] for k in ('img', 'imdb') if y.get(k)}, id=y['id'])
+            if y: st.update({k: y[k] for k in ('img', 'imdb', 'hrs', 'mins') if y.get(k)}, id=y['id'])
+            else: st.update({k: v for k, v in cache.get(f"s-{n['k'][0]}-{slug(st['t'])}-{st.get('y') or ''}", {}).items() if k in ('img', 'imdb', 'hrs', 'mins') and v})
     paths.sort(key=lambda n: (n['d'] or '9999', n['t']))
     news = merge_news(old, feeds(matcher(lib, taste)), cur.get('news', []))
     out = dict(updated=TODAY, at=NOW.isoformat(), status=status, picks=picks, news=news, releases=sorted((r for r in rel.values() if r['d'] >= TODAY), key=lambda r: r['d']),
-               later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib)
+               later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib,
+               ideas=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k) and k not in ('date', 'datekind')}) for x in ideas()
+                      if x['id'] in cache and (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no])
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), 'utf8')
     (DATA / 'cache.json').write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), 'utf8')
     (DATA / 'news.json').write_text(json.dumps([n for n in news if n.get('src')], ensure_ascii=False, indent=0), 'utf8')

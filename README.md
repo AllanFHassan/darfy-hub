@@ -13,3 +13,7 @@ Without them the site still works, just without pictures.
 
 Everything else updates by itself. This file holds what needs judgement: `picks`, `next` (what to play or watch before a follow-up, and why), `scores` (Metacritic) and `later`. Pushing a change starts an update.
 Do not edit `site/data.json`, `data/cache.json` or `data/news.json` by hand: the hourly run rewrites them.
+
+## The log (`data/log.json`)
+
+What you log on the site itself. The site writes it through GitHub with a token kept in your browser, and it wins over `library.json`.

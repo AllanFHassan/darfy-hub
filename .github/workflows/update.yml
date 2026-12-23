@@ -1,7 +1,7 @@
 name: Update site
 on:
   schedule:
-    - cron: '23 * * * *'   # every hour (GitHub may start it late when busy)
+    - cron: '7,37 * * * *'   # twice an hour (GitHub may start it late when busy)
   workflow_dispatch:
   push:
     branches: [main]
