@@ -1,5 +1,6 @@
 {
 "_basics": "2026-12-23",
+"_next": "2026-12-23",
 "_nextf": [
 {
 "by": "Series",
@@ -31,7 +32,7 @@
 },
 {
 "by": "Series",
-"d": "2029-12-21",
+"d": "2029-12-19",
 "img": "https://image.tmdb.org/t/p/w342/qzMYKnT4MG1d0gnhwytr4cKhUvS.jpg",
 "k": "movie",
 "steps": [
@@ -54,12 +55,12 @@
 ],
 "t": "Avatar 4",
 "url": "https://www.themoviedb.org/movie/216527",
-"when": "US date",
+"when": "First release date",
 "why": "You've seen Avatar."
 },
 {
 "by": "Series",
-"d": "2031-12-19",
+"d": "2031-12-17",
 "img": "https://image.tmdb.org/t/p/w342/rtmmvqkIC5zDMEd638Es2woxbz8.jpg",
 "k": "movie",
 "steps": [
@@ -82,7 +83,7 @@
 ],
 "t": "Avatar 5",
 "url": "https://www.themoviedb.org/movie/393209",
-"when": "US date",
+"when": "First release date",
 "why": "You've seen Avatar."
 },
 {
@@ -524,40 +525,13 @@
 },
 {
 "by": "Studio",
-"d": "2027-03-18",
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ct.jpg",
-"k": "game",
-"steps": [
-{
-"id": "g--kami-hd",
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co22s8.jpg",
-"note": "On your wishlist",
-"t": "Ōkami HD",
-"y": ""
-}
-],
-"t": "Resident Evil Requiem: Anniversary Kit",
-"url": "https://www.igdb.com/games/resident-evil-requiem-anniversary-kit",
-"when": "Release date",
-"why": "Capcom's next game. You gave Onimusha: Way of the Sword 4.5★."
-},
-{
-"by": "Studio",
 "d": "2027-04-23",
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codza5.jpg",
 "k": "game",
-"steps": [
-{
-"id": "g--kami-hd",
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co22s8.jpg",
-"note": "On your wishlist",
-"t": "Ōkami HD",
-"y": ""
-}
-],
+"steps": [],
 "t": "Mega Man: Dual Override",
 "url": "https://www.igdb.com/games/mega-man-dual-override",
-"when": "PC, PS4, PS5, XONE, Series X|S, Switch, Switch 2",
+"when": "Release date",
 "why": "Capcom's next game. You gave Onimusha: Way of the Sword 4.5★."
 },
 {
@@ -582,15 +556,7 @@
 "d": "",
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxvt.jpg",
 "k": "game",
-"steps": [
-{
-"id": "g--kami-hd",
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co22s8.jpg",
-"note": "On your wishlist",
-"t": "Ōkami HD",
-"y": ""
-}
-],
+"steps": [],
 "t": "Dead Rising Wreckoning",
 "url": "https://www.igdb.com/games/dead-rising-wreckoning",
 "when": "2028",
@@ -838,6 +804,7 @@
 "url": "https://www.igdb.com/games/among-us"
 },
 "g-ananta": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [],
 "date": "2027-01-15",
 "datekind": "Android, iOS, PC, PS5",
@@ -3536,6 +3503,7 @@
 "url": "https://www.igdb.com/games/enter-the-gungeon"
 },
 "g-fable": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 92,
@@ -3747,6 +3715,7 @@
 "url": "https://www.igdb.com/games/final-fantasy-vii-remake"
 },
 "g-final-fantasy-vii-revelation": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 9321,
@@ -4150,7 +4119,32 @@
 "trailer": "https://www.youtube.com/watch?v=kgXVLw6qpFM",
 "url": "https://www.igdb.com/games/garry-s-mod"
 },
-"g-genshin-impact": {},
+"g-genshin-impact": {
+"at": "2026-12-23T06:15:31.473901+00:00",
+"cols": [],
+"critics": 83,
+"date": "2020-09-28",
+"datekind": "Android, iOS, PC, PS4",
+"devs": [
+[
+41907,
+"HoYoverse"
+],
+[
+40242,
+"Cognosphere"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 119277,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9dy.jpg",
+"ov": "Genshin Impact is an open-world action RPG, where you embark on a journey across Teyvat to find your lost sibling and seek answers from The Seven, the gods of each element. Explore this wondrous world, join forces with a diverse range of characters, and unravel the countless mysteries that Teyvat holds...",
+"trailer": "https://www.youtube.com/watch?v=5DuZblVxG3I",
+"url": "https://www.igdb.com/games/genshin-impact"
+},
 "g-geometry-dash": {
 "at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
@@ -4371,6 +4365,7 @@
 "url": "https://www.igdb.com/games/god-of-war-iii"
 },
 "g-god-of-war-laufey": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 70,
@@ -4964,6 +4959,7 @@
 "url": "https://www.igdb.com/games/injustice-2"
 },
 "g-injustice-3": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 2179,
@@ -5503,6 +5499,7 @@
 "url": "https://www.igdb.com/games/kirby-and-the-forgotten-land"
 },
 "g-kirby-and-the-world-beyond": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 244,
@@ -5839,6 +5836,7 @@
 "url": "https://www.igdb.com/games/little-nightmares-ii"
 },
 "g-lords-of-the-fallen-ii": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 2320,
@@ -6353,6 +6351,7 @@
 "url": "https://www.igdb.com/games/marvel-tokon-fighting-souls"
 },
 "g-mega-man-dual-override": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 337,
@@ -6484,6 +6483,7 @@
 "url": "https://www.igdb.com/games/metaphor-refantazio"
 },
 "g-metro-2039": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 82,
@@ -6576,6 +6576,7 @@
 "url": "https://www.igdb.com/games/metroid-prime-4-beyond"
 },
 "g-metroid-ravenous": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 243,
@@ -7087,7 +7088,33 @@
 "trailer": "https://www.youtube.com/watch?v=KXGm-JaxY54",
 "url": "https://www.igdb.com/games/nioh-3"
 },
-"g-no-more-heroes": {},
+"g-no-more-heroes": {
+"at": "2026-12-23T06:15:31.473901+00:00",
+"cols": [
+[
+467,
+"No More Heroes"
+]
+],
+"critics": 81,
+"date": "2007-12-06",
+"datekind": "Wii",
+"devs": [
+[
+845,
+"Grasshopper Manufacture"
+]
+],
+"genres": [
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"igdb": 2272,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobloo.jpg",
+"ov": "The journey to become the #1 assassin begins with a single slice. No More Heroes is the story of Travis Touchdown. He has received orders to kill a vagabond. In front of him appears the handsome assassin Helter Skelter. After a fierce skirmish, Travis eliminates Skelter, upon which Silvia Christel arrives. She informs Travis that his victory was done without UAA permission, but he nonetheless becomes the 11th best as",
+"trailer": "https://www.youtube.com/watch?v=nIEUDtEN3iE",
+"url": "https://www.igdb.com/games/no-more-heroes"
+},
 "g-no-more-heroes-2-desperate-struggle": {
 "at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
@@ -7584,6 +7611,7 @@
 "url": "https://www.igdb.com/games/persona-3-reload"
 },
 "g-persona-4-revival": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 552,
@@ -8009,7 +8037,37 @@
 "trailer": "https://www.youtube.com/watch?v=XBmgAp_PlgI",
 "url": "https://www.igdb.com/games/pokemon-firered-version"
 },
-"g-pok-mon-go": {},
+"g-pok-mon-go": {
+"at": "2026-12-23T06:15:31.473901+00:00",
+"cols": [
+[
+314,
+"Pokémon"
+]
+],
+"critics": 63,
+"date": "2016-07-06",
+"datekind": "Android",
+"devs": [
+[
+5054,
+"Niantic Labs"
+],
+[
+1074,
+"The Pokémon Company"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Simulator"
+],
+"igdb": 12515,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gmb.jpg",
+"ov": "Pokémon Go is an augmented reality mobile game that uses GPS to let players locate, capture, train, and battle Pokémon in real-world locations. Players explore their physical surroundings to find PokéStops for items, battle at Gyms for team control, participate in Raid Battles cooperatively, and compete in the Go Battle League's player-versus-player format. The game is free-to-play with in-app purchases and features ",
+"trailer": "https://www.youtube.com/watch?v=ejLVzsmjEJU",
+"url": "https://www.igdb.com/games/pokemon-go"
+},
 "g-pok-mon-heartgold-version": {
 "at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
@@ -9735,6 +9793,7 @@
 "url": "https://www.igdb.com/games/spore-hero"
 },
 "g-spyro-a-realm-beyond": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 322,
@@ -9961,6 +10020,7 @@
 "url": "https://www.igdb.com/games/stellar-blade-blood-rain"
 },
 "g-stranger-than-heaven": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 380,
@@ -10769,6 +10829,7 @@
 "url": "https://www.igdb.com/games/the-blood-of-dawnwalker"
 },
 "g-the-duskbloods": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [],
 "date": "2027-03-18",
 "datekind": "Switch 2",
@@ -11266,6 +11327,7 @@
 "url": "https://www.igdb.com/games/tomb-raider-catalyst"
 },
 "g-tomb-raider-legacy-of-atlantis": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 183,
@@ -11395,6 +11457,7 @@
 "url": "https://www.igdb.com/games/until-dawn"
 },
 "g-until-dawn-2": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "cols": [
 [
 1819,
@@ -20964,6 +21027,7 @@
 "votes": 445385
 },
 "w-nausica-of-the-valley-of-the-wind": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "tv": null
 },
 "w-neighbors": {
@@ -23125,6 +23189,7 @@
 "votes": 1618212
 },
 "w-school-of-rock": {
+"at": "2026-12-23T06:15:31.473901+00:00",
 "tv": null
 },
 "w-scooby-doo": {
