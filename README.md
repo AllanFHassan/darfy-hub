@@ -8,3 +8,8 @@ A personal page that updates itself every hour with posters, IMDb ratings, relea
 
 Keys live in Settings > Secrets and variables > Actions, never in these files: `TMDB_KEY`, `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET`.
 Without them the site still works, just without pictures.
+
+## Hand-picked parts (`data/curated.json`)
+
+Everything else updates by itself. This file holds what needs judgement: `picks`, `next` (what to play or watch before a follow-up, and why), `scores` (Metacritic) and `later`. Pushing a change starts an update.
+Do not edit `site/data.json`, `data/cache.json` or `data/news.json` by hand: the hourly run rewrites them.

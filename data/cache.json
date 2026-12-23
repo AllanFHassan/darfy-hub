@@ -1,6 +1,5 @@
 {
 "_basics": "2026-12-23",
-"_next": "2026-12-23",
 "_nextf": [
 {
 "by": "Series",
@@ -839,7 +838,6 @@
 "url": "https://www.igdb.com/games/among-us"
 },
 "g-ananta": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [],
 "date": "2027-01-15",
 "datekind": "Android, iOS, PC, PS5",
@@ -3538,7 +3536,6 @@
 "url": "https://www.igdb.com/games/enter-the-gungeon"
 },
 "g-fable": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 92,
@@ -3750,7 +3747,6 @@
 "url": "https://www.igdb.com/games/final-fantasy-vii-remake"
 },
 "g-final-fantasy-vii-revelation": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 9321,
@@ -4154,9 +4150,7 @@
 "trailer": "https://www.youtube.com/watch?v=kgXVLw6qpFM",
 "url": "https://www.igdb.com/games/garry-s-mod"
 },
-"g-genshin-impact": {
-"at": "2026-12-23T06:11:01.669093+00:00"
-},
+"g-genshin-impact": {},
 "g-geometry-dash": {
 "at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
@@ -4377,7 +4371,6 @@
 "url": "https://www.igdb.com/games/god-of-war-iii"
 },
 "g-god-of-war-laufey": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 70,
@@ -4971,7 +4964,6 @@
 "url": "https://www.igdb.com/games/injustice-2"
 },
 "g-injustice-3": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 2179,
@@ -5511,7 +5503,6 @@
 "url": "https://www.igdb.com/games/kirby-and-the-forgotten-land"
 },
 "g-kirby-and-the-world-beyond": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 244,
@@ -5848,7 +5839,6 @@
 "url": "https://www.igdb.com/games/little-nightmares-ii"
 },
 "g-lords-of-the-fallen-ii": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 2320,
@@ -6363,7 +6353,6 @@
 "url": "https://www.igdb.com/games/marvel-tokon-fighting-souls"
 },
 "g-mega-man-dual-override": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 337,
@@ -6495,7 +6484,6 @@
 "url": "https://www.igdb.com/games/metaphor-refantazio"
 },
 "g-metro-2039": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 82,
@@ -6588,7 +6576,6 @@
 "url": "https://www.igdb.com/games/metroid-prime-4-beyond"
 },
 "g-metroid-ravenous": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 243,
@@ -7100,9 +7087,7 @@
 "trailer": "https://www.youtube.com/watch?v=KXGm-JaxY54",
 "url": "https://www.igdb.com/games/nioh-3"
 },
-"g-no-more-heroes": {
-"at": "2026-12-23T06:11:01.669093+00:00"
-},
+"g-no-more-heroes": {},
 "g-no-more-heroes-2-desperate-struggle": {
 "at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
@@ -7599,7 +7584,6 @@
 "url": "https://www.igdb.com/games/persona-3-reload"
 },
 "g-persona-4-revival": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 552,
@@ -8025,9 +8009,7 @@
 "trailer": "https://www.youtube.com/watch?v=XBmgAp_PlgI",
 "url": "https://www.igdb.com/games/pokemon-firered-version"
 },
-"g-pok-mon-go": {
-"at": "2026-12-23T06:11:01.669093+00:00"
-},
+"g-pok-mon-go": {},
 "g-pok-mon-heartgold-version": {
 "at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
@@ -9753,7 +9735,6 @@
 "url": "https://www.igdb.com/games/spore-hero"
 },
 "g-spyro-a-realm-beyond": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 322,
@@ -9980,7 +9961,6 @@
 "url": "https://www.igdb.com/games/stellar-blade-blood-rain"
 },
 "g-stranger-than-heaven": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 380,
@@ -10789,7 +10769,6 @@
 "url": "https://www.igdb.com/games/the-blood-of-dawnwalker"
 },
 "g-the-duskbloods": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [],
 "date": "2027-03-18",
 "datekind": "Switch 2",
@@ -11287,7 +11266,6 @@
 "url": "https://www.igdb.com/games/tomb-raider-catalyst"
 },
 "g-tomb-raider-legacy-of-atlantis": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 183,
@@ -11417,7 +11395,6 @@
 "url": "https://www.igdb.com/games/until-dawn"
 },
 "g-until-dawn-2": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "cols": [
 [
 1819,
@@ -20987,7 +20964,6 @@
 "votes": 445385
 },
 "w-nausica-of-the-valley-of-the-wind": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "tv": null
 },
 "w-neighbors": {
@@ -23149,7 +23125,6 @@
 "votes": 1618212
 },
 "w-school-of-rock": {
-"at": "2026-12-23T06:11:01.669093+00:00",
 "tv": null
 },
 "w-scooby-doo": {

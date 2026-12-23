@@ -99,6 +99,9 @@ def movie(x, c, key):
             return min(ok)[4] if ok else None
         found = best(tmdb('/search/movie', key, query=x['t'], primary_release_year=x['y'])['results']) if x.get('y') else None
         found = found or best(tmdb('/search/movie', key, query=x['t'])['results'])
+        if not found and c.get('tt'):
+            hit = tmdb(f"/find/{c['tt']}", key, external_source='imdb_id').get('movie_results', [])
+            found = hit[0]['id'] if hit else None
         if not found:
             c['tv'] = best(tmdb('/search/tv', key, query=x['t'])['results'])
             if c['tv']: return show(c, key)
@@ -166,6 +169,7 @@ def game(x, c, db):
         name = re.sub(r' \(remake\)$', '', x['t']).replace('"', '').replace('\\', '')
         name = re.sub(r': Nintendo Switch 2 Edition$', '', name)
         hits = [h for h in db.games(f'search "{name}"; {F} limit 25;') if norm(h['name']) == norm(name)]
+        hits = hits or [h for h in db.games(f'{F} where name ~ "{name}"; limit 10;') if norm(h['name']) == norm(name)]
         if 'remake' in x['t'].lower() or x['st'] == 'Wishlist': hits.sort(key=lambda h: -(h.get('first_release_date') or 9e9))
         else: hits.sort(key=lambda h: -(h.get('total_rating_count') or 0))
     if not hits: return
@@ -180,7 +184,8 @@ def game(x, c, db):
     exact = [r for r in g.get('release_dates', []) if r.get('date') and r.get('date_format', r.get('category')) == 0]
     c['date'] = c['datekind'] = None
     if exact:
-        first = min(r['date'] for r in exact)
+        days = [r['date'] for r in exact]
+        first = max(sorted(set(days)), key=days.count)  # the day most platforms and regions share, not early access
         c['date'] = dt.datetime.fromtimestamp(first, dt.timezone.utc).date().isoformat()
         c['datekind'] = ', '.join(dict.fromkeys(r['platform']['abbreviation'] for r in exact if r['date'] == first and isinstance(r.get('platform'), dict) and r['platform'].get('abbreviation'))) or 'Game'
 
@@ -238,7 +243,7 @@ def next_games(games, cache, db):
         for n in range(0, len(ids), 40):
             q = where.format(','.join(map(str, ids[n:n + 40])))
             for g in db.games(f'{F} where {q} & first_release_date > {now} & version_parent = null; sort first_release_date asc; limit 100;'):
-                if g['id'] in out: continue
+                if g['id'] in out or re.search(r'\b(kit|bundle|pack|soundtrack|edition|pass)\b', g['name'], re.I): continue
                 hit = g.get('collections', []) if kind == 'Series' else [i['company'] for i in g.get('involved_companies', []) if i.get('developer')]
                 hit = [h['id'] if isinstance(h, dict) else h for h in hit]
                 me = next((i for i in hit if i in group), None)
@@ -248,6 +253,7 @@ def next_games(games, cache, db):
                 field = 'cols' if kind == 'Series' else 'devs'
                 steps = [dict(t=x['t'], y='', note='In your backlog' if x['st'] == 'Backlog' else 'On your wishlist') for x in games
                          if x['st'] in ('Backlog', 'Wishlist') and any(i == me for i, _ in cache[x['id']].get(field, [])) and (cache[x['id']].get('date') or '9') < TODAY]
+                if kind == 'Studio' and name in ('Capcom', 'Nintendo', 'Square Enix', 'Ubisoft', 'Sega', 'Bandai Namco Entertainment', 'Electronic Arts', 'Konami'): steps = []  # too big for "same studio" to mean much
                 d = dt.datetime.fromtimestamp(g['first_release_date'], dt.timezone.utc).date().isoformat()
                 late = d[5:] in ('12-31', '03-31', '06-30', '09-30')  # IGDB's way of saying "sometime by then"
                 rate = f"You gave {best['t']} {best['r']:g}★." if best.get('r') else f"You're playing {best['t']}."
@@ -371,6 +377,7 @@ def main():
         if x.get('date') and x['st'] in ('Wishlist', 'Want to watch'):
             was = rel.get(x['id'])
             if x['date'] >= TODAY:
+                if was and was.get('d') and abs((dt.date.fromisoformat(was['d']) - dt.date.fromisoformat(x['date'])).days) <= 7: continue  # small gaps are early access or time zones
                 # a hand-checked Danish date beats a US one from the database
                 if was and was['p'] == 'Danish cinemas' and x['datekind'] != 'Danish cinemas': continue
                 rel[x['id']] = dict(d=x['date'], k=x['k'], t=x['t'], p=x['datekind'], mine=0, id=x['id'], img=x.get('img'),
@@ -396,7 +403,8 @@ def main():
         x = find(n['k'], n['t'])
         if x:
             if x.get('img'): n.setdefault('img', x['img'])
-            if x.get('date') and x['date'] >= TODAY and not (n['when'] == 'Danish cinemas' and x['datekind'] != 'Danish cinemas'): n['d'], n['when'] = x['date'], x['datekind']
+            near = n['d'] and x.get('date') and abs((dt.date.fromisoformat(n['d']) - dt.date.fromisoformat(x['date'])).days) <= 7
+            if x.get('date') and x['date'] >= TODAY and not near and not (n['when'] == 'Danish cinemas' and x['datekind'] != 'Danish cinemas'): n['d'], n['when'] = x['date'], x['datekind']
         for st in n['steps']:
             y = next((x for x in lib if x['k'] == n['k'] and x['t'] == st['t'] and (not st.get('y') or x['y'] == st['y'])), None)
             if y: st.update({k: y[k] for k in ('img', 'imdb') if y.get(k)}, id=y['id'])
