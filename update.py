@@ -15,7 +15,7 @@ FEEDS = [  # name, kind (None = work it out from the story), address
     ('GamesRadar', None, 'https://www.gamesradar.com/rss/'),
     ('SlashFilm', 'movie', 'https://www.slashfilm.com/feed/'),
     ('Collider', 'movie', 'https://collider.com/feed/')]
-SKIP = re.compile(r'\b(deals?|discount|sale|% off|save \$|walkthrough|codes|wordle|crossword|quiz|guide:|buying guide|where to buy|pre-?order guide|hints)\b', re.I)
+SKIP = re.compile(r'(^how to |^where to |^how long |^how many |, ranked\b|\branked from\b|patch notes|streaming must-|weekend binge|songs of all time)|\b(deals?|discount|sale|% off|save \$|walkthrough|codes|wordle|crossword|quiz|guide:|buying guide|where to buy|pre-?order guide|hints)\b', re.I)
 UA = {'User-Agent': 'personal-movie-game-page/1.0 (non-commercial)'}
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.date().isoformat()
@@ -290,6 +290,7 @@ def feeds(match):
 
 def merge_news(old, new, curated):
     seen, words, out = set(), [], []
+    old = [n for n in old if not SKIP.search(n['t'])]
     for n in sorted(new + old, key=lambda n: n.get('at', n['d']), reverse=True):
         if n['url'] in seen or n['d'] < (NOW - dt.timedelta(days=14)).date().isoformat(): continue
         w = {a for a in norm(n['t']).split() if len(a) > 3}
