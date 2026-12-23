@@ -1403,7 +1403,7 @@
 "_noticed_g": 1,
 "_noticed_m": 1,
 "_ratings": "2026-12-23",
-"_rec": "v2 2026-12-23 44 1096 0",
+"_rec": "v3 2026-12-23 44 1096 0",
 "_recf": [
 {
 "because": [
@@ -2088,18 +2088,18 @@
 "y": "2016"
 }
 ],
-"_soon": "v2 2026-12-23 44 1096 0",
+"_soon": "v3 2026-12-23 44 1096 0",
 "_soonf": [
 {
-"id": "r-m-1372443",
+"id": "r-m-1306322",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1372443,
+"ref": 1306322,
 "st": "",
-"t": "Mr. Irrelevant",
-"why": "You often love drama",
-"y": "2026"
+"t": "Spaceballs: The New One",
+"why": "With Keke Palmer from Nope and Lewis Pullman",
+"y": "2027"
 },
 {
 "id": "r-m-1378746",
@@ -2109,183 +2109,95 @@
 "ref": 1378746,
 "st": "",
 "t": "The Night of Broken Glass",
-"why": "You often love history and thriller",
+"why": "With Mélanie Laurent from Inglourious Basterds",
 "y": "2027"
 },
 {
-"id": "r-m-1735284",
+"id": "r-m-1492198",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1735284,
+"ref": 1492198,
 "st": "",
-"t": "Lion Queen",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1870103",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1870103,
-"st": "",
-"t": "Transfervindue",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1655553",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1655553,
-"st": "",
-"t": "Snow Eight",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1523135",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1523135,
-"st": "",
-"t": "The Chaperones",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1470039",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1470039,
-"st": "",
-"t": "Cookery School Schwarz",
-"why": "You often love drama",
+"t": "Artificial",
+"why": "With Andrew Garfield from The Social Network",
 "y": "2026"
 },
 {
-"id": "r-m-458896",
+"id": "r-m-701244",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 458896,
+"ref": 701244,
 "st": "",
-"t": "The Nightingale",
-"why": "You often love drama",
+"t": "The Take",
+"why": "With Robert Pattinson from The Odyssey",
 "y": "2027"
 },
 {
-"id": "r-m-532652",
+"id": "r-m-1397972",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 532652,
+"ref": 1397972,
 "st": "",
-"t": "The Resurrection of the Christ: Part One",
-"why": "You often love drama",
+"t": "Panic Carefully",
+"why": "With Brian Tyree Henry from Spider-Man: Across the Spider-Verse",
 "y": "2027"
 },
 {
-"id": "r-m-1642283",
+"id": "r-m-1467853",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1642283,
+"ref": 1467853,
 "st": "",
-"t": "Philosophy of the Porch",
-"why": "You often love drama",
-"y": "2026"
+"t": "Miami Vice '85",
+"why": "With Michael B. Jordan from Sinners",
+"y": "2028"
 },
 {
-"id": "r-m-1522183",
+"id": "r-m-615121",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1522183,
+"ref": 615121,
 "st": "",
-"t": "I Rarely Wake Up Dreaming",
-"why": "You often love drama",
+"t": "The Thomas Crown Affair",
+"why": "With Michael B. Jordan from Sinners",
 "y": "2027"
 },
 {
-"id": "r-m-1700881",
+"id": "r-m-1497464",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1700881,
+"ref": 1497464,
 "st": "",
-"t": "The Ballad from Wednesday to Thursday",
-"why": "You often love drama",
+"t": "Gatto",
+"why": "With Mark Ruffalo from Avengers: Endgame",
 "y": "2027"
 },
 {
-"id": "r-m-1731453",
+"id": "r-m-1718699",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1731453,
+"ref": 1718699,
 "st": "",
-"t": "Fencing Teacher",
-"why": "You often love drama",
+"t": "Not Alone",
+"why": "With Timothée Chalamet from Marty Supreme",
 "y": "2027"
 },
 {
-"id": "r-m-1407480",
+"id": "r-m-1517333",
 "k": "movie",
 "new": false,
 "r": 0,
-"ref": 1407480,
+"ref": 1517333,
 "st": "",
-"t": "Hidden Hills",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1029639",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1029639,
-"st": "",
-"t": "Billy Knight",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1691999",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1691999,
-"st": "",
-"t": "National Theatre at Home: Electra/Persona (Version 1)",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1772708",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1772708,
-"st": "",
-"t": "The Child",
-"why": "You often love drama",
-"y": "2027"
-},
-{
-"id": "r-m-1487395",
-"k": "movie",
-"new": false,
-"r": 0,
-"ref": 1487395,
-"st": "",
-"t": "The Chosen Crucifixion",
-"why": "You often love drama",
+"t": "K-POP: The Debut",
+"why": "With Tony Revolori from The Grand Budapest Hotel",
 "y": "2027"
 }
 ],
@@ -2299,17 +2211,6 @@
 "st": "",
 "t": "Spine",
 "why": "Similar to Pragmata and 007 First Light",
-"y": ""
-},
-{
-"id": "r-g-354865",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 354865,
-"st": "",
-"t": "Godforge",
-"why": "You often love role-playing",
 "y": ""
 },
 {
@@ -2335,28 +2236,6 @@
 "y": ""
 },
 {
-"id": "r-g-370112",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 370112,
-"st": "",
-"t": "PUBG: Black Budget",
-"why": "You often love shooter",
-"y": ""
-},
-{
-"id": "r-g-348199",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 348199,
-"st": "",
-"t": "Mudang: Two Hearts",
-"why": "Similar to 007 First Light",
-"y": ""
-},
-{
 "id": "r-g-142520",
 "k": "game",
 "new": false,
@@ -2365,17 +2244,6 @@
 "st": "",
 "t": "Ill",
 "why": "You often love shooter and adventure",
-"y": ""
-},
-{
-"id": "r-g-1936",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 1936,
-"st": "",
-"t": "Beyond Good & Evil 2",
-"why": "You often love adventure",
 "y": ""
 },
 {
@@ -2390,17 +2258,6 @@
 "y": ""
 },
 {
-"id": "r-g-28029",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 28029,
-"st": "",
-"t": "Half-Life 3",
-"why": "You often love shooter",
-"y": ""
-},
-{
 "id": "r-g-216315",
 "k": "game",
 "new": false,
@@ -2408,17 +2265,6 @@
 "ref": 216315,
 "st": "",
 "t": "Marvel 1943: Rise of Hydra",
-"why": "You often love adventure",
-"y": ""
-},
-{
-"id": "r-g-350503",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 350503,
-"st": "",
-"t": "Blood Message",
 "why": "You often love adventure",
 "y": ""
 },
@@ -2445,39 +2291,6 @@
 "y": ""
 },
 {
-"id": "r-g-9687",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 9687,
-"st": "",
-"t": "Little Devil Inside",
-"why": "You often love role-playing and adventure",
-"y": ""
-},
-{
-"id": "r-g-325593",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 325593,
-"st": "",
-"t": "Gen Atlas",
-"why": "You often love adventure",
-"y": ""
-},
-{
-"id": "r-g-279655",
-"k": "game",
-"new": false,
-"r": 0,
-"ref": 279655,
-"st": "",
-"t": "Light No Fire",
-"why": "You often love role-playing",
-"y": ""
-},
-{
 "id": "r-g-218272",
 "k": "game",
 "new": false,
@@ -2486,6 +2299,105 @@
 "st": "",
 "t": "Marvel's Iron Man",
 "why": "Similar to Pragmata",
+"y": ""
+},
+{
+"id": "r-g-354865",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 354865,
+"st": "",
+"t": "Godforge",
+"why": "You often love role-playing",
+"y": ""
+},
+{
+"id": "r-g-401496",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 401496,
+"st": "",
+"t": "The Talos Principle III",
+"why": "Similar to Pragmata",
+"y": ""
+},
+{
+"id": "r-g-404692",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 404692,
+"st": "",
+"t": "Crossfire",
+"why": "You often love shooter and adventure",
+"y": ""
+},
+{
+"id": "r-g-135993",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 135993,
+"st": "",
+"t": "State of Decay 3",
+"why": "You often love adventure",
+"y": ""
+},
+{
+"id": "r-g-325600",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 325600,
+"st": "",
+"t": "Turok: Origins",
+"why": "You often love shooter and adventure",
+"y": ""
+},
+{
+"id": "r-g-378225",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 378225,
+"st": "",
+"t": "Armatus",
+"why": "You often love role-playing and adventure",
+"y": ""
+},
+{
+"id": "r-g-405070",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 405070,
+"st": "",
+"t": "Wo Long 2: Wings of Ember",
+"why": "You often love role-playing and adventure",
+"y": ""
+},
+{
+"id": "r-g-381208",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 381208,
+"st": "",
+"t": "TankRat",
+"why": "You often love shooter and adventure",
+"y": ""
+},
+{
+"id": "r-g-305031",
+"k": "game",
+"new": false,
+"r": 0,
+"ref": 305031,
+"st": "",
+"t": "Petal Runner",
+"why": "You often love role-playing and adventure",
 "y": ""
 }
 ],
@@ -14792,6 +14704,27 @@
 "trailer": "https://www.youtube.com/watch?v=PwxIR4Qx6Fo",
 "url": "https://www.igdb.com/games/diablo-iv"
 },
+"r-g-130806": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+2746,
+"Pearl Abyss"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 130806,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co56d8.jpg",
+"ov": "DokeV is a creature-collecting open world action-adventure filled with intriguing stories and set in a unique, vibrant world. Befriend the adorable Dokebi that gain strength from and encourage people's dreams, and get ready to embark on an adventure!",
+"trailer": "https://www.youtube.com/watch?v=WtcQl41oFQI",
+"url": "https://www.igdb.com/games/dokev"
+},
 "r-g-131890": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [],
@@ -14844,6 +14777,31 @@
 "ov": "In a far distant future, a psionic hormone was discovered in the human brain, granting people extra-sensory powers and changing the world as we know it.\n\nJust as humanity was entering this new era, deranged mutants known as Others began to descend from the sky with a thirst for human brains. Highly resistant to conventional attack methods, extreme measures needed to be taken to battle the overwhelming threat and pres",
 "trailer": "https://www.youtube.com/watch?v=r8Fy1bLkCuA",
 "url": "https://www.igdb.com/games/scarlet-nexus"
+},
+"r-g-135993": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+1045,
+"State of Decay"
+]
+],
+"date": "2027-03-02",
+"datekind": "PC",
+"devs": [
+[
+1433,
+"Undead Labs"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 135993,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
+"ov": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
+"trailer": "https://www.youtube.com/watch?v=P0dWuznjIaU",
+"url": "https://www.igdb.com/games/state-of-decay-3"
 },
 "r-g-135994": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15273,6 +15231,46 @@
 "trailer": "https://www.youtube.com/watch?v=xtLFLeNG-uA",
 "url": "https://www.igdb.com/games/pikmin-2"
 },
+"r-g-229035": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+15291,
+"SONKA"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 229035,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3g.jpg",
+"ov": "A psychological survival horror game set in an eerie, isolated 90s Polish town consumed by an ominous presence. You’ve come looking for answers, but everyone seems possessed by something foul. Explore the festering town, interrogate locals and fight ungodly manifestations to get to the truth.",
+"trailer": "https://www.youtube.com/watch?v=IzILEUI6yNg",
+"url": "https://www.igdb.com/games/holstin"
+},
+"r-g-236661": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+837,
+"LEVEL-5"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 236661,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8upi.jpg",
+"ov": "DecaPolice is a crime-suspense RPG from Level-5, developers of the Layton series. The main character, a rookie detective named Harvard, hunts down criminals in a huge open-world crime-ridden city, traveling back and forth between physical and virtual reality.",
+"trailer": "https://www.youtube.com/watch?v=C1eTR1jfWUA",
+"url": "https://www.igdb.com/games/decapolice"
+},
 "r-g-2368": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -15327,6 +15325,28 @@
 "trailer": "https://www.youtube.com/watch?v=nIZLXzX0YSo",
 "url": "https://www.igdb.com/games/tunic"
 },
+"r-g-244993": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+38510,
+"Elysium Game Studio"
+]
+],
+"genres": [
+"Shooter",
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 244993,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocost.jpg",
+"ov": "A unique, Third- and First-Person Action Role-Playing Game; a deep, cinematic Detective Thriller that takes place in a dark future vision of Berlin. Solve a far-reaching conspiracy on an emotional Cyberpunk Journey about Justice, Friendship, Love, Guilt, Sacrifice and Betrayal.",
+"trailer": "https://www.youtube.com/watch?v=vxTKjx3Y2Qo",
+"url": "https://www.igdb.com/games/neo-berlin-2087"
+},
 "r-g-252840": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "cols": [],
@@ -15373,6 +15393,26 @@
 "ov": "The update to the 16-bit Super NES title continues the original's on-rails 3D shooting action on the Nintendo 64. Starring Fox McCloud, Peppy Hare, Falco Lombardi, and Slippy Toad, this new 64-bit version contains 15 plus levels, easy, medium, and difficult paths, forward-scrolling levels as well as full 3D realms, and a three-part multiplayer mode using a four-player split screen. In addition to plenty of Arwing act",
 "trailer": "https://www.youtube.com/watch?v=JyAaxFXBMso",
 "url": "https://www.igdb.com/games/star-fox-64"
+},
+"r-g-259874": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+2473,
+"Pathea Games"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 259874,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3k.jpg",
+"ov": "The God Slayer is an open-world action RPG featuring a highly immersive gameplay system and story experience, allowing players to enhance their abilities through battles and world exploration with the ultimate goal of defeating enemies and saving the world.",
+"trailer": "https://www.youtube.com/watch?v=pyS909TVyQY",
+"url": "https://www.igdb.com/games/the-god-slayer"
 },
 "r-g-26673": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15477,6 +15517,26 @@
 "trailer": "https://www.youtube.com/watch?v=okhPjlt6QFk",
 "url": "https://www.igdb.com/games/captain-and-company--1"
 },
+"r-g-279370": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+77775,
+"Studio Meadowflower"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 279370,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75a.jpg",
+"ov": "You wake up and find yourself in an enormous terrarium. Explore, meet characters, and grow your escape - and along the way, uncover the mysteries of the terrarium as well. Vivarium is an adventure game about finding where you belong while surviving in a familiar yet alien environment.",
+"trailer": "https://www.youtube.com/watch?v=hh7Sf6mnpJw",
+"url": "https://www.igdb.com/games/vivarium"
+},
 "r-g-279621": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "cols": [],
@@ -15537,6 +15597,32 @@
 "ov": "The long awaited final part of the Half-Life saga.",
 "url": "https://www.igdb.com/games/half-life-3"
 },
+"r-g-289155": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+16243,
+"Vindictus"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+17940,
+"Nexon Korea"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 289155,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd4j.jpg",
+"ov": "is a new high-speed fantasy action-RPG inspired by Celtic mythology.\nJump into the fast-paced medieval fantasy adventure that combines exciting combat.\nEnjoy various distinct characters with unique abilities and combos to face fearsome creatures.",
+"trailer": "https://www.youtube.com/watch?v=cncsOE2z_3k",
+"url": "https://www.igdb.com/games/vindictus-defying-fate"
+},
 "r-g-3025": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -15567,6 +15653,27 @@
 "trailer": "https://www.youtube.com/watch?v=0oyQkIbifRg",
 "url": "https://www.igdb.com/games/middle-earth-shadow-of-mordor"
 },
+"r-g-305031": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": "2027-03-08",
+"datekind": "Switch 2, PC",
+"devs": [
+[
+65297,
+"Nano Park Studios"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 305031,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bj0.jpg",
+"ov": "Hop on your bike and join Cali & Kira as they explore the sun-soaked city of Sapphire Valley and train to become Petal Runners! Make deliveries, meet new friends, play minigames, and discover a wholesome slice-of-life story about growing up and letting go.",
+"trailer": "https://www.youtube.com/watch?v=7o4taCS4FwA",
+"url": "https://www.igdb.com/games/petal-runner"
+},
 "r-g-322131": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "cols": [],
@@ -15585,6 +15692,27 @@
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91h2.jpg",
 "ov": "The AMP mansion has never been crazier in Escaping Agent! Agent00 has lost his precious hats, and he’s gone off the rails. Your mission? Collect them all while avoiding a very angry—and very determined—Agent. Fail, and you’ll be in for quite the surprise. Succeed and you’ll save the day by bringing Agent back to his senses!",
 "url": "https://www.igdb.com/games/escaping-agent"
+},
+"r-g-323536": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+60849,
+"Polaris Quest"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 323536,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co949n.jpg",
+"ov": "Light of Motiram is an open-world survival game where you explore a world overrun by colossal machines, explore the vast open world, build your base of operations, advance technology, train Mechanimals, and take on formidable bosses. Starting from the primitive age, forge a new path of development. Defy the machination, survive with mechanimals.",
+"trailer": "https://www.youtube.com/watch?v=v0Of5Xjdwbc",
+"url": "https://www.igdb.com/games/light-of-motiram--1"
 },
 "r-g-325593": {
 "at": "2026-12-23T06:59:01.963090+00:00",
@@ -15605,6 +15733,74 @@
 "ov": "This planet… is still alive.\nWithout knowing why, you awaken on an abandoned planet.\n\nBefore you lies a vast, silent world. Colossal structures stretch over endless plains, deserted facilities, and an ever-changing sea. The remnants of some grand design litter the planet’s surface.",
 "trailer": "https://www.youtube.com/watch?v=qBnYtK1stCk",
 "url": "https://www.igdb.com/games/gen-atlas"
+},
+"r-g-325600": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+289,
+"Turok"
+]
+],
+"date": "2027-12-31",
+"datekind": "Switch 2",
+"devs": [
+[
+946,
+"Saber Interactive"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"igdb": 325600,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95g7.jpg",
+"ov": "Play as the legendary Turok warriors to face off against ferocious dinosaurs and a terrifying alien threat that seeks to destroy all human life across the galaxy.",
+"trailer": "https://www.youtube.com/watch?v=x1ELi_UslrA",
+"url": "https://www.igdb.com/games/turok-origins"
+},
+"r-g-325604": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+9431,
+"Ghost Town Games"
+]
+],
+"genres": [
+"Puzzle",
+"Adventure"
+],
+"igdb": 325604,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95ga.jpg",
+"ov": "From the makers of OVERCOOKED! comes an all new co-operative experience. Take your friend on an amazing adventure as you explore, solve escape rooms, overcome fiendish obstacles and unravel an ancient mystery.",
+"trailer": "https://www.youtube.com/watch?v=T_i0xhr4utk",
+"url": "https://www.igdb.com/games/stage-fright--1"
+},
+"r-g-347645": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+14297,
+"Kong Orange"
+]
+],
+"genres": [
+"Platform",
+"Adventure"
+],
+"igdb": 347645,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xhn.jpg",
+"ov": "Find your lost voices in a co-op platformer adventure. Together with a friend, via online cross-platform or couch co-op, explore the wild, colorful realm of Vokabulantis as Kurt and Karla in a story about the first time they held hands — where everything you see is crafted by hand.",
+"trailer": "https://www.youtube.com/watch?v=HSzA43ZQJ3Q",
+"url": "https://www.igdb.com/games/out-of-words"
 },
 "r-g-347869": {
 "at": "2026-12-23T06:59:01.963090+00:00",
@@ -15688,6 +15884,26 @@
 "trailer": "https://www.youtube.com/watch?v=_4ETfU0ppR8",
 "url": "https://www.igdb.com/games/godforge"
 },
+"r-g-364175": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+70722,
+"Netmarble Monster"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 364175,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod174.jpg",
+"ov": "Evilbane is a dynamic and action-packed strategy-based experience that you can tackle solo or with friends. Switch freely between ranged and melee weapons, and customize your skills for every situation to create your own unique warrior. Your choices and teamwork will determine your victory!",
+"trailer": "https://www.youtube.com/watch?v=9Gq8_KdkkSw",
+"url": "https://www.igdb.com/games/evilbane"
+},
 "r-g-36926": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "cols": [
@@ -15717,6 +15933,27 @@
 "ov": "Welcome to a new world! Take on the role of a hunter and slay ferocious monsters in a living, breathing ecosystem where you can use the landscape and its diverse inhabitants to get the upper hand. Hunt alone or in co-op with up to three other players, and use materials collected from fallen foes to craft new gear and take on even bigger, badder beasts!",
 "trailer": "https://www.youtube.com/watch?v=8nHsMVMRkB0",
 "url": "https://www.igdb.com/games/monster-hunter-world"
+},
+"r-g-369997": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+16465,
+"Deskworks"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 369997,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajy0.jpg",
+"ov": "Chronoscript: The Endless End is an exploration-based action-adventure game where you, an editor trapped within a manuscript, must unravel a thousand-year story that writes itself beyond its endacross 2D pages and a 3D manor.",
+"trailer": "https://www.youtube.com/watch?v=rL2rdn9qPuQ",
+"url": "https://www.igdb.com/games/chronoscript-the-endless-end"
 },
 "r-g-37": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -15767,6 +16004,27 @@
 "trailer": "https://www.youtube.com/watch?v=Qj7x7iBAax4",
 "url": "https://www.igdb.com/games/pubg-black-budget--1"
 },
+"r-g-378225": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": "2027-01-07",
+"datekind": "Switch 2, PC, PS5, Series X|S",
+"devs": [
+[
+22919,
+"Counterplay Games"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 378225,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
+"ov": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
+"trailer": "https://www.youtube.com/watch?v=6q28rgDKA3o",
+"url": "https://www.igdb.com/games/armatus"
+},
 "r-g-381205": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "cols": [],
@@ -15788,6 +16046,49 @@
 "ov": "Welcome to Port Desire, a city that doesn't belong to anyone, but where everyone wants a piece. You’re Grey Harker, an ex-military attempting to live a quiet life after near fatal injuries in the field. All you want now is peace - but in a city of no laws, what you want isn’t always what you get.",
 "trailer": "https://www.youtube.com/watch?v=uD6kFXZlX00",
 "url": "https://www.igdb.com/games/no-law"
+},
+"r-g-381208": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": "2027-01-15",
+"datekind": "PC, PS5",
+"devs": [
+[
+60295,
+"Alpha Channel"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"igdb": 381208,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0ej.jpg",
+"ov": "A dying world, flesh given way to steel. Swarms of corrupted mech-monsters roam a desolated land. Search and destroy, scavenge and dismantle, rebuild yourself from the wreckage. What you take becomes what you are. Survive the wasteland. Make it to Highpoint.",
+"trailer": "https://www.youtube.com/watch?v=j55UZjRqGDU",
+"url": "https://www.igdb.com/games/tankrat"
+},
+"r-g-381219": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+36,
+"Frictional Games"
+]
+],
+"genres": [
+"Puzzle",
+"Adventure",
+"Indie"
+],
+"igdb": 381219,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0f5.jpg",
+"ov": "A sci-fi mystery set on the repurposed moon hotel Samsara. Uncover cryptic experiments, face unsettling encounters, and piece together a mind-bending narrative. The deeper you go, the more the truth unravels as you confront the ultimate question: What is reality?",
+"trailer": "https://www.youtube.com/watch?v=hgxMFR60FwQ",
+"url": "https://www.igdb.com/games/ontos"
 },
 "r-g-382": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15817,6 +16118,27 @@
 "trailer": "https://www.youtube.com/watch?v=0chmJjO8xT4",
 "url": "https://www.igdb.com/games/metal-gear-solid-peace-walker"
 },
+"r-g-388116": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+72184,
+"Invoke Studios"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 388116,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3h.jpg",
+"ov": "Players control Kaatri, a veteran warrior who forms a pact with an otherworldly entity to wield dark magic against formidable foes. The game focuses on open-world exploration, visceral combat blending melee and spell-casting, and the thematic cost of power.",
+"trailer": "https://www.youtube.com/watch?v=ayW7oCXggoE",
+"url": "https://www.igdb.com/games/warlock-dungeons-and-dragons"
+},
 "r-g-389419": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "cols": [
@@ -15843,6 +16165,149 @@
 "trailer": "https://www.youtube.com/watch?v=12EQpTwn4lY",
 "url": "https://www.igdb.com/games/kena-scars-of-kosmora"
 },
+"r-g-393104": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+314,
+"Pokémon"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+1617,
+"Game Freak"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 393104,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo9j.jpg",
+"ov": "Pokémon Winds and Pokémon Waves are upcoming role-playing video games developed by Game Freak and published by Nintendo and The Pokémon Company for the Nintendo Switch 2. Announced on 27 February 2026, on the franchise's 30th anniversary, they are the first installments in the tenth generation of the Pokémon video game series and the first to be exclusively available on the Switch 2. They are set to release in 2027.",
+"trailer": "https://www.youtube.com/watch?v=38XHXMdDegg",
+"url": "https://www.igdb.com/games/pokemon-waves"
+},
+"r-g-393105": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+314,
+"Pokémon"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+1617,
+"Game Freak"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 393105,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo9k.jpg",
+"ov": "Pokémon Winds and Pokémon Waves are upcoming role-playing video games developed by Game Freak and published by Nintendo and The Pokémon Company for the Nintendo Switch 2. Announced on 27 February 2026, on the franchise's 30th anniversary, they are the first installments in the tenth generation of the Pokémon video game series and the first to be exclusively available on the Switch 2. They are set to release in 2027.",
+"trailer": "https://www.youtube.com/watch?v=38XHXMdDegg",
+"url": "https://www.igdb.com/games/pokemon-winds"
+},
+"r-g-396020": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+850,
+"Hunter: The Reckoning"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+709,
+"Teyon"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 396020,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwo.jpg",
+"ov": "Vampires, Werewolves, Witches. What if I told you that the things that go bump in the night are real? What if I told you that you could see them?\n\nAwaken to the truth you’re now a Hunter. Build your character, select skills, and work with a team of allies to investigate the monsters hidden in plain sight, to find their lairs, and to eradicate them. All the while, investigating a story that drags up memories from your",
+"trailer": "https://www.youtube.com/watch?v=kesz-Oagr3s",
+"url": "https://www.igdb.com/games/hunter-the-reckoning-deathwish"
+},
+"r-g-396030": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+75171,
+"VIVIX"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 396030,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxb.jpg",
+"ov": "Artificial Detective is a third-person action-adventure where you step into the shoes of a robodetective in a dystopian city overrun by rogue robots. Lead your underdog team of a military robodog and a human girl, as you fight, hack, and outsmart deadly machines to uncover why humans are gone.",
+"trailer": "https://www.youtube.com/watch?v=xk5HSbot9Us",
+"url": "https://www.igdb.com/games/artificial-detective"
+},
+"r-g-401496": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+9600,
+"Talos Principle"
+]
+],
+"date": "2027-03-11",
+"datekind": "PC, PS5, Series X|S",
+"devs": [
+[
+414,
+"Croteam"
+]
+],
+"genres": [
+"Puzzle",
+"Adventure"
+],
+"igdb": 401496,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod347.jpg",
+"ov": "The Talos Principle 3 is the last chapter of the thought-provoking first-person puzzle series, taking you on a cosmic journey across more than a dozen worlds and testing your mind with all-new challenges.",
+"trailer": "https://www.youtube.com/watch?v=Pdf6hP4Vzko",
+"url": "https://www.igdb.com/games/the-talos-principle-iii"
+},
+"r-g-403885": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+82268,
+"Studio Abattoir"
+]
+],
+"genres": [
+"Role-playing (RPG)"
+],
+"igdb": 403885,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5hf.jpg",
+"ov": "A psychological horror RPG where every choice has consequences. After a failed case, former detective Edward Walker arrives at The Pines, a secluded retreat with therapists on site and the promise of peace. But beneath its carefully constructed calm, something is deeply wrong.",
+"trailer": "https://www.youtube.com/watch?v=scdJ6PTZrH8",
+"url": "https://www.igdb.com/games/the-pines"
+},
 "r-g-404690": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "cols": [
@@ -15868,6 +16333,103 @@
 "ov": "Become the pilot you were born to be. Change humanity’s fate in GUNDAM ROGUE ORBIT, a high-mobility action game that delivers a bold new take on Gundam, blending a fast-paced cinematic story with intense, hard-hitting combat in an all-new universe.",
 "trailer": "https://www.youtube.com/watch?v=kJ6YB3tG0xM",
 "url": "https://www.igdb.com/games/gundam-rogue-orbit"
+},
+"r-g-404692": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+14526,
+"CrossFire"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+77703,
+"That's No Moon"
+]
+],
+"genres": [
+"Shooter",
+"Adventure"
+],
+"igdb": 404692,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6lu.jpg",
+"ov": "Crossfire is a cinematic, single-player action-adventure with grounded, tactical combat. Play as Layla, forced to fight beside opposing operator Cross. Master Adaptive Cover: use terrain to hide, move and flank soldiers who remember how to fight but not who they are.",
+"trailer": "https://www.youtube.com/watch?v=fCqw26hm0ko",
+"url": "https://www.igdb.com/games/crossfire--8"
+},
+"r-g-405070": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+14515,
+"Wo Long"
+]
+],
+"date": "2027-03-04",
+"datekind": "Switch 2, PC, PS5, Series X|S",
+"devs": [
+[
+769,
+"Team NINJA"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"igdb": 405070,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
+"ov": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
+"trailer": "https://www.youtube.com/watch?v=uRTPi-3BhJM",
+"url": "https://www.igdb.com/games/wo-long-2-wings-of-ember"
+},
+"r-g-405072": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+5955,
+"Hellblade"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+795,
+"Ninja Theory"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 405072,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77k.jpg",
+"ov": "A Celtic warrior is trapped between life and death in a fractured vision of purgatory. In an action‑adventure set in the Hellblade universe, Senua fights to reach the afterlife and reunite with those she loved and lost, battling forces that threaten all she believes in.",
+"trailer": "https://www.youtube.com/watch?v=91LAY9B6lUc",
+"url": "https://www.igdb.com/games/senua"
+},
+"r-g-405080": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [],
+"date": null,
+"datekind": null,
+"devs": [
+[
+6054,
+"Uppercut Games"
+]
+],
+"genres": [
+"Adventure"
+],
+"igdb": 405080,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75l.jpg",
+"ov": "Magicians: The Devils Deal is a narrative driven FPS where stage magic becomes real. You play as Jacob Menteuro, a fallen illusionist bound by a pact with The Devil and cast into Hell. Master deadly tricks, steal the powers of rival magicians, and escape the infernal world of Theatreland.",
+"trailer": "https://www.youtube.com/watch?v=v8b2Jd-2y54",
+"url": "https://www.igdb.com/games/magicians-the-devils-deal"
 },
 "r-g-4132": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -15934,6 +16496,31 @@
 "ov": "A modern-day Western epic, Red Dead Redemption takes John Marston, a relic from the fast-closing time of the gunslinger, through an open world filled with wildlife, mini-games, and shootouts. Marston sets out to hunt down his old gang mates for the government, who have taken away his family. Along his journey, he meets many characters emblematic of the Wild West, heroism, and the new civilization.",
 "trailer": "https://www.youtube.com/watch?v=PD24MkbHQrc",
 "url": "https://www.igdb.com/games/red-dead-redemption"
+},
+"r-g-434479": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cols": [
+[
+16249,
+"Ready Or Not"
+]
+],
+"date": null,
+"datekind": null,
+"devs": [
+[
+9346,
+"Free Range Games"
+]
+],
+"genres": [
+"Shooter"
+],
+"igdb": 434479,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxc3.jpg",
+"ov": "Warrants is a single-player FPS thriller set in the world of Ready or Not. Return to Los Sueños as a plainclothes warrants officer, where a routine warrant for one man becomes a trial to something far more dangerous.",
+"trailer": "https://www.youtube.com/watch?v=MFI8Fm6PE58",
+"url": "https://www.igdb.com/games/warrants-a-ready-or-not-story"
 },
 "r-g-478": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -16137,6 +16724,55 @@
 "trailer": "https://www.youtube.com/watch?v=Cz29kzKYvQk",
 "url": "https://www.igdb.com/games/little-devil-inside"
 },
+"r-m-1000843": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+3762673,
+"Arisa Sasaki"
+],
+[
+4041675,
+"Melina Mardini"
+],
+[
+5193542,
+"Haruna Matsui"
+],
+[
+1185386,
+"Masahiro Higashide"
+],
+[
+1255182,
+"Sei Matobu"
+],
+[
+3661042,
+"Kotone Hanase"
+]
+],
+"col": null,
+"date": "2027-01-28",
+"datekind": "First release date",
+"dirs": [
+[
+1372729,
+"Konstantina Kotzamani"
+]
+],
+"genres": [
+"Science Fiction",
+"Fantasy",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/1tv0zJ5fPtvll6VX1dZLtLTP7dJ.jpg",
+"mins": 130,
+"ov": "Kyoko, a young Japanese girl training to become a professional mermaid, is saved by her coach's mouth-to-mouth \"kiss of life\". Desire awakens within her, she finds her mermaid voice and discovers the devastating effects of her singing, which will lead her to face the other side of the world.",
+"tmdb": 1000843,
+"trailer": "https://www.youtube.com/watch?v=7rQnibjmPDc",
+"tt": "tt15437998"
+},
 "r-m-1007757": {
 "at": "2026-12-23T06:45:49.029339+00:00",
 "col": null,
@@ -16162,6 +16798,54 @@
 "trailer": "https://www.youtube.com/watch?v=glgmAwRDP8s",
 "tt": "tt29552248",
 "votes": 27381
+},
+"r-m-1012137": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+19866,
+"Guillaume Canet"
+],
+[
+17497,
+"Romain Duris"
+],
+[
+228714,
+"Ana Girardot"
+],
+[
+2447101,
+"Louis Peres"
+],
+[
+1527148,
+"Daphné Patakia"
+],
+[
+1713248,
+"Jean-Louis Garçon"
+]
+],
+"col": null,
+"date": "2027-02-04",
+"datekind": "First release date",
+"dirs": [
+[
+1014557,
+"Frédéric Tellier"
+]
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/dem9I0UuF8nFTS7OawQGCkcirZ6.jpg",
+"mins": 0,
+"ov": "Paris, 1914: Fantomas, a master of deception and chaos, is being chased by Lieutenant Juve as he investigates a series of violent crimes that have put the city on edge. In an era of violence and political tensions, Lieutenant Juve finds himself hunting for a man with no motive, no agenda, no pattern or identity.",
+"tmdb": 1012137,
+"tt": "tt38857102"
 },
 "r-m-102651": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16236,6 +16920,250 @@
 "tt": "tt1341338",
 "votes": 91651
 },
+"r-m-1124006": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2963,
+"Nicolas Cage"
+],
+[
+137905,
+"Bill Skarsgård"
+],
+[
+1606394,
+"Laura Harrier"
+],
+[
+104632,
+"Sylvia Hoeks"
+],
+[
+2080646,
+"Greg Tarzan Davis"
+],
+[
+2718986,
+"Max Kraus"
+]
+],
+"col": 1245317,
+"date": "2027-01-22",
+"datekind": "US date",
+"dirs": [
+[
+8685,
+"Andrew Niccol"
+]
+],
+"genres": [
+"Crime",
+"Thriller",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+"mins": 106,
+"ov": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
+"tmdb": 1124006,
+"trailer": "https://www.youtube.com/watch?v=Bk4i7i-HsVk",
+"tt": "tt27706987"
+},
+"r-m-1147572": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+4925207,
+"David McKenna"
+],
+[
+5386629,
+"Beatrice Campbell"
+],
+[
+8784,
+"Daniel Craig"
+],
+[
+36662,
+"Carey Mulligan"
+],
+[
+2201315,
+"Emma Mackey"
+],
+[
+5064,
+"Meryl Streep"
+]
+],
+"col": null,
+"date": "2027-02-12",
+"datekind": "US date",
+"dirs": [
+[
+45400,
+"Greta Gerwig"
+]
+],
+"genres": [
+"Action",
+"Fantasy",
+"Family"
+],
+"img": "https://image.tmdb.org/t/p/w342/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+"mins": 0,
+"ov": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+"tmdb": 1147572,
+"trailer": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
+"tt": "tt9077514"
+},
+"r-m-1156621": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2343267,
+"Micah Abbey"
+],
+[
+1696351,
+"Nicolas Cantu"
+],
+[
+2239159,
+"Brady Noon"
+],
+[
+3127719,
+"Shamon Brown Jr."
+],
+[
+18897,
+"Jackie Chan"
+],
+[
+2195140,
+"Ayo Edebiri"
+]
+],
+"col": 1156855,
+"date": "2027-08-13",
+"datekind": "US date",
+"dirs": [
+[
+1578590,
+"Jeff Rowe"
+]
+],
+"genres": [
+"Action",
+"Animation",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/1dcJRXbyG9cXebgd2UmYGQoqMRg.jpg",
+"mins": 0,
+"ov": "Donnie, Raph, Leo, and Mikey are back for their next adventure with Master Splinter, the Mutants, April, and a new villain they have to face: The Shredder.",
+"tmdb": 1156621,
+"tt": "tt31512072"
+},
+"r-m-1177369": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2382044,
+"Benjamin Evan Ainsworth"
+],
+[
+1814072,
+"Bo Bragason"
+],
+[
+1384511,
+"Uli Latukefu"
+],
+[
+94797,
+"Dichen Lachman"
+],
+[
+53863,
+"Simon Helberg"
+],
+[
+4783,
+"Sam Neill"
+]
+],
+"col": null,
+"date": "2027-04-30",
+"datekind": "US date",
+"dirs": [
+[
+1179066,
+"Wes Ball"
+]
+],
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+"mins": 0,
+"ov": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+"tmdb": 1177369,
+"trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+"tt": "tt29873948"
+},
+"r-m-1214368": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+42803,
+"Ajay Devgn"
+],
+[
+35070,
+"Akshay Kumar"
+],
+[
+85889,
+"Arshad Warsi"
+],
+[
+85454,
+"Kunal Kemmu"
+],
+[
+53974,
+"Shreyas Talpade"
+],
+[
+85891,
+"Tusshar Kapoor"
+]
+],
+"col": 483464,
+"date": "2027-01-08",
+"datekind": "US date",
+"dirs": [
+[
+86783,
+"Rohit Shetty"
+]
+],
+"genres": [
+"Action",
+"Comedy",
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
+"mins": 150,
+"ov": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+"tmdb": 1214368,
+"trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg",
+"tt": "tt9598520"
+},
 "r-m-1214931": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": null,
@@ -16260,6 +17188,102 @@
 "trailer": "https://www.youtube.com/watch?v=YWlCCVnZ4bo",
 "tt": "tt29567915",
 "votes": 128349
+},
+"r-m-1215281": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+4491,
+"Jennifer Aniston"
+],
+[
+22970,
+"Peter Dinklage"
+],
+[
+2420169,
+"Chase Sui Wonders"
+],
+[
+35705,
+"Regina Hall"
+],
+[
+198150,
+"Ike Barinholtz"
+],
+[
+1372369,
+"Samara Weaving"
+]
+],
+"col": null,
+"date": "2027-11-05",
+"datekind": "US date",
+"dirs": [
+[
+59315,
+"Olivia Wilde"
+]
+],
+"genres": [
+"Drama",
+"Adventure",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/seM81lJJmKyGMOYxWtgLM702TNX.jpg",
+"mins": 0,
+"ov": "To secure custody of her son from her ex, Mallory's only hope is to find Santa Claus and convince him to testify in her divorce hearing.",
+"tmdb": 1215281,
+"tt": "tt30343245"
+},
+"r-m-1231322": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+78871,
+"Wu Jing"
+],
+[
+1519026,
+"Shen Teng"
+],
+[
+25246,
+"Andy Lau Tak-wah"
+],
+[
+143358,
+"Li Xuejian"
+],
+[
+2082186,
+"Qu Chuxiao"
+],
+[
+1519027,
+"Ma Li"
+]
+],
+"col": 1073029,
+"date": "2027-02-06",
+"datekind": "First release date",
+"dirs": [
+[
+1100748,
+"Frant Gwo"
+]
+],
+"genres": [
+"Science Fiction",
+"Action",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/xNsYzYwGDvA3LeECUOlFRQ7s7Ji.jpg",
+"mins": 0,
+"ov": "The sun is about to be destroyed, and humans have built huge thrusters on the surface of the earth to find a new home. However, the road to the universe is full of dangers. In order to save the earth, young people from the wandering earth era stepped forward for the third time and started a life-and-death battle against time.",
+"tmdb": 1231322,
+"tt": "tt32174149"
 },
 "r-m-1265609": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -16287,6 +17311,191 @@
 "tt": "tt15940132",
 "votes": 127866
 },
+"r-m-1266643": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+85,
+"Johnny Depp"
+],
+[
+955,
+"Penélope Cruz"
+],
+[
+1642789,
+"Madelyn Cline"
+],
+[
+3128586,
+"Manu Ríos"
+],
+[
+1162998,
+"Arón Piper"
+],
+[
+36632,
+"Juan Diego Botto"
+]
+],
+"col": null,
+"date": "2027-03-26",
+"datekind": "US date",
+"dirs": [
+[
+87742,
+"Marc Webb"
+]
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/avqXV3ZlyF5G0YaWjDWqipIyPVI.jpg",
+"mins": 0,
+"ov": "A private-yacht bartender encounters a mysterious, onboard guest. They soon find themselves entangled with a criminal figure and connected in ways no one saw coming.",
+"tmdb": 1266643,
+"tt": "tt18795088"
+},
+"r-m-1268053": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2575733,
+"Josephine Blazier"
+],
+[
+4833585,
+"George Montague"
+],
+[
+5960764,
+"Leo Harris"
+],
+[
+51957,
+"Roger L. Jackson"
+],
+[
+3234614,
+"Jacob Marshfield"
+],
+[
+1847655,
+"Zena Donnelly"
+]
+],
+"col": 1079486,
+"date": "2027-01-21",
+"datekind": "First release date",
+"dirs": [
+[
+1482026,
+"Scott Chambers"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+"mins": 85,
+"ov": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nigh",
+"tmdb": 1268053,
+"trailer": "https://www.youtube.com/watch?v=VpayIL-9kg4",
+"tt": "tt31945129"
+},
+"r-m-1280095": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1674742,
+"Asmara Abigail"
+],
+[
+121799,
+"Fachry Albar"
+],
+[
+2182289,
+"Valentine Payen-Wicaksono"
+],
+[
+565126,
+"Philippe Ohrel"
+],
+[
+2480832,
+"M. N. Qomaruddin"
+]
+],
+"col": 991946,
+"date": "2027-03-05",
+"datekind": "First release date",
+"dirs": [
+[
+121798,
+"Joko Anwar"
+]
+],
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"img": "https://image.tmdb.org/t/p/w342/q4leyjrWNclgJBQlcGgRIiw7miG.jpg",
+"mins": 0,
+"ov": "A prequel tracing a demonic pact to its origins, beginning with an outbreak of mass hysteria in 16th-century Strasbourg, Holy Roman Empire, then moving to a haunted lighthouse on Java's southern coast in the 17th century.",
+"tmdb": 1280095,
+"tt": "tt41825665"
+},
+"r-m-1288115": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2648891,
+"Taylor Zakhar Perez"
+],
+[
+1425934,
+"Nicholas Galitzine"
+],
+[
+139,
+"Uma Thurman"
+],
+[
+164945,
+"Sarah Shahi"
+],
+[
+970769,
+"Rachel Hilson"
+],
+[
+1508785,
+"Ellie Bamber"
+]
+],
+"col": 1288117,
+"date": "2027-02-10",
+"datekind": "First release date",
+"dirs": [
+[
+59466,
+"Jamie Babbit"
+]
+],
+"genres": [
+"Romance",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/jRLb4pFoafQOdtdTehBB5hu5g69.jpg",
+"mins": 0,
+"ov": "In the follow-up, Prince Henry and Alex Claremont-Diaz return – and happily ever after proves more complicated than they imagined. As the couple settles into their life together in New York City, Henry’s royal responsibilities and Alex’s political ambitions threaten to pull them in opposite directions. Meanwhile, preparations for a lavish royal wedding for Princess Beatrice provide an exuberant backdrop as Henry and ",
+"tmdb": 1288115,
+"tt": "tt32333336"
+},
 "r-m-12900": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": null,
@@ -16313,6 +17522,52 @@
 "tt": "tt0266425",
 "votes": 31492
 },
+"r-m-1290379": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+131,
+"Jake Gyllenhaal"
+],
+[
+543530,
+"Dave Bautista"
+],
+[
+1681867,
+"Leila George"
+],
+[
+83860,
+"Aldis Hodge"
+],
+[
+133,
+"Peter Sarsgaard"
+],
+[
+1091324,
+"Rob Delaney"
+]
+],
+"col": 1290597,
+"date": "2027-03-31",
+"datekind": "First release date",
+"dirs": [
+[
+1169024,
+"Ilya Naishuller"
+]
+],
+"genres": [
+"Action"
+],
+"img": "https://image.tmdb.org/t/p/w342/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
+"mins": 100,
+"ov": "When a former lover's desperate plea sends him across the globe to track down his former mentor — her father — Dalton is pulled into a lethal underground tournament where the only rule is survival.",
+"tmdb": 1290379,
+"tt": "tt32367444"
+},
 "r-m-12914": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": 44215,
@@ -16335,6 +17590,54 @@
 "tmdb": 12914,
 "trailer": "https://www.youtube.com/watch?v=C4gNXCnHFsg",
 "tt": "tt0929629"
+},
+"r-m-1297467": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1245,
+"Scarlett Johansson"
+],
+[
+2542319,
+"Sasha Calle"
+],
+[
+5294,
+"Chiwetel Ejiofor"
+],
+[
+5723,
+"John Leguizamo"
+],
+[
+2975,
+"Laurence Fishburne"
+],
+[
+2882,
+"Diane Lane"
+]
+],
+"col": 12263,
+"date": "2027-03-12",
+"datekind": "US date",
+"dirs": [
+[
+551463,
+"Mike Flanagan"
+]
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+"mins": 0,
+"ov": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+"tmdb": 1297467,
+"trailer": "https://www.youtube.com/watch?v=G13U9iQGa0g",
+"tt": "tt32492552"
 },
 "r-m-13001": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16361,6 +17664,199 @@
 "trailer": "https://www.youtube.com/watch?v=A1n6nq9vtuU",
 "tt": "tt0942903",
 "votes": 25808
+},
+"r-m-1306322": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+14639,
+"Mel Brooks"
+],
+[
+8872,
+"Rick Moranis"
+],
+[
+74688,
+"Keke Palmer"
+],
+[
+54415,
+"Josh Gad"
+],
+[
+1700685,
+"Lewis Pullman"
+],
+[
+8984,
+"Bill Pullman"
+]
+],
+"col": 1497153,
+"date": "2027-04-23",
+"datekind": "US date",
+"dirs": [
+[
+1152054,
+"Josh Greenbaum"
+]
+],
+"genres": [
+"Comedy",
+"Science Fiction",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
+"mins": 0,
+"ov": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's ",
+"tmdb": 1306322,
+"trailer": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+"tt": "tt32659463"
+},
+"r-m-1318314": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+584250,
+"Vishnu Vishal"
+],
+[
+2191938,
+"Mamitha Baiju"
+],
+[
+1336122,
+"Munishkanth"
+],
+[
+5715896,
+"Haritha Mutharasan"
+],
+[
+5246228,
+"Gayathri Krishnan"
+]
+],
+"col": null,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+1043909,
+"Ram Kumar"
+]
+],
+"genres": [
+"Romance",
+"Fantasy",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+"mins": 159,
+"ov": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+"tmdb": 1318314,
+"tt": "tt26439541"
+},
+"r-m-1321883": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+435044,
+"Ry Barrett"
+],
+[
+3329443,
+"Lucas Nguyen"
+],
+[
+1228363,
+"Olivia Scriven"
+],
+[
+1657720,
+"Laurie Babin"
+],
+[
+4958994,
+"Fionn Laird"
+],
+[
+2450166,
+"Donald MacLean Jr."
+]
+],
+"col": 1321891,
+"date": "2027-02-12",
+"datekind": "US date",
+"dirs": [
+[
+1472755,
+"Nate Wilson"
+],
+[
+1024298,
+"Chris Nash"
+]
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+"mins": 88,
+"ov": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
+"tmdb": 1321883,
+"trailer": "https://www.youtube.com/watch?v=1nnW2jBOZEs",
+"tt": "tt33042320"
+},
+"r-m-1340208": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1387126,
+"Teo Yoo"
+],
+[
+1972974,
+"Isabel May"
+],
+[
+1765068,
+"Cynthia Erivo"
+],
+[
+1082509,
+"Takehiro Hira"
+],
+[
+4808,
+"Giancarlo Esposito"
+],
+[
+121718,
+"Bill Camp"
+]
+],
+"col": null,
+"date": "2027-02-05",
+"datekind": "US date",
+"dirs": [
+[
+1176020,
+"Takashi Doscher"
+]
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
+"mins": 0,
+"ov": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
+"tmdb": 1340208,
+"trailer": "https://www.youtube.com/watch?v=kFaq56Xp_Z8",
+"tt": "tt33295857"
 },
 "r-m-13475": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16389,7 +17885,33 @@
 "votes": 643871
 },
 "r-m-1372443": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1785590,
+"David Corenswet"
+],
+[
+1972974,
+"Isabel May"
+],
+[
+335,
+"Michael Shannon"
+],
+[
+38582,
+"David Krumholtz"
+],
+[
+2096500,
+"Greg Hatton"
+],
+[
+33310,
+"Tandi Wright"
+]
+],
 "col": null,
 "date": "2026-12-25",
 "datekind": "US date",
@@ -16410,7 +17932,33 @@
 "tt": "tt30093348"
 },
 "r-m-1378746": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2296,
+"Clive Owen"
+],
+[
+61363,
+"Alex Pettyfer"
+],
+[
+19119,
+"Mélanie Laurent"
+],
+[
+154689,
+"Bradley James"
+],
+[
+782,
+"Steven Berkoff"
+],
+[
+2970425,
+"Alexander Lincoln"
+]
+],
 "col": null,
 "date": "2027-01-29",
 "datekind": "US date",
@@ -16431,8 +17979,189 @@
 "trailer": "https://www.youtube.com/watch?v=RLQXZNscfcY",
 "tt": "tt8382400"
 },
+"r-m-1383500": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+85034,
+"Ranbir Kapoor"
+],
+[
+1473119,
+"Sai Pallavi"
+],
+[
+1252841,
+"Ravi Dubey"
+],
+[
+1293681,
+"Yash"
+],
+[
+86302,
+"Sunny Deol"
+],
+[
+1682080,
+"Adinath Kothare"
+]
+],
+"col": 1389156,
+"date": "2028-10-20",
+"datekind": "First release date",
+"dirs": [
+[
+1042010,
+"Nitesh Tiwari"
+]
+],
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/26WJR59P54VTOrXKKBUXCHQtVan.jpg",
+"mins": 0,
+"ov": "Plot TBA. The second part of an epic duology based on the Ramayana legend.",
+"tmdb": 1383500,
+"tt": "tt34464688"
+},
+"r-m-1389210": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+4952883,
+"Youssef Askar"
+]
+],
+"col": null,
+"date": "2027-03-17",
+"datekind": "First release date",
+"dirs": [
+[
+4952883,
+"Youssef Askar"
+]
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/6zEVHc4D60v8bukTSJ1YwqOmbI2.jpg",
+"mins": 0,
+"ov": "A short film adapted from one of Fyodor Dostoevsky novels: \"The Double\";Directed by Youssef Askar set to be released in 2026.",
+"tmdb": 1389210,
+"tt": null
+},
+"r-m-1397972": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1204,
+"Julia Roberts"
+],
+[
+226366,
+"Brian Tyree Henry"
+],
+[
+550843,
+"Elizabeth Olsen"
+],
+[
+37632,
+"Eddie Redmayne"
+],
+[
+21343,
+"Ben Chaplin"
+],
+[
+49735,
+"Aidan Gillen"
+]
+],
+"col": null,
+"date": "2027-04-09",
+"datekind": "US date",
+"dirs": [
+[
+1331163,
+"Sam Esmail"
+]
+],
+"genres": [
+"Crime",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
+"mins": 0,
+"ov": "Investigators and the FBI race to stop a horse-masked cyberterrorist who threatens the world population, ordering the system to be purged of elites who refuse to help the vulnerable.",
+"tmdb": 1397972,
+"trailer": "https://www.youtube.com/watch?v=sjLK-uc_axg",
+"tt": "tt34900169"
+},
+"r-m-1403836": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1312450,
+"Melanie Zanetti"
+],
+[
+2139632,
+"Dave McCormack"
+]
+],
+"col": null,
+"date": "2027-08-06",
+"datekind": "US date",
+"dirs": [
+[
+1482514,
+"Joe Brumm"
+]
+],
+"genres": [
+"Animation",
+"Family",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/6SumSGYgZClqPy8rjhJXRrScGlq.jpg",
+"mins": 0,
+"ov": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
+"tmdb": 1403836,
+"tt": "tt35050152"
+},
 "r-m-1407480": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2668254,
+"Cynthia Perez"
+],
+[
+6503694,
+"Meron Meyer"
+],
+[
+6503696,
+"Jason Baacke"
+],
+[
+1594864,
+"Kay Gutierrez"
+],
+[
+2742895,
+"Simran Singh"
+],
+[
+1221046,
+"Victoria Wicks"
+]
+],
 "col": null,
 "date": "2027-03-03",
 "datekind": "First release date",
@@ -16450,6 +18179,297 @@
 "ov": "The story takes us beneath the surface of Los Angeles by way of three stories. Laura has just started working as a pest control technician, training under Jason. She doesn’t enjoy the job, but she needs it to pay for cosmetology school. Mira is on a bachelorette weekend with her friends. Everyone is doing their best to make it special and fun, but the upcoming marriage is filling Mira with anxiety. Alex, a funeral ho",
 "tmdb": 1407480,
 "tt": null
+},
+"r-m-1417668": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+30614,
+"Ryan Gosling"
+],
+[
+4291132,
+"Flynn Gray"
+],
+[
+1137824,
+"Mia Goth"
+],
+[
+136532,
+"Matt Smith"
+],
+[
+1763709,
+"Aaron Pierre"
+],
+[
+2266752,
+"Jamael Westman"
+]
+],
+"col": null,
+"date": "2027-05-28",
+"datekind": "US date",
+"dirs": [
+[
+17825,
+"Shawn Levy"
+]
+],
+"genres": [
+"Science Fiction",
+"Adventure",
+"Action"
+],
+"img": "https://image.tmdb.org/t/p/w342/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+"mins": 0,
+"ov": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
+"tmdb": 1417668,
+"trailer": "https://www.youtube.com/watch?v=-2--8j4JRcI",
+"tt": "tt28069611"
+},
+"r-m-1419019": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+226564,
+"Mario Maurer"
+],
+[
+4773537,
+"Natsha Taechamongkalapiwat"
+],
+[
+1560844,
+"Ongart Cheamcharoenpornkul"
+],
+[
+1270503,
+"Prakasit Bosuwan"
+],
+[
+5185317,
+"Gun Pakdeevijit"
+],
+[
+3600951,
+"Naraphat Ngodngam"
+]
+],
+"col": null,
+"date": "2026-12-31",
+"datekind": "First release date",
+"dirs": [
+[
+146515,
+"Taweewat Wantha"
+]
+],
+"genres": [
+"Action",
+"Horror",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+"mins": 115,
+"ov": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+"tmdb": 1419019,
+"trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM",
+"tt": "tt43032933"
+},
+"r-m-1425472": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1855143,
+"Brandon Sklenar"
+],
+[
+1499908,
+"Hassie Harrison"
+],
+[
+6164,
+"Josh Lucas"
+],
+[
+1462,
+"Tim Blake Nelson"
+],
+[
+19536,
+"Josh Duhamel"
+],
+[
+21533,
+"Jeremy Childs"
+]
+],
+"col": null,
+"date": "2027-01-29",
+"datekind": "US date",
+"dirs": [
+[
+1191094,
+"Potsy Ponciroli"
+]
+],
+"genres": [
+"Western",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+"mins": 108,
+"ov": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
+"tmdb": 1425472,
+"trailer": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+"tt": "tt35606013"
+},
+"r-m-1425859": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+131,
+"Jake Gyllenhaal"
+],
+[
+1232756,
+"Phoebe Dynevor"
+],
+[
+61364,
+"Ashley Walters"
+],
+[
+14415,
+"Julie Hagerty"
+],
+[
+6067,
+"Jay O. Sanders"
+],
+[
+513385,
+"Tracy Ifeachor"
+]
+],
+"col": null,
+"date": "2027-02-05",
+"datekind": "US date",
+"dirs": [
+[
+11614,
+"M. Night Shyamalan"
+]
+],
+"genres": [
+"Romance",
+"Mystery",
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+"mins": 0,
+"ov": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+"tmdb": 1425859,
+"trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
+"tt": "tt35621542"
+},
+"r-m-1429574": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+549533,
+"Aliocha Schneider"
+],
+[
+1660839,
+"Anthony Bajon"
+],
+[
+113617,
+"Alexandra Lamy"
+],
+[
+1033671,
+"Corinne Masiero"
+],
+[
+2245,
+"Yvan Attal"
+],
+[
+590831,
+"Danielle Fichaud"
+]
+],
+"col": null,
+"date": "2027-01-06",
+"datekind": "First release date",
+"dirs": [
+[
+1402420,
+"Louis-Julien Petit"
+]
+],
+"genres": [
+"Drama",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/mKGleSRpjnFhnzU2vSvZwxJEuPc.jpg",
+"mins": 102,
+"ov": "Arthur and Maxime are a couple who dream of becoming parents. Facing societal judgment and legal barriers, they contemplate breaking the law to build their family. Their loved ones quickly step in to help—each bringing their own distinct convictions and ideas, though not all of them turn out to be helpful.",
+"tmdb": 1429574,
+"tt": "tt41328385"
+},
+"r-m-1439881": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1427680,
+"Jessica Rothe"
+],
+[
+987035,
+"Charlie Barnett"
+],
+[
+75604,
+"Yul Vazquez"
+],
+[
+50588,
+"Bates Wilder"
+],
+[
+3367039,
+"Thomas Parobek"
+],
+[
+1917029,
+"Luisina Quarleri"
+]
+],
+"col": null,
+"date": "2027-01-22",
+"datekind": "US date",
+"dirs": [
+[
+1947939,
+"Caleb J. Phillips"
+]
+],
+"genres": [
+"Drama",
+"Horror",
+"Science Fiction"
+],
+"img": "https://image.tmdb.org/t/p/w342/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+"mins": 102,
+"ov": "After their baby mysteriously disappears, Marie and Paul’s lives become a living nightmare. But when Marie discovers a mysterious cave in the woods, she returns home with a baby that Paul suspects may not be their son.",
+"tmdb": 1439881,
+"trailer": "https://www.youtube.com/watch?v=vX5AkAPxO8k",
+"tt": "tt37340919"
 },
 "r-m-1439930": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16477,8 +18497,325 @@
 "tt": "tt36042156",
 "votes": 62121
 },
+"r-m-1440769": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+976,
+"Jason Statham"
+],
+[
+16940,
+"Jeremy Irons"
+],
+[
+118372,
+"Yara Shahidi"
+],
+[
+2026050,
+"Emmy Raver-Lampman"
+],
+[
+1375501,
+"Bobby Naderi"
+],
+[
+80145,
+"Jemma Redgrave"
+]
+],
+"col": 1440784,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+235430,
+"Timo Tjahjanto"
+]
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+"mins": 116,
+"ov": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+"tmdb": 1440769,
+"trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI",
+"tt": "tt35935357"
+},
+"r-m-1442761": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1367617,
+"Cory Michael Smith"
+],
+[
+2420169,
+"Chase Sui Wonders"
+],
+[
+3115932,
+"Sophie Wilde"
+],
+[
+18473,
+"James Badge Dale"
+],
+[
+2394927,
+"Stanley Simons"
+],
+[
+17401,
+"Stephen Root"
+]
+],
+"col": null,
+"date": "2027-01-29",
+"datekind": "US date",
+"dirs": [
+[
+74655,
+"Jeremy Saulnier"
+]
+],
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+"mins": 130,
+"ov": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
+"tmdb": 1442761,
+"trailer": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+"tt": "tt37360759"
+},
+"r-m-1461519": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+117642,
+"Jason Momoa"
+],
+[
+70851,
+"Jack Black"
+],
+[
+205,
+"Kirsten Dunst"
+],
+[
+1075037,
+"Danielle Brooks"
+],
+[
+1488236,
+"Matt Berry"
+],
+[
+38334,
+"Jennifer Coolidge"
+]
+],
+"col": 1461530,
+"date": "2027-07-23",
+"datekind": "US date",
+"dirs": [
+[
+53925,
+"Jared Hess"
+]
+],
+"genres": [
+"Family",
+"Fantasy",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/dTlFgQFiILG6stHBhXMDXblgdCw.jpg",
+"mins": 0,
+"ov": "The second installment in the franchise. Plot TBA.",
+"tmdb": 1461519,
+"tt": "tt37788431"
+},
+"r-m-1466228": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+83271,
+"Glen Powell"
+],
+[
+204392,
+"Cristin Milioti"
+],
+[
+1642789,
+"Madelyn Cline"
+],
+[
+1400595,
+"Stavros Halkias"
+],
+[
+5676644,
+"Jin Hao Li"
+],
+[
+1018045,
+"Leanne Morgan"
+]
+],
+"col": null,
+"date": "2027-02-05",
+"datekind": "US date",
+"dirs": [
+[
+41039,
+"Judd Apatow"
+]
+],
+"genres": [
+"Comedy",
+"Western",
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+"mins": 129,
+"ov": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+"tmdb": 1466228,
+"trailer": "https://www.youtube.com/watch?v=dlpxXcC8nPk",
+"tt": "tt36593129"
+},
+"r-m-1466230": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1640,
+"Stellan Skarsgård"
+],
+[
+93236,
+"David Dencik"
+],
+[
+6057285,
+"Noemi Sjöblom"
+],
+[
+123465,
+"Vanna Rosenberg"
+],
+[
+3271548,
+"Eric Stern"
+],
+[
+2329024,
+"Erik Lundin"
+]
+],
+"col": null,
+"date": "2027-02-03",
+"datekind": "First release date",
+"dirs": [
+[
+931659,
+"Linda Hambäck"
+]
+],
+"genres": [
+"Animation",
+"Family",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/h8HJcS2o1hYVOvxQ8sJsFk0nUOx.jpg",
+"mins": 76,
+"ov": "10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth, two heads clash – but what price friendship?",
+"tmdb": 1466230,
+"trailer": "https://www.youtube.com/watch?v=p9bUu1Uhhf0",
+"tt": "tt39772804"
+},
+"r-m-1467853": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+135651,
+"Michael B. Jordan"
+],
+[
+86654,
+"Austin Butler"
+],
+[
+71375,
+"Alden Ehrenreich"
+],
+[
+1842860,
+"Whitney Peak"
+],
+[
+1932304,
+"Camila Morrone"
+],
+[
+1773397,
+"Danny Ramirez"
+]
+],
+"col": null,
+"date": "2028-05-19",
+"datekind": "US date",
+"dirs": [
+[
+86270,
+"Joseph Kosinski"
+]
+],
+"genres": [
+"Crime",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/rgySkOtj7cbhIwkfm5st7qucA2B.jpg",
+"mins": 0,
+"ov": "Explores the glamour and corruption of mid-'80s Miami inspired by the pilot episode of Miami Vice. Plot TBA.",
+"tmdb": 1467853,
+"tt": "tt36731244"
+},
 "r-m-1470039": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+104243,
+"Florian David Fitz"
+],
+[
+49270,
+"Petra Berndt"
+],
+[
+11610,
+"Josef Bierbichler"
+],
+[
+16783,
+"Hannah Herzsprung"
+],
+[
+23179,
+"Andreas Giebel"
+],
+[
+1208694,
+"Sabin Tambrea"
+]
+],
 "col": null,
 "date": "2026-12-24",
 "datekind": "First release date",
@@ -16496,6 +18833,243 @@
 "ov": "Munich, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.",
 "tmdb": 1470039,
 "tt": "tt39119853"
+},
+"r-m-1473664": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1280060,
+"Tilda Cobham-Hervey"
+],
+[
+378,
+"Jonathan Pryce"
+],
+[
+2420489,
+"Roxie Mohebbi"
+],
+[
+2467788,
+"Chris Alosio"
+],
+[
+1179648,
+"Chrissie Page"
+],
+[
+5022955,
+"Chris Gun"
+]
+],
+"col": null,
+"date": "2027-01-21",
+"datekind": "First release date",
+"dirs": [
+[
+1280060,
+"Tilda Cobham-Hervey"
+]
+],
+"genres": [
+"Drama",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/mFOXsweA3yYZAcx79bG9oe7GuHh.jpg",
+"mins": 100,
+"ov": "While waiting to be seen as an artist, 30-year-old Audrey works in a care home where she’s built a strong bond with charming pensioner Harold. As Harold nears the end of his life, Audrey realizes that preserving the memory of their friendship could become her most meaningful artistic act.",
+"tmdb": 1473664,
+"tt": "tt37367208"
+},
+"r-m-1477319": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+3912097,
+"Matthew Broome"
+],
+[
+3499290,
+"Asha Banks"
+],
+[
+3414602,
+"Louisa Binder"
+],
+[
+4918082,
+"Joel Nankervis"
+],
+[
+1922520,
+"Scarlett Rayner"
+],
+[
+1092908,
+"Eve Macklin"
+]
+],
+"col": 1477387,
+"date": "2027-01-22",
+"datekind": "First release date",
+"dirs": [
+[
+1522546,
+"Chanya Button"
+]
+],
+"genres": [
+"Drama",
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/mdsonnMhNaRZexAPYFltXQA4z4v.jpg",
+"mins": 0,
+"ov": "The concluding chapter of the three-part film series which started with My Fault: London and has been following the forbidden romance between Noah and her stepbrother Nick. In Our Fault: London, Noah and Nick face events that will force them to make a final decision: are they meant to be together or should they part ways?",
+"tmdb": 1477319,
+"tt": "tt36958375"
+},
+"r-m-1478348": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+5254216,
+"Andrew Pierson"
+],
+[
+2199130,
+"Clint Beaver"
+],
+[
+2979076,
+"Rudy Ledbetter"
+],
+[
+4893681,
+"Wren Valentino"
+],
+[
+3066186,
+"Christopher Korek"
+],
+[
+3580001,
+"Brett C. Persson"
+]
+],
+"col": null,
+"date": "2027-03-02",
+"datekind": "First release date",
+"dirs": [
+[
+3037274,
+"Josh Graves"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/2A5jqGymhdy1bSgZ62MlCsO9ofj.jpg",
+"mins": 0,
+"ov": "When a group of old college friends reunite at a remote lakeside cabin, they quickly realize something is wrong—the forest is too quiet, and the local wildlife is missing. Soon, they're hunted by a swarm of mutated, flesh-eating otters infected by toxic waste from a nearby chemical spill. As the blood-soaked chaos unfolds, friendships fracture and survival instincts kick in. With no way to call for help, the group mu",
+"tmdb": 1478348,
+"tt": "tt37196223"
+},
+"r-m-1479852": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1544840,
+"Alyssa Marvin"
+],
+[
+17178,
+"Patrick Wilson"
+],
+[
+11152,
+"Margaret Cho"
+],
+[
+126713,
+"Elizabeth Marvel"
+],
+[
+21625,
+"Molly Ringwald"
+],
+[
+75604,
+"Yul Vazquez"
+]
+],
+"col": null,
+"date": "2027-02-19",
+"datekind": "US date",
+"dirs": [
+[
+223757,
+"NB Mager"
+]
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/rdp7uoNNsmVQDkNL8Cu21zbQ4C4.jpg",
+"mins": 103,
+"ov": "Meg, an amateur harpist and professional teacher's pet, decides to stage a musical reenactment of the tragedy that took place at her high school ten years ago—while the adults do all they can to stop her.",
+"tmdb": 1479852,
+"trailer": "https://www.youtube.com/watch?v=k8P6DuEQyxA",
+"tt": "tt28144668"
+},
+"r-m-1480503": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2761895,
+"Connor Esterson"
+],
+[
+4663666,
+"Camden Brooks"
+],
+[
+5598974,
+"Aerina DeBoer"
+],
+[
+6213366,
+"Olivia London Leyva"
+],
+[
+2048582,
+"SZA"
+],
+[
+198150,
+"Ike Barinholtz"
+]
+],
+"col": null,
+"date": "2027-02-19",
+"datekind": "US date",
+"dirs": [
+[
+3427661,
+"Kathleen Good"
+]
+],
+"genres": [
+"Animation",
+"Family",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
+"mins": 0,
+"ov": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
+"tmdb": 1480503,
+"trailer": "https://www.youtube.com/watch?v=JciwN7x6mB8",
+"tt": "tt31339071"
 },
 "r-m-1487395": {
 "at": "2026-12-23T06:59:01.963090+00:00",
@@ -16518,8 +19092,469 @@
 "trailer": "https://www.youtube.com/watch?v=yWpmfOdYNDE",
 "tt": "tt42833482"
 },
+"r-m-1492198": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+37625,
+"Andrew Garfield"
+],
+[
+1266686,
+"Yura Borisov"
+],
+[
+17881,
+"Jason Schwartzman"
+],
+[
+2402029,
+"Cooper Koch"
+],
+[
+2764542,
+"Cooper Hoffman"
+],
+[
+1525043,
+"Monica Barbaro"
+]
+],
+"col": null,
+"date": "2027-01-08",
+"datekind": "US date",
+"dirs": [
+[
+78160,
+"Luca Guadagnino"
+]
+],
+"genres": [
+"Drama",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+"mins": 141,
+"ov": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+"tmdb": 1492198,
+"trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw",
+"tt": "tt37171180"
+},
+"r-m-1494621": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+150529,
+"Nandamuri Balakrishna"
+],
+[
+1013090,
+"Manchu Manoj"
+],
+[
+113809,
+"Kajal Aggarwal"
+],
+[
+585397,
+"Samuthirakani"
+],
+[
+237683,
+"R. Sarathkumar"
+],
+[
+109743,
+"Abhimanyu Singh"
+]
+],
+"col": null,
+"date": "2026-12-24",
+"datekind": "US date",
+"dirs": [
+[
+146938,
+"Gopichand Malineni"
+]
+],
+"genres": [
+"Action",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/uE3exzMcZxMW4ExaeQH4sdUCLnO.jpg",
+"mins": 160,
+"ov": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
+"tmdb": 1494621,
+"tt": "tt36578708"
+},
+"r-m-1495141": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2054290,
+"Mayu Hotta"
+],
+[
+87662,
+"Issey Takahashi"
+],
+[
+135524,
+"Kenjiro Tsuda"
+],
+[
+216448,
+"Hiroki Yasumoto"
+],
+[
+93801,
+"Hiroshi Kamiya"
+],
+[
+1279666,
+"Takeo Otsuka"
+]
+],
+"col": null,
+"date": "2027-02-11",
+"datekind": "First release date",
+"dirs": [
+[
+1509979,
+"Shingo Natsume"
+]
+],
+"genres": [
+"Animation",
+"Science Fiction",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/oKBUwuZiujlKeiEtwZ7GYZCOOxX.jpg",
+"mins": 110,
+"ov": "I want to know what is ＜real＞. Set in the near future where labor is no longer necessary, this is the story of Neekei, a girl who continues seeking the “real” while resisting the order of a content society.",
+"tmdb": 1495141,
+"tt": "tt37245656"
+},
+"r-m-1497464": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+103,
+"Mark Ruffalo"
+],
+[
+2975,
+"Laurence Fishburne"
+],
+[
+930567,
+"Enrico Casarosa"
+],
+[
+5073900,
+"Bianca Babaşa"
+],
+[
+2088734,
+"Sherry Cola"
+],
+[
+1241,
+"John Turturro"
+]
+],
+"col": null,
+"date": "2027-03-05",
+"datekind": "US date",
+"dirs": [
+[
+930567,
+"Enrico Casarosa"
+]
+],
+"genres": [
+"Animation",
+"Comedy",
+"Crime"
+],
+"img": "https://image.tmdb.org/t/p/w342/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+"mins": 0,
+"ov": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose—unless Venice gets the better of him first.",
+"tmdb": 1497464,
+"trailer": "https://www.youtube.com/watch?v=fq7Q-dtIZeM",
+"tt": "tt26443610"
+},
+"r-m-1504729": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+82732,
+"Mohanlal"
+],
+[
+237624,
+"Meera Jasmine"
+],
+[
+587719,
+"Manoj K Jayan"
+],
+[
+111669,
+"Jagadish"
+],
+[
+1037954,
+"Lalu Alex"
+],
+[
+1855733,
+"Binu Pappu"
+]
+],
+"col": null,
+"date": "2026-12-24",
+"datekind": "First release date",
+"dirs": [
+[
+2961903,
+"Tharun Moorthy"
+]
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+"mins": 180,
+"ov": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+"tmdb": 1504729,
+"tt": "tt37539458"
+},
+"r-m-1506509": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+110927,
+"Penn Badgley"
+],
+[
+1028899,
+"Meghann Fahy"
+],
+[
+15033,
+"Justin Long"
+],
+[
+118752,
+"Natalie Morales"
+],
+[
+86267,
+"Ana Gasteyer"
+],
+[
+15250,
+"Hope Davis"
+]
+],
+"col": null,
+"date": "2027-01-06",
+"datekind": "First release date",
+"dirs": [
+[
+69125,
+"Marc Silverstein"
+],
+[
+69124,
+"Abby Kohn"
+]
+],
+"genres": [
+"Romance",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/vqbrdjGSVwXNBfVsCV6kOzFYXly.jpg",
+"mins": 101,
+"ov": "Naomi and Nick are a couple who are about to get married and live happily ever after except for one thing: They’ve fallen completely out of love. With the wedding rapidly approaching and its pressure mounting, they both resolve to secretly push the other into calling off the wedding using all means at their disposal — pranks, sabotage and all-out emotional warfare.",
+"tmdb": 1506509,
+"trailer": "https://www.youtube.com/watch?v=hOhcYXglbh4",
+"tt": "tt37498811"
+},
+"r-m-1511780": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2986668,
+"Mathilde Arcel"
+],
+[
+571346,
+"Carsten Bjørnlund"
+],
+[
+3808916,
+"Thorbjørn Hedegaard"
+],
+[
+6145,
+"Marina Bouras"
+],
+[
+2688704,
+"Mia Plantin"
+],
+[
+1491453,
+"Sofia Nolsøe Mikkelsen"
+]
+],
+"col": null,
+"date": "2027-02-04",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+1290996,
+"May el-Toukhy"
+]
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+"mins": 124,
+"ov": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
+"tmdb": 1511780,
+"tt": "tt34888026"
+},
+"r-m-1517333": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2983147,
+"Ji-young Yoo"
+],
+[
+1254579,
+"Sung Joon"
+],
+[
+4558885,
+"Silia Kapsis"
+],
+[
+1610783,
+"Eric Nam"
+],
+[
+2153290,
+"Renata Vaca"
+],
+[
+1291350,
+"Tony Revolori"
+]
+],
+"col": null,
+"date": "2027-02-26",
+"datekind": "US date",
+"dirs": [
+[
+1046142,
+"Benson Lee"
+]
+],
+"genres": [
+"Music",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+"mins": 0,
+"ov": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+"tmdb": 1517333,
+"trailer": "https://www.youtube.com/watch?v=_eco9F8FXK0",
+"tt": "tt8992304"
+},
+"r-m-1520592": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+530618,
+"Jane Levy"
+],
+[
+1427680,
+"Jessica Rothe"
+],
+[
+4331185,
+"Max Mattern"
+],
+[
+3158773,
+"Dane DiLiegro"
+],
+[
+2090188,
+"Mickey Dolan"
+],
+[
+5337121,
+"Addison Smith"
+]
+],
+"col": null,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+1594004,
+"Joshua Giuliano"
+]
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+"mins": 93,
+"ov": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+"tmdb": 1520592,
+"trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
+"tt": "tt33085567"
+},
 "r-m-1522183": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+5642160,
+"Tania Myronyshena"
+],
+[
+5642161,
+"Markus Bright"
+],
+[
+2370769,
+"Iryna Mak"
+],
+[
+1916752,
+"Viktor Zhdanov"
+],
+[
+5642162,
+"Maiia Sobolevskaya"
+],
+[
+5642163,
+"Mary Myronyshena"
+]
+],
 "col": null,
 "date": "2027-02-25",
 "datekind": "First release date",
@@ -16540,7 +19575,33 @@
 "tt": "tt27219293"
 },
 "r-m-1523135": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2764542,
+"Cooper Hoffman"
+],
+[
+2761308,
+"David Jonsson"
+],
+[
+17142,
+"Paul Dano"
+],
+[
+1840063,
+"Billy Barratt"
+],
+[
+1853909,
+"Danielle Deadwyler"
+],
+[
+1513304,
+"Dolly de Leon"
+]
+],
 "col": null,
 "date": "2027-01-25",
 "datekind": "First release date",
@@ -16558,6 +19619,52 @@
 "ov": "Two wildly unqualified chaperones are tasked with escorting a troubled teen across the country over the holidays.",
 "tmdb": 1523135,
 "tt": "tt37898908"
+},
+"r-m-1534061": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+3499255,
+"Lola Tung"
+],
+[
+2064124,
+"Nico Parker"
+],
+[
+4046500,
+"Lily Collias"
+],
+[
+69122,
+"Heather Graham"
+],
+[
+2227,
+"Nicole Kidman"
+],
+[
+9656,
+"Johnny Knoxville"
+]
+],
+"col": null,
+"date": "2027-08-20",
+"datekind": "US date",
+"dirs": [
+[
+90609,
+"Osgood Perkins"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/gIUUujid6FA2knncgdLqftBTvCW.jpg",
+"mins": 0,
+"ov": "Two school friends drift apart as one starts exhibiting disturbing behavior, turning their relationship sinister.",
+"tmdb": 1534061,
+"tt": "tt38066158"
 },
 "r-m-15370": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16611,6 +19718,337 @@
 "tt": "tt0084726",
 "votes": 137947
 },
+"r-m-1540936": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2823609,
+"Cooper Tomlinson"
+],
+[
+2381985,
+"Curry Barker"
+],
+[
+2957954,
+"Chris Reinacher"
+],
+[
+84497,
+"Aaron Paul"
+],
+[
+18997,
+"Bryce Dallas Howard"
+],
+[
+2131391,
+"Violet McGraw"
+]
+],
+"col": null,
+"date": "2027-05-07",
+"datekind": "US date",
+"dirs": [
+[
+2381985,
+"Curry Barker"
+]
+],
+"genres": [
+"Horror",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/ill90rr3SaA27xZBwHvFLeLMzSa.jpg",
+"mins": 0,
+"ov": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+"tmdb": 1540936,
+"tt": "tt38120758"
+},
+"r-m-1544033": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1072750,
+"Fahadh Faasil"
+],
+[
+223162,
+"Sshivada"
+],
+[
+1321712,
+"Chetan"
+],
+[
+1103227,
+"Harish Uthaman"
+],
+[
+3197065,
+"Saran Shakthi"
+],
+[
+1187406,
+"Karunakaran"
+]
+],
+"col": null,
+"date": "2027-01-01",
+"datekind": "First release date",
+"dirs": [
+[
+1124416,
+"C. Prem Kumar"
+]
+],
+"genres": [
+"Thriller",
+"Action",
+"Crime"
+],
+"img": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+"mins": 156,
+"ov": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate until a heavy breakdown leads to shock treatment leaving the real force behind his ruin still a mystery.",
+"tmdb": 1544033,
+"tt": "tt38226479"
+},
+"r-m-1544162": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1446466,
+"Garrett Wareing"
+],
+[
+3054663,
+"Amanda Fix"
+],
+[
+16808,
+"Matthias Schweighöfer"
+],
+[
+1677547,
+"Marta Kessler"
+],
+[
+3116951,
+"Caleb Dolden"
+],
+[
+1837946,
+"Aaron Latta-Morissette"
+]
+],
+"col": null,
+"date": "2027-09-10",
+"datekind": "US date",
+"dirs": [
+[
+5587236,
+"Rodrigue Huart"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/dgyJySF7AETucMIxl8dyEsE9oWy.jpg",
+"mins": 0,
+"ov": "A prequel in the franchise. Plot TBA.",
+"tmdb": 1544162,
+"tt": "tt38804736"
+},
+"r-m-1551110": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+4440305,
+"Rina"
+],
+[
+4440310,
+"Yuri"
+],
+[
+4440294,
+"Mirei"
+],
+[
+4440298,
+"Natsu"
+],
+[
+4440308,
+"Shuri"
+]
+],
+"col": null,
+"date": "2027-05-21",
+"datekind": "First release date",
+"dirs": [
+[
+1498114,
+"Kazuo Sakai"
+]
+],
+"genres": [
+"Animation",
+"Drama",
+"Music"
+],
+"img": "https://image.tmdb.org/t/p/w342/xPwqUYCUvUj6cIhIxD3r5AmeB0q.jpg",
+"mins": 0,
+"ov": "Girls Band Cry is receiving a brand new movie.",
+"tmdb": 1551110,
+"tt": null
+},
+"r-m-1566945": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1878480,
+"Marine Johnson"
+],
+[
+3131360,
+"Luca Colucci"
+],
+[
+79606,
+"Marianne Fortier"
+],
+[
+2578010,
+"Steve Diouf"
+],
+[
+6082422,
+"Danilo Cardia"
+],
+[
+2486758,
+"Moussa Echarif"
+]
+],
+"col": null,
+"date": "2027-05-22",
+"datekind": "First release date",
+"dirs": [
+[
+646785,
+"Kim Nguyen"
+]
+],
+"genres": [
+"Drama",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/yUJBGO9xrqS64hov0gH2Fpa17h4.jpg",
+"mins": 0,
+"ov": "The Weight of Sand  tells the story of Edith and Luca, two young adults who one day decide to embark on a great adventure that takes them from Spain to Togo. The journey takes a dark turn when they are kidnapped by jihadist forces and taken into the desert of Mali, where they are held captive for 450 days before attempting a highly risky, near-suicidal escape. The Weight of Sand is a suspenseful drama in which confli",
+"tmdb": 1566945,
+"tt": "tt41371272"
+},
+"r-m-1573054": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1968242,
+"Will Harrison"
+],
+[
+1221085,
+"Jessica Sula"
+],
+[
+3395594,
+"Jordan Gonzalez"
+],
+[
+58528,
+"James Urbaniak"
+],
+[
+963213,
+"Nina Millin"
+],
+[
+3667994,
+"Kevin Keppy"
+]
+],
+"col": null,
+"date": "2027-04-02",
+"datekind": "US date",
+"dirs": [
+[
+2553837,
+"Nicolas Curcio"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/fXdWxbQkAP50WBfyjZ1dpfBKXy6.jpg",
+"mins": 85,
+"ov": "While renovating a dilapidated house to win back his ex, a man discovers VHS tapes of an unaired children’s show that begins to invade his life and threaten his chance at reconciliation.",
+"tmdb": 1573054,
+"trailer": "https://www.youtube.com/watch?v=UYVF-4ZTXFw",
+"tt": "tt38492840"
+},
+"r-m-1574840": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+18269,
+"Brendan Fraser"
+],
+[
+3293,
+"Rachel Weisz"
+],
+[
+10727,
+"John Hannah"
+],
+[
+18041,
+"Oded Fehr"
+],
+[
+16743,
+"Arnold Vosloo"
+],
+[
+1561370,
+"Michael Johnston"
+]
+],
+"col": 1733,
+"date": "2027-10-15",
+"datekind": "US date",
+"dirs": [
+[
+66681,
+"Matt Bettinelli-Olpin"
+],
+[
+1039527,
+"Tyler Gillett"
+]
+],
+"genres": [
+"Adventure",
+"Fantasy",
+"Action"
+],
+"img": "https://image.tmdb.org/t/p/w342/pTr2Y0uGQeNEUdCgffbXeWk7fNk.jpg",
+"mins": 0,
+"ov": "The fourth installment in the franchise. Plot TBA.",
+"tmdb": 1574840,
+"tt": "tt22408968"
+},
 "r-m-1578": {
 "at": "2026-12-23T06:45:49.029339+00:00",
 "col": null,
@@ -16636,8 +20074,420 @@
 "tt": "tt0081398",
 "votes": 417470
 },
+"r-m-1579433": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+68903,
+"Hwang Jung-min"
+],
+[
+37939,
+"Yum Jung-ah"
+],
+[
+1044800,
+"Jeong Man-sik"
+],
+[
+560081,
+"Yoon Kyung-ho"
+],
+[
+2240033,
+"Im Sung-jae"
+],
+[
+142425,
+"Cha In-pyo"
+]
+],
+"col": 1579435,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+3630923,
+"Lee Myung-hoon"
+]
+],
+"genres": [
+"Action",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+"mins": 113,
+"ov": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+"tmdb": 1579433,
+"trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+"tt": "tt38958590"
+},
+"r-m-1600653": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+205307,
+"Lucy Hale"
+],
+[
+222089,
+"Ian Harding"
+],
+[
+549775,
+"Greer Grammer"
+],
+[
+85142,
+"Paul Ben-Victor"
+],
+[
+1896591,
+"Kahyun Kim"
+],
+[
+14698,
+"Penelope Ann Miller"
+]
+],
+"col": null,
+"date": "2026-12-31",
+"datekind": "First release date",
+"dirs": [
+[
+110018,
+"David Lipper"
+]
+],
+"genres": [
+"Comedy",
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+"mins": 96,
+"ov": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
+"tmdb": 1600653,
+"trailer": "https://www.youtube.com/watch?v=AGFqDK6CT0U",
+"tt": "tt39219651"
+},
+"r-m-1611116": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+115440,
+"Sydney Sweeney"
+],
+[
+205,
+"Kirsten Dunst"
+],
+[
+2349355,
+"Michele Morrone"
+],
+[
+5436564,
+"Paul Anthony Kelly"
+],
+[
+29221,
+"Brittany Snow"
+],
+[
+2573266,
+"Stephen Kalyn"
+]
+],
+"col": 1611146,
+"date": "2027-12-17",
+"datekind": "US date",
+"dirs": [
+[
+116805,
+"Paul Feig"
+]
+],
+"genres": [
+"Thriller",
+"Mystery"
+],
+"img": "https://image.tmdb.org/t/p/w342/kfPnxvVVYKm16xGyUVVQttkJ02Y.jpg",
+"mins": 0,
+"ov": "Millie Calloway takes a job keeping house for a woman she's never allowed to see — only to discover the truth behind the locked door that threatens to expose secrets far darker than her own.",
+"tmdb": 1611116,
+"tt": "tt39310806"
+},
+"r-m-1619903": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1628907,
+"Marc-Uwe Kling"
+],
+[
+17067,
+"Karoline Herfurth"
+],
+[
+19910,
+"Nora Tschirner"
+],
+[
+1688585,
+"Torsten Sträter"
+],
+[
+220754,
+"Carolin Kebekus"
+],
+[
+1907774,
+"Hazel Brugger"
+]
+],
+"col": null,
+"date": "2027-01-01",
+"datekind": "First release date",
+"dirs": [
+[
+1628907,
+"Marc-Uwe Kling"
+]
+],
+"genres": [
+"Animation",
+"Fantasy",
+"Family"
+],
+"img": "https://image.tmdb.org/t/p/w342/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
+"mins": 0,
+"ov": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpect",
+"tmdb": 1619903,
+"tt": "tt43686286"
+},
+"r-m-1621673": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+119241,
+"Junichi Okada"
+],
+[
+1105808,
+"Tori Matsuzaka"
+],
+[
+1328328,
+"Taiga Nakano"
+],
+[
+1393772,
+"Nana Seino"
+],
+[
+1369100,
+"Mone Kamishiraishi"
+],
+[
+122468,
+"Riisa Naka"
+]
+],
+"col": null,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+106549,
+"Takahisa Zeze"
+]
+],
+"genres": [
+"Drama",
+"Music",
+"History"
+],
+"img": "https://image.tmdb.org/t/p/w342/75A08il8gi8ToPCEAFqWdCwoZ1.jpg",
+"mins": 155,
+"ov": "In 1963, as Japan emerged from the shadows of war into an era of extraordinary transformation, an unlikely song made music history. \"Ue o Muite Arukou,\" known internationally as \"Sukiyaki,\" became the first Japanese song to top the U.S. Billboard charts, remaining at No. 1 for three weeks and captivating listeners around the world.",
+"tmdb": 1621673,
+"tt": "tt44939485"
+},
+"r-m-1625205": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+5645,
+"Anke Engelke"
+],
+[
+15486,
+"Peter Kurth"
+],
+[
+2947331,
+"Merlin Sandmeyer"
+],
+[
+3288002,
+"Magdalena Laubisch"
+],
+[
+1722195,
+"Maximilian Mundt"
+],
+[
+714,
+"Ulrike Kriener"
+]
+],
+"col": null,
+"date": "2027-01-28",
+"datekind": "First release date",
+"dirs": [
+[
+1869,
+"Sönke Wortmann"
+]
+],
+"genres": [
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/sZKkaMFJmg4v5EQSgiQ4MG6mcHH.jpg",
+"mins": 0,
+"ov": "When Monika and Alfred call their three children to an urgent family meeting, the concerned siblings promptly arrive. But then comes the surprise: their parents have won the lottery! The problem? They don't intend to share a single cent with them. Three adult children, a fortune, and a lot of old scores to settle.",
+"tmdb": 1625205,
+"tt": "tt44567004"
+},
+"r-m-1627840": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1878346,
+"Aghniny Haque"
+],
+[
+1830161,
+"Andri Mashadi"
+],
+[
+4524879,
+"Devano"
+],
+[
+2916948,
+"Maria Theodore"
+],
+[
+5124908,
+"Myesha Lin"
+],
+[
+1927247,
+"Bryan Domani"
+]
+],
+"col": null,
+"date": "2027-01-14",
+"datekind": "First release date",
+"dirs": [
+[
+2246464,
+"Sidharta Tata"
+],
+[
+2756336,
+"Fajar Martha Santosa"
+]
+],
+"genres": [
+"Action",
+"Fantasy",
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/uAg5MGUi6q3biapfxbFgWICpHXk.jpg",
+"mins": 115,
+"ov": "Two weeks after a devastating zombie outbreak destroys their home, a resilient young woman and her band of refugees flee to a neighboring safe zone, only to be hunted by paranoid locals convinced the outsiders are harboring the lethal virus.",
+"tmdb": 1627840,
+"trailer": "https://www.youtube.com/watch?v=uxG7j7yqO2s",
+"tt": "tt39555302"
+},
+"r-m-1633794": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1368254,
+"Sumire Uesaka"
+],
+[
+3651176,
+"Kikunosuke Toya"
+],
+[
+1220947,
+"Ami Koshimizu"
+],
+[
+2020073,
+"Chikahiro Kobayashi"
+],
+[
+1247442,
+"Setsuji Sato"
+],
+[
+6004459,
+"Yume Matsumura"
+]
+],
+"col": 1633795,
+"date": "2027-03-05",
+"datekind": "First release date",
+"dirs": [
+[
+3070601,
+"Kozo Kaiho"
+]
+],
+"genres": [
+"Animation",
+"Science Fiction",
+"Action"
+],
+"img": "https://image.tmdb.org/t/p/w342/dUI22PVdHqYyvN8K8eRR5tzkGNb.jpg",
+"mins": 48,
+"ov": "The third of a 3-part theatrical series taking place in 2036, 38 years after the events of Patlabor on Television and The New Files.",
+"tmdb": 1633794,
+"tt": "tt39382762"
+},
 "r-m-1642283": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1179543,
+"Sherina Munaf"
+],
+[
+3681831,
+"Zee Asadel"
+],
+[
+1088055,
+"Lydia Kandou"
+],
+[
+2440993,
+"Rangga Nattra"
+],
+[
+3300359,
+"Givina"
+],
+[
+1368179,
+"Ge Pamungkas"
+]
+],
 "col": null,
 "date": "2026-12-24",
 "datekind": "First release date",
@@ -16657,8 +20507,168 @@
 "trailer": "https://www.youtube.com/watch?v=NSEh5W0Y4ek",
 "tt": "tt40194341"
 },
+"r-m-1644213": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+5447788,
+"Ty Johnson"
+],
+[
+5938117,
+"Bella Mraz"
+],
+[
+6113901,
+"Hope Johansen"
+],
+[
+6170413,
+"Jack Hyland"
+],
+[
+1235783,
+"Rob Daprocida"
+],
+[
+6113902,
+"Antonia Fuller"
+]
+],
+"col": null,
+"date": "2027-02-09",
+"datekind": "First release date",
+"dirs": [
+[
+2597188,
+"Brooks Davis"
+]
+],
+"genres": [
+"Horror",
+"Comedy",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/qgaAkOMs0ZRdCyJrfsTVRQDo5Db.jpg",
+"mins": 72,
+"ov": "\\When a girl goes missing on a treasure hunt, her sister and a group of friends assemble to locate her and find the buried treasure. But what they end up discovering is a centuries old Demon with sinister plans of his own.",
+"tmdb": 1644213,
+"trailer": "https://www.youtube.com/watch?v=v2lJ9Naxr8Q",
+"tt": "tt41373292"
+},
+"r-m-1649649": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2049620,
+"Marina Kaletskaya"
+],
+[
+2287184,
+"Daniil Pugaev"
+],
+[
+2463299,
+"Mila Ershova"
+],
+[
+590145,
+"Marianna Shults"
+],
+[
+3123381,
+"Evgeniya Kuznetsova"
+],
+[
+3061886,
+"Igor Tsaregorodtsev"
+]
+],
+"col": null,
+"date": "2027-03-11",
+"datekind": "First release date",
+"dirs": [
+[
+2049620,
+"Marina Kaletskaya"
+]
+],
+"genres": [
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/iMOMJ8eMISZ7QOKNyjI3CRonEBJ.jpg",
+"mins": 100,
+"ov": "Returning to her hometown, Masha meets Pasha, whom she hasn't seen for many years. Together they overcome the death of a beloved one thus coming closer to each other. But their lives, full of dreams and losses, are rather different and drive them apart again and again. Each meeting brings back the old spark, but neither can decide to anything more. Through trauma and failure,they mature, learn to love, and try to fig",
+"tmdb": 1649649,
+"tt": "tt44543344"
+},
+"r-m-1649659": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+6062395,
+"Anna Khalilulina"
+],
+[
+2442787,
+"Semyon Serzin"
+],
+[
+2479424,
+"Evgeniy Sannikov"
+],
+[
+3385130,
+"Anastasiya Volynskaya"
+],
+[
+590145,
+"Marianna Shults"
+],
+[
+235110,
+"Artur Vakha"
+]
+],
+"col": null,
+"date": "2027-02-04",
+"datekind": "First release date",
+"dirs": [
+[
+2012560,
+"Evgeniya Gromova"
+]
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/xIEOjAzRiTfhFeJbznKLguZABQ7.jpg",
+"mins": 85,
+"ov": "Young writer Sandra presents her debut novel in Paris. Among the guests, she sees a mysterious stranger who reminds her of the secrets of her past. Seeking answers, she flies to St. Petersburg and discovers a replica of herself, living under a different name.",
+"tmdb": 1649659,
+"tt": "tt49654254"
+},
 "r-m-1655553": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1257143,
+"Nikolay Naumov"
+],
+[
+2424140,
+"Ida Galich"
+],
+[
+2678522,
+"Eva Smirnova"
+],
+[
+6210113,
+"Misha Schults"
+]
+],
 "col": null,
 "date": "2027-01-21",
 "datekind": "First release date",
@@ -16676,6 +20686,101 @@
 "ov": "Mark, a 12-year-old sloppy teenager from a rich family, is sent by his mother from Moscow to Kamchatka to live with his harsh father, Kai, after another scandalous offense. Far from his usual life, the Internet and school friends, the boy finds himself in the world of dog sled racing. Working with animals — the snow eight charming husky dogs — becomes a real challenge for him. Gradually, Mark finds friends — Anya and",
 "tmdb": 1655553,
 "tt": "tt41254282"
+},
+"r-m-1657317": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+40450,
+"Yo Oizumi"
+],
+[
+72932,
+"Ryuhei Matsuda"
+],
+[
+82898,
+"Kyoka Suzuki"
+],
+[
+1669110,
+"Aju Makita"
+],
+[
+587655,
+"Tomoya Nakamura"
+],
+[
+133944,
+"Koji Yamamoto"
+]
+],
+"col": 536335,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+1289548,
+"Kazuya Shiraishi"
+]
+],
+"genres": [
+"Mystery",
+"Action"
+],
+"img": "https://image.tmdb.org/t/p/w342/dfvluW2GfSHcZUIOteBuQnohHE5.jpg",
+"mins": 127,
+"ov": "When the Detective receives a sudden request from his former lover, Junko, to deliver a letter on her behalf, he sets out for Tokotan, a snowbound northern town—still carrying unresolved feelings toward the woman who vanished without a trace 25 years ago.  At the same time, his partner, Takada, heads to Tokotan on a separate assignment to return a runaway high school girl, Akemi, to her family. While the town pushes ",
+"tmdb": 1657317,
+"tt": "tt48499780"
+},
+"r-m-1663823": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+3055031,
+"Lesia Nikitiuk"
+],
+[
+4470093,
+"Volodymyr Kravchuk"
+],
+[
+2909971,
+"Yevhenii Lisnychyi"
+],
+[
+1223358,
+"Irma Vitovska"
+],
+[
+583736,
+"Yakiv Kucherevskyi"
+],
+[
+1112556,
+"Yevheniia Miakenka"
+]
+],
+"col": null,
+"date": "2027-01-01",
+"datekind": "First release date",
+"dirs": [
+[
+2189901,
+"Yurii Mykulenko"
+]
+],
+"genres": [
+"Comedy",
+"Drama",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/biYlrMyE7AzzTW8Q5fjhiyfZ7sy.jpg",
+"mins": 0,
+"ov": "As Christmas approaches, Lesya, a conveniance store clerk from Bila Cerkva, grows more and more frustrated as debts begin to swamp her and her parents once again start with a daily dosage of bickering. However, as the holiday season approaches, she gains the abbility to travel between parallel worlds in her sleep. Whilst in our reality she might be a nobody, on the other side she's a glamorous and wealthy TV star. Cl",
+"tmdb": 1663823,
+"tt": null
 },
 "r-m-1691999": {
 "at": "2026-12-23T06:59:01.963090+00:00",
@@ -16697,8 +20802,82 @@
 "tmdb": 1691999,
 "tt": "tt42747499"
 },
+"r-m-1695893": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+9726,
+"Kenichi Suzumura"
+],
+[
+9711,
+"Maaya Sakamoto"
+],
+[
+220710,
+"Houko Kuwashima"
+],
+[
+1241498,
+"Daisuke Ono"
+],
+[
+89879,
+"Soichiro Hoshi"
+],
+[
+89883,
+"Rie Tanaka"
+]
+],
+"col": 1696673,
+"date": "2027-01-15",
+"datekind": "First release date",
+"dirs": [
+[
+1241824,
+"Mitsuo Fukuda"
+]
+],
+"genres": [
+"Science Fiction",
+"Animation",
+"Action"
+],
+"img": "https://image.tmdb.org/t/p/w342/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg",
+"mins": 0,
+"ov": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn a",
+"tmdb": 1695893,
+"tt": "tt34424243"
+},
 "r-m-1700881": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+3288002,
+"Magdalena Laubisch"
+],
+[
+1502003,
+"Ulrike Prager"
+],
+[
+1979852,
+"Johannes Benecke"
+],
+[
+5808213,
+"Sergen Meral"
+],
+[
+55311,
+"Jean-Luc Bubert"
+],
+[
+2253379,
+"Julian Sark"
+]
+],
 "col": null,
 "date": "2027-02-24",
 "datekind": "First release date",
@@ -16717,8 +20896,229 @@
 "tmdb": 1700881,
 "tt": "tt43548253"
 },
+"r-m-1705955": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+128817,
+"Filipp Blednyy"
+],
+[
+1256997,
+"Anastasiya Sivayeva"
+],
+[
+4258355,
+"Polina Denisova"
+],
+[
+2007637,
+"Vitaliya Kornienko"
+],
+[
+4258356,
+"Polina Ainutdinova"
+],
+[
+2678522,
+"Eva Smirnova"
+]
+],
+"col": null,
+"date": "2027-02-11",
+"datekind": "First release date",
+"dirs": [
+[
+3650517,
+"Anatoly Koliev"
+]
+],
+"genres": [
+"Comedy",
+"Family"
+],
+"img": "https://image.tmdb.org/t/p/w342/ckryrIw4r2vE7PNxXWs0olVoBQF.jpg",
+"mins": 0,
+"ov": "Big changes lie ahead for the Vasnetsov-Vasilyev family, including the wedding of Sonya and Igor. However, the couple’s plans are jeopardized when an influential figure opposes their union—someone prepared to go to any lengths to ensure the celebration never takes place. The family heads to Saint Petersburg, where they encounter chases, daring escapades, and unexpected challenges—all of which serve as a reminder of w",
+"tmdb": 1705955,
+"tt": "tt45275261"
+},
+"r-m-1713765": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+76556,
+"Pål Sverre Hagen"
+],
+[
+2270533,
+"Kristoffer Olsen"
+],
+[
+3097194,
+"Vivild Falk Berg"
+],
+[
+87879,
+"Ingrid Bolsø Berdal"
+],
+[
+73550,
+"Henrik Mestad"
+],
+[
+1427170,
+"Gerald Pettersen"
+]
+],
+"col": null,
+"date": "2027-01-29",
+"datekind": "First release date",
+"dirs": [
+[
+49555,
+"Petter Næss"
+]
+],
+"genres": [
+"Comedy",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/zEe1oNjNu6P8q12xNxJZWB3CAgW.jpg",
+"mins": 105,
+"ov": "\"Bygd på kjærlighet\" is based on the real events that led to the birth of Pizza Grandiosa. The film takes us back to the 80s, where a group of Westerners refuse to comply, and instead decide to stand together and take up the fight against the superior power in Oslo. With love, rage, creative inventions and a good dose of madness, they lay the foundation for what turned out to be one of Norway's most famous brands.  \"",
+"tmdb": 1713765,
+"trailer": "https://www.youtube.com/watch?v=Ut2patZgj64",
+"tt": "tt40598751"
+},
+"r-m-1718699": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1190668,
+"Timothée Chalamet"
+],
+[
+77948,
+"Selena Gomez"
+],
+[
+47632,
+"Rob Brydon"
+],
+[
+1543364,
+"Diane Morgan"
+],
+[
+1470911,
+"Jamie Demetriou"
+],
+[
+21422,
+"Brett Goldstein"
+]
+],
+"col": null,
+"date": "2027-04-16",
+"datekind": "US date",
+"dirs": [
+[
+998570,
+"Eric Guillon"
+],
+[
+1531911,
+"Claire Dodgson"
+]
+],
+"genres": [
+"Animation",
+"Science Fiction",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+"mins": 0,
+"ov": "While preparing for a revolutionary space launch, Joe, an introverted rocket mechanic, and Fran, a brilliant astro-botanist, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home, looking for a ride back to the stars.",
+"tmdb": 1718699,
+"trailer": "https://www.youtube.com/watch?v=pBfsgvaLN0M",
+"tt": "tt43609247"
+},
+"r-m-1727549": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+84058,
+"Maricel Soriano"
+],
+[
+625924,
+"John Arcilla"
+],
+[
+1244233,
+"Julia Barretto"
+],
+[
+438648,
+"James Reid"
+],
+[
+5258443,
+"Fyang Smith"
+],
+[
+1304144,
+"RK Bagatsing"
+]
+],
+"col": null,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+2397900,
+"Joey De Guzman"
+]
+],
+"genres": [
+"Horror",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+"mins": 0,
+"ov": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
+"tmdb": 1727549,
+"tt": null
+},
 "r-m-1731453": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+125857,
+"Yury Stoyanov"
+],
+[
+237577,
+"Yulia Peresild"
+],
+[
+1936324,
+"Sofya Kashtanova"
+],
+[
+1744790,
+"Dmitry Chebotarev"
+],
+[
+2419597,
+"Ulyana Pylaeva"
+],
+[
+4821837,
+"Polina Romanova"
+]
+],
 "col": null,
 "date": "2027-04-22",
 "datekind": "First release date",
@@ -16738,7 +21138,33 @@
 "tt": null
 },
 "r-m-1735284": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+3580772,
+"Tipanan Nilsiam"
+],
+[
+87875,
+"Arak Amornsupasiri"
+],
+[
+6351664,
+"Patpaiboon Opassuwan"
+],
+[
+1353578,
+"Nithichai Yotamornsunthorn"
+],
+[
+3231578,
+"Neennara Boonnithipaisit"
+],
+[
+1276955,
+"Duangrudee Boonbamrung"
+]
+],
 "col": null,
 "date": "2027-02-04",
 "datekind": "First release date",
@@ -16756,6 +21182,142 @@
 "ov": "After her father's passing, Xin inherits his struggling lion dance company. Blending her contemporary eye for design with the fierce spirit of heritage, Xin reimagines what a lion dance troupe can be – proving that true strength and leadership are not dictated only by traditional rules.",
 "tmdb": 1735284,
 "tt": null
+},
+"r-m-1736474": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+9722,
+"Shôgo Suzuki"
+],
+[
+2089115,
+"Ryō Hirano"
+],
+[
+2038290,
+"Hidetoshi Kubota"
+],
+[
+3670550,
+"Yasue Kazuaki"
+],
+[
+3738151,
+"Ikkei Yamamoto"
+],
+[
+6365167,
+"業務提携"
+]
+],
+"col": null,
+"date": "2027-02-10",
+"datekind": "First release date",
+"dirs": [
+[
+4076864,
+"Hideyuki Nishimori"
+]
+],
+"genres": [],
+"img": "https://image.tmdb.org/t/p/w342/qU7wc04ztlvbJciCnuoUJRRCLvS.jpg",
+"mins": 0,
+"ov": "The \"Moriarty the Patriot\" musical A Study in Scarlet Reprise is a commemorative stage production marking the original manga's tenth anniversary; it re-adapts and updates the storylines from the first installment (Op. 1 / A Study in Scarlet), which originally premiered in 2019.",
+"tmdb": 1736474,
+"tt": null
+},
+"r-m-1767404": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+6483701,
+"Zaira Huitron"
+],
+[
+6483700,
+"Zayne Pearson"
+],
+[
+6483704,
+"Gigi Zaccheus-Lantz"
+],
+[
+6483702,
+"Eli Pearson"
+]
+],
+"col": null,
+"date": "2028-02-11",
+"datekind": "First release date",
+"dirs": [
+[
+6483704,
+"Gigi Zaccheus-Lantz"
+],
+[
+6483700,
+"Zayne Pearson"
+]
+],
+"genres": [
+"Horror",
+"Thriller",
+"Mystery"
+],
+"img": "https://image.tmdb.org/t/p/w342/cz9Xelnibobc8UOAF8TphxPU9lX.jpg",
+"mins": 95,
+"ov": "A friend-arranged Valentines day party turns to chaos when the line between violence and romance blurs.",
+"tmdb": 1767404,
+"tt": "tt43505994"
+},
+"r-m-1770836": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+6421826,
+"Ashwitha Hegde"
+],
+[
+6479554,
+"Anjan Nagendra"
+],
+[
+3222276,
+"Gopalkrishna Deshpande"
+],
+[
+1477614,
+"Sharath Lohitashwa"
+],
+[
+2111497,
+"Veena Sundar"
+],
+[
+1298758,
+"Tabla Nani"
+]
+],
+"col": null,
+"date": "2027-01-29",
+"datekind": "First release date",
+"dirs": [
+[
+4782003,
+"ASG"
+]
+],
+"genres": [
+"Drama",
+"Romance",
+"Crime"
+],
+"img": "https://image.tmdb.org/t/p/w342/7Op6BMXzbN2l25B5t2e7pi7fuEU.jpg",
+"mins": 0,
+"ov": "Set in an industrial area on the Karnataka-Tamil Nadu border, the story explores the lives of people working there and focuses on emotional borders, love, morality, and survival.",
+"tmdb": 1770836,
+"tt": "tt38754869"
 },
 "r-m-1772708": {
 "at": "2026-12-23T06:59:01.963090+00:00",
@@ -16777,6 +21339,388 @@
 "tmdb": 1772708,
 "trailer": "https://www.youtube.com/watch?v=sWu8qE9P9t8",
 "tt": "tt49527359"
+},
+"r-m-1792017": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1134832,
+"Paula Kroh"
+],
+[
+2552452,
+"Arne Löber"
+],
+[
+49095,
+"Katja Weitzenböck"
+],
+[
+71984,
+"Julia Richter"
+],
+[
+52400,
+"Dirk Martens"
+],
+[
+1627752,
+"Rory Wilton"
+]
+],
+"col": null,
+"date": "2027-01-03",
+"datekind": "First release date",
+"dirs": [
+[
+43211,
+"Wolfgang Eißler"
+]
+],
+"genres": [
+"TV Movie",
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/vCbF5leGHfrPut4XphhDWlWFmJJ.jpg",
+"mins": 90,
+"ov": "Literary scholar Holly Penrose is commissioned to catalog the library of the recently deceased cult author Douglas Tregarris, who wrote Holly’s all-time favorite book. But then she makes a sensational discovery: The original manuscript of the famous novel reveals a shocking, previously secret truth.",
+"tmdb": 1792017,
+"tt": null
+},
+"r-m-1804909": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+5849534,
+"Colin Haley"
+]
+],
+"col": 1509904,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+6571583,
+"Ty Lekki"
+]
+],
+"genres": [
+"Documentary",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
+"mins": 0,
+"ov": "Elite alpinist Colin Haley lays everything on the line in a legendary winter solo push on Cerro Torre – one of Patagonia’s most iconic and unforgiving peaks",
+"tmdb": 1804909,
+"trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk",
+"tt": null
+},
+"r-m-1805281": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1465189,
+"Hideya Tawada"
+],
+[
+1349952,
+"Takuma Zaiki"
+],
+[
+2206305,
+"Shohei Hashimoto"
+],
+[
+2439931,
+"Karen Aizome"
+],
+[
+1194981,
+"Riho Takada"
+],
+[
+1061236,
+"Nobuo Kyô"
+]
+],
+"col": null,
+"date": "2026-12-27",
+"datekind": "First release date",
+"dirs": [
+[
+145066,
+"Koichi Sakamoto"
+]
+],
+"genres": [
+"Action",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/smD8dZlwxrfjp1kcbNOspU6qUC7.jpg",
+"mins": 0,
+"ov": "Seven years after his debut, Kamen Rider Shinobi returns with his final episode!",
+"tmdb": 1805281,
+"tt": "tt51914144"
+},
+"r-m-1805774": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+6567345,
+"Ben Mayforth"
+]
+],
+"col": 1509904,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+4315489,
+"Gareth Leah"
+]
+],
+"genres": [
+"Documentary"
+],
+"img": "https://image.tmdb.org/t/p/w342/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+"mins": 0,
+"ov": "Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.",
+"tmdb": 1805774,
+"trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk",
+"tt": null
+},
+"r-m-1820088": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1544084,
+"RM"
+],
+[
+1544088,
+"Jin"
+],
+[
+1544086,
+"SUGA"
+],
+[
+1544090,
+"j-hope"
+],
+[
+1544092,
+"Jimin"
+],
+[
+1544093,
+"V"
+]
+],
+"col": null,
+"date": "2026-12-29",
+"datekind": "First release date",
+"dirs": [
+[
+4124423,
+"Ha Jung-jae"
+]
+],
+"genres": [
+"Music"
+],
+"img": "https://image.tmdb.org/t/p/w342/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
+"mins": 180,
+"ov": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldw",
+"tmdb": 1820088,
+"trailer": "https://www.youtube.com/watch?v=xzTFYPnoum8",
+"tt": "tt50488328"
+},
+"r-m-1821892": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1875653,
+"JIHYO"
+],
+[
+1875649,
+"NAYEON"
+],
+[
+1875650,
+"JEONGYEON"
+],
+[
+1875652,
+"SANA"
+],
+[
+1875651,
+"MOMO"
+],
+[
+1875654,
+"MINA"
+]
+],
+"col": null,
+"date": "2027-02-05",
+"datekind": "US date",
+"dirs": [
+[
+572551,
+"Paul Dugdale"
+],
+[
+1907318,
+"Hannah Lux Davis"
+]
+],
+"genres": [
+"Music",
+"Documentary"
+],
+"img": "https://image.tmdb.org/t/p/w342/d45wX9TgMJbAmOleP2sZM24evZL.jpg",
+"mins": 0,
+"ov": "Captures K-pop phenomenon Twice at London’s O2 Arena during their 'This Is For' world tour, with concert footage and exclusive behind-the-scenes access to the group.",
+"tmdb": 1821892,
+"tt": null
+},
+"r-m-1823802": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+548133,
+"Yasukaze Motomiya"
+],
+[
+550628,
+"Yoshiyuki Yamaguchi"
+],
+[
+1509311,
+"Takashi Kitadai"
+],
+[
+2509240,
+"Tatsuya Nakazawa"
+],
+[
+1039354,
+"Katsuya"
+],
+[
+2503609,
+"Hiroto Honda"
+]
+],
+"col": 1086824,
+"date": "2027-01-06",
+"datekind": "First release date",
+"dirs": [
+[
+554487,
+"Hiroyuki Tsuji"
+]
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/yrCD9IB5Yd06UuLDOGrLSb3pfkO.jpg",
+"mins": 0,
+"ov": "While Himuro and Tamura enjoy a quiet moment, growing public frustration over the increasing number of Chinese troublemakers reaches a boiling point. Kyowakai comes to the aid of a café owner who has been assaulted, earning public support on social media after punishing the perpetrators. However, the Marugami-kai also gets involved, escalating the chaos. A land acquisition scheme behind the incidents and a shooting p",
+"tmdb": 1823802,
+"tt": null
+},
+"r-m-1828176": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+68470,
+"Minami Takayama"
+],
+[
+68472,
+"Kappei Yamaguchi"
+],
+[
+90133,
+"Akemi Okamura"
+],
+[
+237076,
+"Rikiya Koyama"
+],
+[
+40325,
+"Megumi Hayashibara"
+],
+[
+73044,
+"Ikue Otani"
+]
+],
+"col": 39199,
+"date": "2027-04-16",
+"datekind": "First release date",
+"dirs": [
+[
+1144885,
+"Yuzuru Tachikawa"
+]
+],
+"genres": [
+"Animation",
+"Mystery",
+"Crime"
+],
+"img": "https://image.tmdb.org/t/p/w342/ny5VyHOKKSQtATAbywhIMhps3Lg.jpg",
+"mins": 0,
+"ov": "The 31st installment in the Detective Conan film series. Plot TBA.",
+"tmdb": 1828176,
+"tt": "tt53331930"
+},
+"r-m-1828261": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+4206576,
+"Junsei Motojima"
+],
+[
+1297661,
+"Kokoro Hirasawa"
+],
+[
+2993276,
+"Ryota Nagano"
+],
+[
+6245372,
+"Yuika Kodera"
+]
+],
+"col": null,
+"date": "2027-02-26",
+"datekind": "First release date",
+"dirs": [
+[
+2641695,
+"Masaki Hayashi"
+]
+],
+"genres": [
+"Science Fiction",
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/pjBIs5ESuqahnzxRJpUbQQE2nHk.jpg",
+"mins": 0,
+"ov": "Latest installment of the \"Jikuu Keisatsu Wecker\" franchise, celebrating its 25th anniversary. Nagi Sakuma, a Space-Time Police cadet who has traveled from the future to the present day, meets Hana Mashiro, a university student who loves nature. Believing that protecting history is an absolute mission—and having rarely experienced any emotional fluctuations—Nagi discovers what it means to cherish someone after meetin",
+"tmdb": 1828261,
+"tt": null
 },
 "r-m-183011": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16803,6 +21747,55 @@
 "trailer": "https://www.youtube.com/watch?v=Q3tochTgPVc",
 "tt": "tt2820466",
 "votes": 67432
+},
+"r-m-1844992": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+6147635,
+"Aoi Iwasaki"
+],
+[
+3727637,
+"Amane Kamiya"
+],
+[
+3571482,
+"Noa Nakada"
+],
+[
+2679420,
+"Yu Uemura"
+],
+[
+6204507,
+"Ryoma Morimoto"
+],
+[
+1871926,
+"Show Kasamatsu"
+]
+],
+"col": null,
+"date": "2027-02-23",
+"datekind": "First release date",
+"dirs": [
+[
+133202,
+"Takanori Tsujimoto"
+]
+],
+"genres": [
+"Action",
+"Drama",
+"Science Fiction"
+],
+"img": "https://image.tmdb.org/t/p/w342/qtgGd8SaKJoMYfcjbk0Xdx5qX8T.jpg",
+"mins": 0,
+"ov": "In the heat of battle with the fearsome Areimegas, Teo hears a mysterious voice echo in his mind. Still troubled by the voice he heard as Teo, Ibuki throws himself into kaiju research with his friends and guiding them are Professor Junpei Minobe and Mamiya Higaki, a biologist who has come from overseas to work with Minobe, a scientist he deeply admires. At last, Ibuki comes face to face with the one who spoke those w",
+"tmdb": 1844992,
+"trailer": "https://www.youtube.com/watch?v=1CG4QOkXv44",
+"tt": "tt52456143"
 },
 "r-m-187": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -16834,7 +21827,33 @@
 "votes": 826822
 },
 "r-m-1870103": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+1602451,
+"Amanda Collin"
+],
+[
+1164111,
+"Alba August"
+],
+[
+1444187,
+"Joachim Fjelstrup"
+],
+[
+33190,
+"Pernilla August"
+],
+[
+564024,
+"Julie Christiansen"
+],
+[
+2661746,
+"Arian Kashef"
+]
+],
 "col": null,
 "date": "2027-03-04",
 "datekind": "Danish cinemas",
@@ -16853,6 +21872,114 @@
 "tmdb": 1870103,
 "trailer": "https://www.youtube.com/watch?v=hya7_-MFiWU",
 "tt": "tt39332403"
+},
+"r-m-1874411": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+96429,
+"Diego Peretti"
+],
+[
+1077146,
+"Joaquín Furriel"
+],
+[
+1132081,
+"Victoria Almeida"
+],
+[
+984207,
+"Carla Pandolfi"
+],
+[
+2227362,
+"Emilia Claudeville"
+],
+[
+27059,
+"Claudia Cantero"
+]
+],
+"col": null,
+"date": "2027-02-18",
+"datekind": "First release date",
+"dirs": [
+[
+1149661,
+"Hernán Goldfrid"
+]
+],
+"genres": [
+"Comedy",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/2SRZXDxyhMvU34f437vgFwm6aBA.jpg",
+"mins": 93,
+"ov": "Iván Recondo makes a living by taking advantage of promotions, discounts, free samples, and radio giveaways. When advertising executive Maxi Peralta appropriates his catchphrases for a multi-million-dollar ad campaign, Iván decides to claim what he considers his own. What begins as a dispute over recognition evolves into an increasingly personal and unsettling duel.",
+"tmdb": 1874411,
+"tt": "tt48437210"
+},
+"r-m-1874718": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [],
+"col": null,
+"date": "2027-01-16",
+"datekind": "US date",
+"dirs": [
+[
+4725898,
+"Kassidy Thacker"
+]
+],
+"genres": [
+"Documentary"
+],
+"img": "https://image.tmdb.org/t/p/w342/5PjeZ3TawgA6dvqFyutyUlDy1Te.jpg",
+"mins": 14,
+"ov": "When government inaction and layoffs threaten Colorado’s public lands, stewards and local communities fight to save “America’s Best Idea.\"",
+"tmdb": 1874718,
+"trailer": "https://www.youtube.com/watch?v=tJj82cjIauA",
+"tt": null
+},
+"r-m-1878357": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2774106,
+"Rento Nishiyama"
+],
+[
+2976072,
+"Nichika Akutsu"
+],
+[
+2562663,
+"Gomoto Naoya"
+],
+[
+1024886,
+"Jingi Irie"
+],
+[
+6365165,
+"Hyakuna Hiroki"
+],
+[
+1321449,
+"Kei Hosogai"
+]
+],
+"col": null,
+"date": "2027-01-23",
+"datekind": "First release date",
+"dirs": [],
+"genres": [],
+"img": "https://image.tmdb.org/t/p/w342/wsGw6msbOlRquGU76SggoIgV9n3.jpg",
+"mins": 0,
+"ov": "After clearing \"Greed Island\"—a game designed exclusively for Hunters—Gon and Killua finally uncover a lead regarding Gon’s father, Ging.  Around the same time, the remains of an unidentified creature are discovered in the sea south of Yorknew City. They are known as \"Chimera Ants.\" These massive, predatory creatures—capable of devouring humans and far larger than any ordinary animal—begin to steadily expand their te",
+"tmdb": 1878357,
+"tt": null
 },
 "r-m-228150": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -17071,7 +22198,33 @@
 "votes": 19888
 },
 "r-m-458896": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+18050,
+"Elle Fanning"
+],
+[
+501,
+"Dakota Fanning"
+],
+[
+40900,
+"Mark Rylance"
+],
+[
+1394332,
+"Shira Haas"
+],
+[
+1508173,
+"Edmund Donovan"
+],
+[
+1794961,
+"Luke Newton"
+]
+],
 "col": null,
 "date": "2027-03-19",
 "datekind": "US date",
@@ -17196,7 +22349,33 @@
 "votes": 63999
 },
 "r-m-532652": {
-"at": "2026-12-23T06:59:01.963090+00:00",
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2121703,
+"Jaakko Ohtonen"
+],
+[
+1729881,
+"Mariela Garriga"
+],
+[
+120832,
+"Kasia Smutniak"
+],
+[
+3921465,
+"Pier Luigi Pasino"
+],
+[
+59270,
+"Riccardo Scamarcio"
+],
+[
+4757,
+"Rupert Everett"
+]
+],
 "col": 985311,
 "date": "2027-05-06",
 "datekind": "US date",
@@ -17318,6 +22497,55 @@
 "tt": "tt9784456",
 "votes": 45801
 },
+"r-m-615121": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+135651,
+"Michael B. Jordan"
+],
+[
+1371297,
+"Adria Arjona"
+],
+[
+11181,
+"Kenneth Branagh"
+],
+[
+1183917,
+"Lily Gladstone"
+],
+[
+82104,
+"Danai Gurira"
+],
+[
+90060,
+"Pilou Asbæk"
+]
+],
+"col": null,
+"date": "2027-03-05",
+"datekind": "US date",
+"dirs": [
+[
+135651,
+"Michael B. Jordan"
+]
+],
+"genres": [
+"Crime",
+"Romance",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+"mins": 130,
+"ov": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+"tmdb": 615121,
+"trailer": "https://www.youtube.com/watch?v=A643rogutGM",
+"tt": "tt5500064"
+},
 "r-m-618344": {
 "at": "2026-12-23T06:45:49.029339+00:00",
 "col": 702342,
@@ -17347,6 +22575,55 @@
 "trailer": "https://www.youtube.com/watch?v=tnCkn5xD2jg",
 "tt": "tt11079148",
 "votes": 31052
+},
+"r-m-621304": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+2286339,
+"Thuso Mbedu"
+],
+[
+1837297,
+"Damson Idris"
+],
+[
+561869,
+"Amandla Stenberg"
+],
+[
+1360152,
+"Tosin Cole"
+],
+[
+19492,
+"Viola Davis"
+],
+[
+1765068,
+"Cynthia Erivo"
+]
+],
+"col": null,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+71947,
+"Gina Prince-Bythewood"
+]
+],
+"genres": [
+"Fantasy",
+"Action",
+"Adventure"
+],
+"img": "https://image.tmdb.org/t/p/w342/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+"mins": 146,
+"ov": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+"tmdb": 621304,
+"trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
+"tt": "tt6779038"
 },
 "r-m-627": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -17424,6 +22701,54 @@
 "tt": "tt0212720",
 "votes": 345721
 },
+"r-m-645708": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+148037,
+"N.T. Rama Rao Jr."
+],
+[
+72118,
+"Anil Kapoor"
+],
+[
+584764,
+"Biju Menon"
+],
+[
+2252714,
+"Rukmini Vasanth"
+],
+[
+82078,
+"Khusbhu Sundar"
+],
+[
+1266840,
+"Guru Somasundaram"
+]
+],
+"col": 1724104,
+"date": "2027-06-10",
+"datekind": "US date",
+"dirs": [
+[
+2182258,
+"Prashanth Neel"
+]
+],
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
+"mins": 0,
+"ov": "Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company",
+"tmdb": 645708,
+"tt": "tt14697030"
+},
 "r-m-652": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": null,
@@ -17500,6 +22825,53 @@
 "trailer": "https://www.youtube.com/watch?v=AXsBBqPb5YE",
 "tt": "tt0090728",
 "votes": 170998
+},
+"r-m-701244": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+5292,
+"Denzel Washington"
+],
+[
+11288,
+"Robert Pattinson"
+],
+[
+2230991,
+"Daisy Edgar-Jones"
+],
+[
+16702,
+"Sean Harris"
+],
+[
+82104,
+"Danai Gurira"
+],
+[
+57412,
+"Moisés Arias"
+]
+],
+"col": null,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+8557,
+"Fernando Meirelles"
+]
+],
+"genres": [
+"Thriller",
+"Crime"
+],
+"img": "https://image.tmdb.org/t/p/w342/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+"mins": 105,
+"ov": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+"tmdb": 701244,
+"tt": "tt12455636"
 },
 "r-m-715931": {
 "at": "2026-12-23T06:42:54.583040+00:00",
@@ -17685,6 +23057,55 @@
 "trailer": "https://www.youtube.com/watch?v=ejm0XvT3rB8",
 "tt": "tt0120863",
 "votes": 215451
+},
+"r-m-920708": {
+"at": "2026-12-23T07:00:37.433347+00:00",
+"cast": [
+[
+116924,
+"Mahesh Babu"
+],
+[
+77234,
+"Priyanka Chopra Jonas"
+],
+[
+117690,
+"Prithviraj Sukumaran"
+],
+[
+89153,
+"Prakash Raj"
+],
+[
+177225,
+"Mark Bennington"
+],
+[
+2225027,
+"Raja Chembolu"
+]
+],
+"col": null,
+"date": "2027-04-07",
+"datekind": "First release date",
+"dirs": [
+[
+147021,
+"S. S. Rajamouli"
+]
+],
+"genres": [
+"Adventure",
+"Action",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg",
+"mins": 0,
+"ov": "Follows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE, unfolding across multiple timelines and distant continents.",
+"tmdb": 920708,
+"trailer": "https://www.youtube.com/watch?v=odDvRxuP2wQ",
+"tt": "tt21438726"
 },
 "r-m-9361": {
 "at": "2026-12-23T06:45:49.029339+00:00",
@@ -19394,6 +24815,24 @@
 },
 "w-avengers-endgame": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+3223,
+"Robert Downey Jr."
+],
+[
+16828,
+"Chris Evans"
+],
+[
+103,
+"Mark Ruffalo"
+],
+[
+74568,
+"Chris Hemsworth"
+]
+],
 "col": 86311,
 "date": "2019-04-24",
 "datekind": "Danish cinemas",
@@ -19424,6 +24863,24 @@
 },
 "w-avengers-infinity-war": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+3223,
+"Robert Downey Jr."
+],
+[
+16828,
+"Chris Evans"
+],
+[
+74568,
+"Chris Hemsworth"
+],
+[
+16851,
+"Josh Brolin"
+]
+],
 "col": 86311,
 "date": "2018-04-26",
 "datekind": "Danish cinemas",
@@ -19481,6 +24938,24 @@
 },
 "w-baby-driver": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+1159982,
+"Ansel Elgort"
+],
+[
+1979,
+"Kevin Spacey"
+],
+[
+1016168,
+"Lily James"
+],
+[
+65717,
+"Jon Hamm"
+]
+],
 "col": null,
 "date": "2017-06-29",
 "datekind": "Danish cinemas",
@@ -21796,6 +27271,24 @@
 },
 "w-django-unchained": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+134,
+"Jamie Foxx"
+],
+[
+27319,
+"Christoph Waltz"
+],
+[
+6193,
+"Leonardo DiCaprio"
+],
+[
+11703,
+"Kerry Washington"
+]
+],
 "col": null,
 "date": "2013-01-24",
 "datekind": "Danish cinemas",
@@ -22343,6 +27836,24 @@
 },
 "w-everything-everywhere-all-at-once": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+1620,
+"Michelle Yeoh"
+],
+[
+1381186,
+"Stephanie Hsu"
+],
+[
+690,
+"Ke Huy Quan"
+],
+[
+20904,
+"James Hong"
+]
+],
 "col": null,
 "date": "2022-05-12",
 "datekind": "Danish cinemas",
@@ -22707,6 +28218,24 @@
 },
 "w-fight-club": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+819,
+"Edward Norton"
+],
+[
+287,
+"Brad Pitt"
+],
+[
+1283,
+"Helena Bonham Carter"
+],
+[
+7470,
+"Meat Loaf"
+]
+],
 "col": null,
 "date": "1999-11-05",
 "datekind": "Danish cinemas",
@@ -22863,6 +28392,24 @@
 },
 "w-forrest-gump": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+31,
+"Tom Hanks"
+],
+[
+32,
+"Robin Wright"
+],
+[
+33,
+"Gary Sinise"
+],
+[
+34,
+"Mykelti Williamson"
+]
+],
 "col": null,
 "date": "1994-10-07",
 "datekind": "Danish cinemas",
@@ -23210,6 +28757,24 @@
 },
 "w-gladiator": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+934,
+"Russell Crowe"
+],
+[
+73421,
+"Joaquin Phoenix"
+],
+[
+935,
+"Connie Nielsen"
+],
+[
+936,
+"Oliver Reed"
+]
+],
 "col": 1069584,
 "date": "2000-05-19",
 "datekind": "Danish cinemas",
@@ -24621,6 +30186,24 @@
 },
 "w-howl-s-moving-castle": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+533325,
+"Chieko Baisho"
+],
+[
+12670,
+"Takuya Kimura"
+],
+[
+20338,
+"Akihiro Miwa"
+],
+[
+19592,
+"Tatsuya Gashuin"
+]
+],
 "col": null,
 "date": "2005-10-14",
 "datekind": "Danish cinemas",
@@ -24830,6 +30413,24 @@
 },
 "w-inception": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+6193,
+"Leonardo DiCaprio"
+],
+[
+24045,
+"Joseph Gordon-Levitt"
+],
+[
+3899,
+"Ken Watanabe"
+],
+[
+2524,
+"Tom Hardy"
+]
+],
 "col": null,
 "date": "2010-07-29",
 "datekind": "Danish cinemas",
@@ -24882,6 +30483,24 @@
 },
 "w-inglourious-basterds": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+287,
+"Brad Pitt"
+],
+[
+19119,
+"Mélanie Laurent"
+],
+[
+27319,
+"Christoph Waltz"
+],
+[
+16847,
+"Eli Roth"
+]
+],
 "col": null,
 "date": "2009-08-28",
 "datekind": "Danish cinemas",
@@ -24934,6 +30553,24 @@
 },
 "w-inside-out-2": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+56322,
+"Amy Poehler"
+],
+[
+1903874,
+"Maya Hawke"
+],
+[
+3020876,
+"Kensington Tallman"
+],
+[
+51998,
+"Liza Lapira"
+]
+],
 "col": 1022790,
 "date": "2024-06-13",
 "datekind": "Danish cinemas",
@@ -25035,6 +30672,24 @@
 },
 "w-interstellar": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+10297,
+"Matthew McConaughey"
+],
+[
+1813,
+"Anne Hathaway"
+],
+[
+3895,
+"Michael Caine"
+],
+[
+83002,
+"Jessica Chastain"
+]
+],
 "col": null,
 "date": "2014-11-06",
 "datekind": "Danish cinemas",
@@ -25599,6 +31254,24 @@
 },
 "w-joker": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+73421,
+"Joaquin Phoenix"
+],
+[
+380,
+"Robert De Niro"
+],
+[
+1545693,
+"Zazie Beetz"
+],
+[
+4432,
+"Frances Conroy"
+]
+],
 "col": 987044,
 "date": "2019-10-03",
 "datekind": "Danish cinemas",
@@ -25909,6 +31582,24 @@
 },
 "w-kill-bill-vol-1": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+139,
+"Uma Thurman"
+],
+[
+140,
+"Lucy Liu"
+],
+[
+2535,
+"Vivica A. Fox"
+],
+[
+589,
+"Daryl Hannah"
+]
+],
 "col": 2883,
 "date": "2003-10-24",
 "datekind": "Danish cinemas",
@@ -26707,6 +32398,24 @@
 },
 "w-marty-supreme": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+1190668,
+"Timothée Chalamet"
+],
+[
+12052,
+"Gwyneth Paltrow"
+],
+[
+1972166,
+"Odessa A'zion"
+],
+[
+1240877,
+"Kevin O'Leary"
+]
+],
 "col": null,
 "date": "2026-02-19",
 "datekind": "Danish cinemas",
@@ -27624,6 +33333,24 @@
 },
 "w-nope": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+206919,
+"Daniel Kaluuya"
+],
+[
+74688,
+"Keke Palmer"
+],
+[
+1602972,
+"Brandon Perea"
+],
+[
+7486,
+"Michael Wincott"
+]
+],
 "col": null,
 "date": "2022-08-25",
 "datekind": "Danish cinemas",
@@ -27724,6 +33451,20 @@
 },
 "w-obsession": {
 "at": "2026-12-23T06:11:01.669093+00:00",
+"cast": [
+[
+5522424,
+"Emma Campagnoli"
+],
+[
+5522425,
+"Antoine Debard"
+],
+[
+5522426,
+"Lila Thiry"
+]
+],
 "col": null,
 "date": "2025-03-13",
 "datekind": "First release date",
@@ -27770,6 +33511,24 @@
 },
 "w-once-upon-a-time-in-hollywood": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+6193,
+"Leonardo DiCaprio"
+],
+[
+287,
+"Brad Pitt"
+],
+[
+234352,
+"Margot Robbie"
+],
+[
+46593,
+"Emile Hirsch"
+]
+],
 "col": 1458846,
 "date": "2019-07-25",
 "datekind": "Danish cinemas",
@@ -27852,6 +33611,24 @@
 },
 "w-oppenheimer": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+2037,
+"Cillian Murphy"
+],
+[
+5081,
+"Emily Blunt"
+],
+[
+1892,
+"Matt Damon"
+],
+[
+3223,
+"Robert Downey Jr."
+]
+],
 "col": null,
 "date": "2023-07-20",
 "datekind": "Danish cinemas",
@@ -28037,6 +33814,24 @@
 },
 "w-parasite": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+20738,
+"Song Kang-ho"
+],
+[
+115290,
+"Lee Sun-kyun"
+],
+[
+556435,
+"Cho Yeo-jeong"
+],
+[
+1255881,
+"Choi Woo-shik"
+]
+],
 "col": null,
 "date": "2019-12-25",
 "datekind": "Danish cinemas",
@@ -28707,6 +34502,24 @@
 },
 "w-pulp-fiction": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+8891,
+"John Travolta"
+],
+[
+2231,
+"Samuel L. Jackson"
+],
+[
+139,
+"Uma Thurman"
+],
+[
+62,
+"Bruce Willis"
+]
+],
 "col": null,
 "date": "1994-10-28",
 "datekind": "Danish cinemas",
@@ -29574,6 +35387,24 @@
 },
 "w-schindler-s-list": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+3896,
+"Liam Neeson"
+],
+[
+2282,
+"Ben Kingsley"
+],
+[
+5469,
+"Ralph Fiennes"
+],
+[
+6692,
+"Caroline Goodall"
+]
+],
 "col": null,
 "date": "1994-03-04",
 "datekind": "Danish cinemas",
@@ -29656,6 +35487,24 @@
 },
 "w-scott-pilgrim-vs-the-world": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+39995,
+"Michael Cera"
+],
+[
+17628,
+"Mary Elizabeth Winstead"
+],
+[
+88902,
+"Ellen Wong"
+],
+[
+18793,
+"Kieran Culkin"
+]
+],
 "col": null,
 "date": "2010-08-13",
 "datekind": "US date",
@@ -30064,6 +35913,24 @@
 },
 "w-sinners": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+135651,
+"Michael B. Jordan"
+],
+[
+130640,
+"Hailee Steinfeld"
+],
+[
+4688032,
+"Miles Caton"
+],
+[
+85065,
+"Jack O'Connell"
+]
+],
 "col": null,
 "date": "2025-04-16",
 "datekind": "Danish cinemas",
@@ -30451,6 +36318,24 @@
 },
 "w-spider-man-across-the-spider-verse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+587506,
+"Shameik Moore"
+],
+[
+130640,
+"Hailee Steinfeld"
+],
+[
+25072,
+"Oscar Isaac"
+],
+[
+226366,
+"Brian Tyree Henry"
+]
+],
 "col": 573436,
 "date": "2023-06-02",
 "datekind": "Danish cinemas",
@@ -30587,6 +36472,24 @@
 },
 "w-spider-man-into-the-spider-verse": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+587506,
+"Shameik Moore"
+],
+[
+543505,
+"Jake Johnson"
+],
+[
+130640,
+"Hailee Steinfeld"
+],
+[
+932967,
+"Mahershala Ali"
+]
+],
 "col": 573436,
 "date": "2018-12-13",
 "datekind": "Danish cinemas",
@@ -30643,6 +36546,24 @@
 },
 "w-spirited-away": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+19587,
+"Rumi Hiiragi"
+],
+[
+19588,
+"Miyu Irino"
+],
+[
+19589,
+"Mari Natsuki"
+],
+[
+19590,
+"Takashi Naito"
+]
+],
 "col": null,
 "date": "2003-10-10",
 "datekind": "Danish cinemas",
@@ -31505,6 +37426,24 @@
 },
 "w-the-batman": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+11288,
+"Robert Pattinson"
+],
+[
+37153,
+"Zoë Kravitz"
+],
+[
+2954,
+"Jeffrey Wright"
+],
+[
+72466,
+"Colin Farrell"
+]
+],
 "col": 948485,
 "date": "2022-03-03",
 "datekind": "Danish cinemas",
@@ -31811,6 +37750,24 @@
 },
 "w-the-dark-knight": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+3894,
+"Christian Bale"
+],
+[
+1810,
+"Heath Ledger"
+],
+[
+6383,
+"Aaron Eckhart"
+],
+[
+3895,
+"Michael Caine"
+]
+],
 "col": 263,
 "date": "2008-07-23",
 "datekind": "Danish cinemas",
@@ -32237,6 +38194,24 @@
 },
 "w-the-grand-budapest-hotel": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+5469,
+"Ralph Fiennes"
+],
+[
+1164,
+"F. Murray Abraham"
+],
+[
+1291350,
+"Tony Revolori"
+],
+[
+3490,
+"Adrien Brody"
+]
+],
 "col": null,
 "date": "2014-03-27",
 "datekind": "Danish cinemas",
@@ -33535,6 +39510,24 @@
 },
 "w-the-odyssey": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+1892,
+"Matt Damon"
+],
+[
+1136406,
+"Tom Holland"
+],
+[
+1813,
+"Anne Hathaway"
+],
+[
+11288,
+"Robert Pattinson"
+]
+],
 "col": null,
 "date": "2026-07-16",
 "datekind": "Danish cinemas",
@@ -33994,6 +39987,24 @@
 },
 "w-the-social-network": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+44735,
+"Jesse Eisenberg"
+],
+[
+37625,
+"Andrew Garfield"
+],
+[
+53807,
+"Armie Hammer"
+],
+[
+12111,
+"Justin Timberlake"
+]
+],
 "col": 1504252,
 "date": "2010-10-14",
 "datekind": "Danish cinemas",
@@ -34289,6 +40300,24 @@
 },
 "w-the-truman-show": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+206,
+"Jim Carrey"
+],
+[
+228,
+"Ed Harris"
+],
+[
+350,
+"Laura Linney"
+],
+[
+11315,
+"Noah Emmerich"
+]
+],
 "col": null,
 "date": "1998-11-13",
 "datekind": "Danish cinemas",
@@ -34677,6 +40706,24 @@
 },
 "w-thunderbolts-": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+1373737,
+"Florence Pugh"
+],
+[
+60898,
+"Sebastian Stan"
+],
+[
+15886,
+"Julia Louis-Dreyfus"
+],
+[
+1700685,
+"Lewis Pullman"
+]
+],
 "col": null,
 "date": "2025-04-30",
 "datekind": "Danish cinemas",
@@ -35846,6 +41893,24 @@
 },
 "w-zootopia": {
 "at": "2026-12-23T05:28:28.739444+00:00",
+"cast": [
+[
+417,
+"Ginnifer Goodwin"
+],
+[
+23532,
+"Jason Bateman"
+],
+[
+17605,
+"Idris Elba"
+],
+[
+213001,
+"Jenny Slate"
+]
+],
 "col": 1084247,
 "date": "2016-02-11",
 "datekind": "Danish cinemas",
