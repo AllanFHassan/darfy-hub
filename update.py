@@ -41,7 +41,7 @@ def load(name, default):
 
 
 def norm(s):
-    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower().replace('&', ' and ')
+    s = unicodedata.normalize('NFKD', (s or '').replace('×', 'x')).encode('ascii', 'ignore').decode().lower().replace('&', ' and ')
     s = re.sub(r'\((remake)\)', '', s)
     roman = {'ii': '2', 'iii': '3', 'iv': '4', 'v': '5', 'vi': '6', 'vii': '7', 'viii': '8', 'ix': '9', 'x': '10', 'xi': '11', 'xii': '12'}
     return ' '.join(roman.get(w, w) for w in re.sub(r'[^a-z0-9]+', ' ', s).split())
@@ -49,7 +49,7 @@ def norm(s):
 
 def due(c, soon):
     age = (NOW - dt.datetime.fromisoformat(c['at'])).total_seconds() / 3600 if c.get('at') else 1e9
-    return age > (12 if soon else 24 * 7)
+    return age > (12 if soon else 24 if not c.get('img') else 24 * 7)
 
 
 # ---------- movies: TMDB ----------
@@ -69,18 +69,41 @@ def cinema_date(m):
     return (m['release_date'], 'First release date') if m.get('release_date') else (None, None)
 
 
+def trailer(c, m):
+    v = [v for v in m.get('videos', {}).get('results', []) if v['site'] == 'YouTube' and v['type'] == 'Trailer']
+    v.sort(key=lambda v: not v.get('official'))
+    if v and re.fullmatch(r'[\w-]+', v[0]['key']): c['trailer'] = 'https://www.youtube.com/watch?v=' + v[0]['key']
+
+
+def show(c, key):  # Letterboxd also lists a few TV series
+    m = tmdb(f"/tv/{c['tv']}", key, append_to_response='external_ids,videos')
+    if m.get('poster_path'): c['img'] = 'https://image.tmdb.org/t/p/w342' + m['poster_path']
+    c.update(tt=m.get('external_ids', {}).get('imdb_id') or c.get('tt'), ov=(m.get('overview') or '')[:420], genres=[g['name'] for g in m.get('genres', [])][:3])
+    trailer(c, m)
+
+
 def movie(x, c, key):
+    if c.get('tv'): return show(c, key)
     if not c.get('tmdb'):
-        q = {'query': x['t']}
-        hits = []
-        if x.get('y'): hits = tmdb('/search/movie', key, primary_release_year=x['y'], **q)['results']
-        hits = hits or tmdb('/search/movie', key, **q)['results']
-        same = [h for h in hits if norm(x['t']) in (norm(h.get('title')), norm(h.get('original_title')))]
-        if x.get('y'):
-            near = lambda h: abs(int((h.get('release_date') or '0')[:4] or 0) - int(x['y'])) <= 1
-            same = [h for h in same if near(h)] or [h for h in hits if near(h) and norm(x['t'])[:12] == norm(h.get('title'))[:12]]
-        if not same: return
-        c['tmdb'] = same[0]['id']
+        me, year = norm(x['t']), int(x['y'] or 0)
+
+        def best(hits):
+            ok = []
+            for h in hits:
+                names = [norm(h.get(k)) for k in ('title', 'original_title', 'name', 'original_name')]
+                y = int((h.get('release_date') or h.get('first_air_date') or '0')[:4] or 0)
+                exact = me in names
+                if not exact and not any(len(me) > 5 and n.startswith(me + ' ') for n in names): continue
+                if year and abs(y - year) > (2 if exact else 1): continue
+                ok.append((not exact, abs(y - year) if year else 0, -h.get('popularity', 0), h['id']))
+            return min(ok)[3] if ok else None
+        found = best(tmdb('/search/movie', key, query=x['t'], primary_release_year=x['y'])['results']) if x.get('y') else None
+        found = found or best(tmdb('/search/movie', key, query=x['t'])['results'])
+        if not found:
+            c['tv'] = best(tmdb('/search/tv', key, query=x['t'])['results'])
+            if c['tv']: return show(c, key)
+            return
+        c['tmdb'] = found
     m = tmdb(f"/movie/{c['tmdb']}", key, append_to_response='release_dates,videos,credits')
     c['date'], c['datekind'] = cinema_date(m)
     if m.get('poster_path'): c['img'] = 'https://image.tmdb.org/t/p/w342' + m['poster_path']
@@ -88,9 +111,7 @@ def movie(x, c, key):
              genres=[g['name'] for g in m.get('genres', [])][:3])
     c['col'] = (m.get('belongs_to_collection') or {}).get('id')
     c['dirs'] = [[p['id'], p['name']] for p in m.get('credits', {}).get('crew', []) if p.get('job') == 'Director'][:2]
-    v = [v for v in m.get('videos', {}).get('results', []) if v['site'] == 'YouTube' and v['type'] == 'Trailer']
-    v.sort(key=lambda v: not v.get('official'))
-    if v and re.fullmatch(r'[\w-]+', v[0]['key']): c['trailer'] = 'https://www.youtube.com/watch?v=' + v[0]['key']
+    trailer(c, m)
 
 
 # ---------- movies: IMDb's own daily files, free for personal use ----------
