@@ -6598,6 +6598,17 @@
 "trailer": "https://www.youtube.com/watch?v=4tk8lkmYGWQ",
 "y": "2025"
 },
+"3035570": {
+"critics": 75,
+"genres": [
+"Adventure"
+],
+"img": "co57sj",
+"ov": "Assassin’s Creed Mirage is a stealth-focused action-adventure game set in ninth-century Baghdad. It emphasizes parkour, infiltration, and targeted assassinations. The game follows a more compact structure than recent entries in the series. Players control Basim, a young thief drawn into a secretive order. The title blends historical settings with narrative elements tied to the franchise’s established lore.\n\nThe story",
+"ref": 215060,
+"trailer": "https://www.youtube.com/watch?v=IRNOoOYVn80",
+"y": "2023"
+},
 "3041230": {
 "genres": [
 "Role-playing (RPG)",
@@ -8198,6 +8209,18 @@
 "ref": 16999,
 "trailer": "https://www.youtube.com/watch?v=_OL35-vvMFc",
 "y": "2018"
+},
+"4421010": {
+"genres": [
+"Simulator",
+"Strategy",
+"Indie"
+],
+"img": "cobwrb",
+"ov": "A short active incremental game where you smash piggy banks to pay your bills. Collect coins, upgrade, and get out of debt!",
+"ref": 397984,
+"trailer": "https://www.youtube.com/watch?v=YLqolvcyRmQ",
+"y": "2026"
 },
 "4435490": {
 "genres": [
@@ -10486,6 +10509,10 @@
 0,
 "2026-12-24"
 ],
+"1922560": [
+82,
+"2026-12-24"
+],
 "1934680": [
 83,
 "2026-12-24"
@@ -11398,6 +11425,10 @@
 0,
 "2026-12-24"
 ],
+"3035570": [
+0,
+"2026-12-24"
+],
 "3041230": [
 0,
 "2026-12-24"
@@ -12159,6 +12190,10 @@
 "2026-12-24"
 ],
 "4413800": [
+0,
+"2026-12-24"
+],
+"4421010": [
 0,
 "2026-12-24"
 ],
@@ -36646,7 +36681,7 @@
 "url": "https://www.igdb.com/games/divinity-original-sin-ii"
 },
 "s-g-kingdom-hearts-dream-drop-distance-": {
-"at": "2026-12-23T06:42:54.583040+00:00"
+"at": "2026-12-24T06:44:06.955116+00:00"
 },
 "s-g-kingdom-hearts-melody-of-memory-": {
 "at": "2026-12-23T06:42:54.583040+00:00",
