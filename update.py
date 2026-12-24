@@ -712,7 +712,8 @@ def main():
     for name, on, job in jobs:
         if not on: status[name] = 'no key yet'; continue
         try: job(); status[name] = 'ok'
-        except Exception as e: status[name] = 'failed'; log(name, 'failed:', type(e).__name__)  # no details: a URL could hold a key
+        except Exception as e:  # only the site and error number: a full URL could hold a key
+            status[name] = 'failed'; log(name, 'failed:', type(e).__name__, getattr(e, 'code', ''), urllib.parse.urlparse(getattr(e, 'url', '') or '').hostname or '', (getattr(e, 'url', '') or '').split('?')[0][-40:])
 
     if status.get('next films') == 'ok' or status.get('next games') == 'ok': cache['_next'] = TODAY
     if 'ok' in (status.get('film ideas'), status.get('game ideas')): cache['_rec'] = tried
