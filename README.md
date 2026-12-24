@@ -1,4 +1,4 @@
-# Darfy's movies and games
+# Queue
 
 A personal page that updates itself every hour with posters, IMDb ratings, release dates and news.
 
@@ -20,7 +20,7 @@ What you log on the site itself. The site writes it through GitHub with a token 
 
 ## Deals and spoilers
 
-- `site/deals.json` is written by `update.py`: Steam's most popular discounts plus exact prices (US dollars) for wishlist, backlog and suggested games. No key needed.
+- `site/deals.json` is written by `update.py`: Steam's most popular discounts plus exact prices (US dollars) for wishlist and suggested games. No key needed.
 - `data/curated.json` → `sales`: `{store, name, from, to, url, note}` for each big sale. Finished ones disappear by themselves.
 - `data/curated.json` → `steam`: optional `{library id: Steam number}` for a game that isn't matched on its own.
 - `data/curated.json` → `spoilers`: `{t, words}`. Extra words that make a headline risky until that title is logged as finished.

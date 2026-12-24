@@ -532,7 +532,7 @@ def steam_prices(apps):
 
 
 def deals(games, cache, db, own, lib):
-    """Everything on sale, plus the exact price of each wishlist, backlog and suggested game."""
+    """Everything on sale, plus the exact price of each wishlist and suggested game."""
     ids = cache.setdefault('_apps', {})  # game number on IGDB -> its Steam numbers
     want = {cache[x['id']]['igdb']: x for x in games if cache.get(x['id'], {}).get('igdb')}
     old = (NOW - dt.timedelta(days=3)).date().isoformat()
@@ -714,7 +714,7 @@ def main():
         if cache.get('_cat_' + part) != TODAY: jobs.append((part + ' catalog', on, lambda part=part, fn=fn: (catalog(part, fn()), cache.__setitem__('_cat_' + part, TODAY))))
     ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
     jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
-             ('deals', True, lambda: sale.update(deals([x for x in games if not seen(x) and x['st'] != 'Dropped'] + cache.get('_recg', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
+             ('deals', True, lambda: sale.update(deals([x for x in games if x['st'] == 'Wishlist'] + cache.get('_recg', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
              ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []), cache))]
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
