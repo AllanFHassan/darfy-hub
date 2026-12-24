@@ -8529,6 +8529,17 @@
 "trailer": "https://www.youtube.com/watch?v=ZwEG6S2RtQI",
 "y": "2026"
 },
+"500": {
+"critics": 85,
+"genres": [
+"Shooter"
+],
+"img": "co1qrm",
+"ov": "Left 4 Dead is a cooperative first-person shooter set during a zombie outbreak on the East Coast of the United States. Four players control survivors who must fight through hordes of infected humans, creatures transformed by a rabies-like pathogen that causes extreme aggression and loss of higher brain function. Gameplay emphasizes teamwork, with colored outlines showing teammate positions through walls, shared heali",
+"ref": 122,
+"trailer": "https://www.youtube.com/watch?v=ltCsC5vCgjc",
+"y": "2008"
+},
 "5037200": {
 "genres": [
 "Sport",
@@ -8551,6 +8562,19 @@
 "ref": 423125,
 "trailer": "https://www.youtube.com/watch?v=QogKVmqq7ws",
 "y": "2026"
+},
+"504230": {
+"critics": 91,
+"genres": [
+"Platform",
+"Adventure",
+"Indie"
+],
+"img": "cob9dh",
+"ov": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
+"ref": 26226,
+"trailer": "https://www.youtube.com/watch?v=7XKSMt7NW6Q",
+"y": "2018"
 },
 "5099290": {
 "genres": [
@@ -8774,6 +8798,19 @@
 "ref": 124,
 "trailer": "https://www.youtube.com/watch?v=9XIle_kLHKU",
 "y": "2009"
+},
+"552500": {
+"critics": 81,
+"genres": [
+"Shooter",
+"Role-playing (RPG)",
+"Adventure"
+],
+"img": "co20u8",
+"ov": "Warhammer: Vermintide 2 is the sequel to the critically acclaimed Vermintide. It's time for players to return to the memorable first-person co-op experience with intense world class melee action.",
+"ref": 55189,
+"trailer": "https://www.youtube.com/watch?v=QXS7SsoBBDw",
+"y": "2018"
 },
 "552520": {
 "critics": 84,
@@ -9521,6 +9558,18 @@
 "ref": 119305,
 "trailer": "https://www.youtube.com/watch?v=oz_v35svV40",
 "y": "2022"
+},
+"921570": {
+"critics": 84,
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"img": "cocj93",
+"ov": "A role-playing game from the Bravely Default team is being developed exclusively for the Nintendo Switch. They have brought a new world to life through a mix of CG, pixel art, and \"HD-2D\" visuals.",
+"ref": 26765,
+"trailer": "https://www.youtube.com/watch?v=97vYf9t3GU8",
+"y": "2018"
 },
 "924970": {
 "critics": 79,
@@ -12345,6 +12394,10 @@
 84,
 "2026-12-24"
 ],
+"500": [
+89,
+"2026-12-24"
+],
 "5037200": [
 0,
 "2026-12-24"
@@ -12439,6 +12492,10 @@
 ],
 "55230": [
 84,
+"2026-12-24"
+],
+"552500": [
+82,
 "2026-12-24"
 ],
 "552520": [
@@ -12763,6 +12820,10 @@
 ],
 "920210": [
 78,
+"2026-12-24"
+],
+"921570": [
+80,
 "2026-12-24"
 ],
 "924970": [
