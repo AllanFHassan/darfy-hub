@@ -2510,7 +2510,7 @@
 }
 ],
 "_cine_at": "2026-12-24T06:23:53.237249+00:00",
-"_cine_v2": "2026-12-24T12:51:50.646090+00:00",
+"_cine_v2": "2026-12-24T20:34:26.084615+00:00",
 "_info": {
 "1004640": {
 "critics": 90,
@@ -3154,6 +3154,19 @@
 "trailer": "https://www.youtube.com/watch?v=e2jerZDvtG8",
 "y": "2017"
 },
+"1244090": {
+"critics": 89,
+"genres": [
+"Role-playing (RPG)",
+"Turn-based strategy (TBS)",
+"Adventure"
+],
+"img": "co215b",
+"ov": "Sea of Stars is a turn-based RPG inspired by the classics. Promising the Sabotage touch in every system, Sea of Stars aims to modernize the classic RPG in terms of turn-based combat, storytelling, exploration and interactions with the environment, while still offering a hearty slice of nostalgia and good old, simple fun.",
+"ref": 131890,
+"trailer": "https://www.youtube.com/watch?v=GZVLA08lcR0",
+"y": "2023"
+},
 "1245620": {
 "critics": 97,
 "genres": [
@@ -3659,6 +3672,17 @@
 "trailer": "https://www.youtube.com/watch?v=Er0lEy6ufeI",
 "y": "2026"
 },
+"1486920": {
+"genres": [
+"Real Time Strategy (RTS)",
+"Strategy"
+],
+"img": "co9pe5",
+"ov": "Tempest Rising seamlessly merges the classic action of real-time strategy (RTS) games from the ‘90s and 2000s with modern production and performance standards. Encounter a battle-scarred 1997 in an alternate timeline where the Cuban Missile Crisis went nuclear. In the fallout from the war, a strange red electrical vine known as Tempest started spreading across the planet and changed the course of history.\n\nTempest Ri",
+"ref": 213240,
+"trailer": "https://www.youtube.com/watch?v=0U92ZtziFJo",
+"y": "2025"
+},
 "1488490": {
 "genres": [
 "Role-playing (RPG)",
@@ -3789,6 +3813,18 @@
 "trailer": "https://www.youtube.com/watch?v=nhyMWuORSuA",
 "y": "2026"
 },
+"1592190": {
+"genres": [
+"Shooter",
+"Simulator",
+"Adventure"
+],
+"img": "co4q6t",
+"ov": "Sentenced to death, you embody an outcast escaping fate. Discovering a pathway to a hidden underground research facility. A series of challenging experiments and discoveries await. A road to the truth calls from the void.",
+"ref": 198230,
+"trailer": "https://www.youtube.com/watch?v=MJIkIHfEzJ4",
+"y": "2022"
+},
 "1593500": {
 "critics": 96,
 "genres": [
@@ -3801,6 +3837,18 @@
 "ref": 19560,
 "trailer": "https://www.youtube.com/watch?v=Q8-Si4M1b2U",
 "y": "2018"
+},
+"1599660": {
+"critics": 85,
+"genres": [
+"Platform",
+"Adventure"
+],
+"img": "co4522",
+"ov": "Iconic PlayStation hero, Sackboy returns in an all-new 3D adventure with a deeply immersive and expressive control scheme. Players can go on this epic platforming journey solo-style, or they can team up with friends for collaborative, chaotic multiplayer fun.",
+"ref": 134585,
+"trailer": "https://www.youtube.com/watch?v=C3I6SoCN5bI",
+"y": "2020"
 },
 "1601580": {
 "critics": 82,
@@ -4366,6 +4414,18 @@
 "trailer": "https://www.youtube.com/watch?v=q76jhOinT9I",
 "y": "2021"
 },
+"1850960": {
+"genres": [
+"Puzzle",
+"Strategy",
+"Indie"
+],
+"img": "co53jk",
+"ov": "Save your next party! 5 new games in 1 party pack: the trivia bluff-off Fibbage 4, the team test Quixort, the joke auction Junktopia, the silly guessfest Nonsensory and the reality TV game Roomerang.",
+"ref": 198560,
+"trailer": "https://www.youtube.com/watch?v=A8Q5lIkXd7Y",
+"y": "2022"
+},
 "1857950": {
 "genres": [
 "Shooter",
@@ -4545,6 +4605,18 @@
 "ref": 81997,
 "y": "2016"
 },
+"1934570": {
+"critics": 86,
+"genres": [
+"Platform",
+"Adventure"
+],
+"img": "co8bot",
+"ov": "South of Midnight is a new action-adventure from Compulsion Games. Explore the mythos and confront mysterious creatures of the Deep South in this modern folktale while learning to weave an ancient power to surmount obstacles and face the pain haunting your hometown.",
+"ref": 252826,
+"trailer": "https://www.youtube.com/watch?v=J4UHyaaWXuw",
+"y": "2025"
+},
 "1934680": {
 "genres": [
 "Real Time Strategy (RTS)",
@@ -4555,6 +4627,18 @@
 "ref": 222803,
 "trailer": "https://www.youtube.com/watch?v=O67dQQ9ZAqs",
 "y": "2024"
+},
+"1941540": {
+"critics": 78,
+"genres": [
+"Shooter",
+"Adventure"
+],
+"img": "coa9dq",
+"ov": "Mafia: The Old Country is a third-person action-adventure game set in early 1900s Sicily. It follows Enzo Favara, a former forced laborer who joins the Torrisi crime family in search of a better life and becomes involved in the violent world of organized crime.\n\nThe game follows a linear narrative structure and combines gunfights, knife combat, stealth, and exploration. Enzo travels across Sicilian towns and countrys",
+"ref": 314276,
+"trailer": "https://www.youtube.com/watch?v=lkdV6NxPOLc",
+"y": "2025"
 },
 "1942280": {
 "genres": [
@@ -5226,6 +5310,18 @@
 "ref": 118218,
 "trailer": "https://www.youtube.com/watch?v=qFMQEaAKtO8",
 "y": "2019"
+},
+"2231450": {
+"genres": [
+"Platform",
+"Adventure",
+"Indie"
+],
+"img": "co5uu1",
+"ov": "Pizza Tower is a 2D platformer mainly inspired by Wario Land and Earthworm Jim. The game has over-the-top hand-drawn animations and music. You play as Peppino Spaghetti, a manic pizza man with many abilities like charging, super jumping and dashing. Peppino has to go up each floor of the tower by finding keys, saving toppins folks and getting as many points as possible!",
+"ref": 135818,
+"trailer": "https://www.youtube.com/watch?v=Wlq6fFOqI28",
+"y": "2023"
 },
 "22380": {
 "critics": 82,
@@ -6150,6 +6246,17 @@
 "trailer": "https://www.youtube.com/watch?v=1CCQg4JEidM",
 "y": "2024"
 },
+"2679100": {
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"img": "coab9s",
+"ov": "A survival-crafting adventure in a world brimming with magic and peril. Befriend and battle creatures, and conjure up a sanctuary alongside other witches in co-op or single-player.",
+"ref": 362094,
+"trailer": "https://www.youtube.com/watch?v=ZUwe2bTmQ2U",
+"y": "2026"
+},
 "2679460": {
 "critics": 92,
 "genres": [
@@ -6819,6 +6926,19 @@
 "trailer": "https://www.youtube.com/watch?v=GrRrPACj0uY",
 "y": "2014"
 },
+"3061810": {
+"critics": 84,
+"genres": [
+"Role-playing (RPG)",
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"img": "co8u8o",
+"ov": "Like a Dragon: Pirate Yakuza in Hawaii is an action-adventure spin-off of the Like a Dragon series, set after Like a Dragon: Infinite Wealth. The game follows Goro Majima, a former yakuza who washes ashore on a remote island with no memory of his past. After meeting a young boy named Noah, Majima becomes the captain of a pirate ship and embarks on a journey across the waters surrounding Hawaii in search of his lost m",
+"ref": 317317,
+"trailer": "https://www.youtube.com/watch?v=RmDgdb2JQfw",
+"y": "2025"
+},
 "3065800": {
 "genres": [
 "Shooter"
@@ -7268,6 +7388,18 @@
 "ref": 348596,
 "trailer": "https://www.youtube.com/watch?v=m328SVwSNiU",
 "y": "2025"
+},
+"3440070": {
+"genres": [
+"Role-playing (RPG)",
+"Adventure",
+"Indie"
+],
+"img": "cock59",
+"ov": "Dinoblade is an action RPG game that takes place right after a major event that changed what we know about Dinosaurs. You shall set out on a journey as a young Spinosaurus that can use a Great Sword fighting against other Dinosaurs that uses weapons as well to stop an extinction.",
+"ref": 330174,
+"trailer": "https://www.youtube.com/watch?v=U6FGH9OyLUM",
+"y": "2026"
 },
 "346110": {
 "critics": 69,
@@ -7808,6 +7940,18 @@
 "ov": "This second installment to the collection features “Metal Gear Solid 4: Guns of the Patriots” and “Metal Gear Solid: Peace Walker (HD Collection version),” and also a digital soundtrack and \"Metal Gear: Ghost Babel\" as bonus content.",
 "ref": 389433,
 "trailer": "https://www.youtube.com/watch?v=a3AujdsJvjI",
+"y": "2026"
+},
+"387990": {
+"genres": [
+"Simulator",
+"Adventure",
+"Indie"
+],
+"img": "cocxak",
+"ov": "Enter the creative paradise of Scrap Mechanic! Build fantastic machines, go on adventures with your friends and defend against waves of evil Farmbots in this imaginative multiplayer survival sandbox. With Scrap Mechanic’s powerful creation tools you can engineer your own adventures!",
+"ref": 16611,
+"trailer": "https://www.youtube.com/watch?v=C4Kgdvc6cBg",
 "y": "2026"
 },
 "3883570": {
@@ -9620,6 +9764,19 @@
 "trailer": "https://www.youtube.com/watch?v=_ddQqzwH__4",
 "y": "2018"
 },
+"813230": {
+"critics": 89,
+"genres": [
+"Platform",
+"Puzzle",
+"Adventure"
+],
+"img": "co4hdh",
+"ov": "What lurks beneath the surface of this deceptively minimalistic adventure? In Animal Well there is more than what you see. Explore a dense interconnected labyrinth, and unravel its many secrets. Collect items to manipulate your environment in surprising and meaningful ways. Encounter creatures both beautiful and unsettling, and try to survive what lurks in the dark.",
+"ref": 191435,
+"trailer": "https://www.youtube.com/watch?v=tx0LgOpi8Rw",
+"y": "2024"
+},
 "813780": {
 "genres": [
 "Real Time Strategy (RTS)",
@@ -9641,6 +9798,18 @@
 "ref": 76882,
 "trailer": "https://www.youtube.com/watch?v=gV010Rgu_2M",
 "y": "2019"
+},
+"848450": {
+"critics": 85,
+"genres": [
+"Adventure",
+"Indie"
+],
+"img": "co39ve",
+"ov": "Dive into a freezing underwater adventure on an alien planet. Below Zero is set two years after the original Subnautica. Return to Planet 4546B to uncover the truth behind a deadly cover-up. Survive by building habitats, crafting tools, & diving deeper into the world of Subnautica.",
+"ref": 107315,
+"trailer": "https://www.youtube.com/watch?v=rA7BRa9_Lu4",
+"y": "2021"
 },
 "850190": {
 "genres": [
@@ -10440,6 +10609,10 @@
 91,
 "2026-12-24"
 ],
+"1486920": [
+80,
+"2026-12-24"
+],
 "1488490": [
 0,
 "2026-12-24"
@@ -10492,8 +10665,16 @@
 0,
 "2026-12-24"
 ],
+"1592190": [
+0,
+"2026-12-24"
+],
 "1593500": [
 93,
+"2026-12-24"
+],
+"1599660": [
+0,
 "2026-12-24"
 ],
 "1601580": [
@@ -10728,6 +10909,10 @@
 85,
 "2026-12-24"
 ],
+"1850960": [
+0,
+"2026-12-24"
+],
 "1857810": [
 0,
 "2026-12-24"
@@ -10800,8 +10985,16 @@
 82,
 "2026-12-24"
 ],
+"1934570": [
+0,
+"2026-12-24"
+],
 "1934680": [
 83,
+"2026-12-24"
+],
+"1941540": [
+0,
 "2026-12-24"
 ],
 "1942280": [
@@ -11113,6 +11306,10 @@
 "2026-12-24"
 ],
 "2231380": [
+0,
+"2026-12-24"
+],
+"2231450": [
 0,
 "2026-12-24"
 ],
@@ -11492,6 +11689,10 @@
 87,
 "2026-12-24"
 ],
+"2679100": [
+0,
+"2026-12-24"
+],
 "2679460": [
 92,
 "2026-12-24"
@@ -11776,6 +11977,10 @@
 80,
 "2026-12-24"
 ],
+"3061810": [
+81,
+"2026-12-24"
+],
 "3065800": [
 0,
 "2026-12-24"
@@ -11985,6 +12190,10 @@
 "2026-12-24"
 ],
 "3419910": [
+0,
+"2026-12-24"
+],
+"3440070": [
 0,
 "2026-12-24"
 ],
@@ -12217,6 +12426,10 @@
 "2026-12-24"
 ],
 "3859630": [
+0,
+"2026-12-24"
+],
+"387990": [
 0,
 "2026-12-24"
 ],
@@ -13056,12 +13269,20 @@
 0,
 "2026-12-24"
 ],
+"813230": [
+90,
+"2026-12-24"
+],
 "813780": [
 84,
 "2026-12-24"
 ],
 "814380": [
 88,
+"2026-12-24"
+],
+"848450": [
+0,
 "2026-12-24"
 ],
 "850190": [
