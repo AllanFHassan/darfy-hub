@@ -2456,16 +2456,6 @@
 "y": "2026"
 },
 {
-"id": "w-avengers-doomsday",
-"k": "movie",
-"out": "2026-12-18",
-"r": 0,
-"ref": 1003596,
-"st": "",
-"t": "Avengers: Doomsday",
-"y": "2026"
-},
-{
 "id": "w-the-hunger-games-sunrise-on-the-reaping",
 "k": "movie",
 "out": "2026-11-20",
@@ -2520,7 +2510,7 @@
 }
 ],
 "_cine_at": "2026-12-24T06:23:53.237249+00:00",
-"_cine_v2": "2026-12-24T06:25:10.526802+00:00",
+"_cine_v2": "2026-12-24T12:51:50.646090+00:00",
 "_info": {
 "1004640": {
 "critics": 90,
@@ -3596,6 +3586,19 @@
 "trailer": "https://www.youtube.com/watch?v=uRlAzYl8pbA",
 "y": "2019"
 },
+"1458140": {
+"critics": 84,
+"genres": [
+"Simulator",
+"Adventure",
+"Indie"
+],
+"img": "co7t2e",
+"ov": "Pacific Drive is a first-person driving survival game with your car as your only companion.\nNavigate a surreal reimagining of the Pacific Northwest, and face supernatural dangers as you venture into the Olympic Exclusion Zone. Each excursion into the wilderness brings unique and strange challenges as you restore and upgrade your car from an abandoned garage that acts as your home base. Gather precious resources and i",
+"ref": 217592,
+"trailer": "https://www.youtube.com/watch?v=4DYYfdZ-R8I",
+"y": "2024"
+},
 "1462040": {
 "critics": 92,
 "genres": [
@@ -3761,6 +3764,18 @@
 "ref": 149657,
 "trailer": "https://www.youtube.com/watch?v=BVvcRH3Mbtk",
 "y": "2025"
+},
+"1575940": {
+"genres": [
+"Real Time Strategy (RTS)",
+"Simulator",
+"Strategy"
+],
+"img": "co88mo",
+"ov": "Battle for galactic dominance in this real-time 4X strategy game with unrivaled scale! You’ll explore, expand, exploit, and exterminate through military force, diplomacy, trade, culture, influence, and other underhanded tactics.",
+"ref": 223457,
+"trailer": "https://www.youtube.com/watch?v=uk6cDtVk8uY",
+"y": "2022"
 },
 "1588550": {
 "genres": [
@@ -4401,6 +4416,18 @@
 "trailer": "https://www.youtube.com/watch?v=_Fx0aJCRRpE",
 "y": "2026"
 },
+"1875830": {
+"critics": 90,
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"img": "co7sv4",
+"ov": "Embark on this definitive version of the critically acclaimed Shin Megami Tensei V, massively expanded with a brand-new storyline featuring new locations, demons, and choices to make that will dictate the fate of all existence.",
+"ref": 287850,
+"trailer": "https://www.youtube.com/watch?v=KDiRwSeXbZM",
+"y": "2024"
+},
 "1888160": {
 "critics": 87,
 "genres": [
@@ -4841,6 +4868,17 @@
 "ov": "Cronos: The New Dawn is a pulse-pounding, third-person survival horror game that throws you into the heart of a deadly struggle against overwhelming foes, all while uncovering the mysteries of a twisted time travel story.",
 "ref": 320137,
 "trailer": "https://www.youtube.com/watch?v=ibQP4F8SyeA",
+"y": "2025"
+},
+"2104890": {
+"genres": [
+"Simulator",
+"Adventure"
+],
+"img": "co9tyt",
+"ov": "As the leader of a company specialized in restoring sites devastated by natural disasters, use your construction machinery to restart the local industry. Clear debris and faulty equipment, rebuild roads and bridges damaged by weather, and much more!",
+"ref": 314239,
+"trailer": "https://www.youtube.com/watch?v=0YxFJTFi0Os",
 "y": "2025"
 },
 "2116120": {
@@ -5485,6 +5523,16 @@
 "trailer": "https://www.youtube.com/watch?v=JIOEdp8kvvg",
 "y": "2023"
 },
+"24010": {
+"genres": [
+"Simulator"
+],
+"img": "co4olf",
+"ov": "Welcome to the ultimate railway hobby! Master complex operations on the DB BR 411 ICE T, BR Class 390 Pendolino, Union Pacific AC4400CW, and more as you explore authentic routes. Whatever you love about trains, Train Simulator Classic lets you take your hobby to the next level.",
+"ref": 198295,
+"trailer": "https://www.youtube.com/watch?v=ahrhoiD27EY",
+"y": "2009"
+},
 "2402680": {
 "genres": [
 "Role-playing (RPG)",
@@ -5874,6 +5922,19 @@
 "trailer": "https://www.youtube.com/watch?v=cVhYSyVbGBs",
 "y": "2015"
 },
+"2561580": {
+"critics": 89,
+"genres": [
+"Shooter",
+"Role-playing (RPG)",
+"Adventure"
+],
+"img": "co90ti",
+"ov": "Experience the critically acclaimed Horizon Zero Dawn with stunning new visuals and upgraded features. In a far future where colossal machines roam the Earth, pockets of humanity survive in unique tribes among the lush, overgrown ruins of our long-lost civilization.",
+"ref": 317103,
+"trailer": "https://www.youtube.com/watch?v=kMN-x9goE7M",
+"y": "2024"
+},
 "2569760": {
 "genres": [
 "Shooter",
@@ -6187,6 +6248,18 @@
 "ov": "Marvel Cosmic Invasion is a side-scrolling beat 'em up featuring 15 playable Marvel heroes. Designed in the style of classic 1990s arcade brawlers, the game allows players to switch between two characters mid-battle using the Cosmic Swap mechanic. Each hero brings unique abilities and team-up attacks, with additional upgrades and rewards becoming available as players progress.",
 "ref": 337035,
 "trailer": "https://www.youtube.com/watch?v=19_uUhZsjsg",
+"y": "2025"
+},
+"2754380": {
+"genres": [
+"Point-and-click",
+"Puzzle",
+"Adventure"
+],
+"img": "coas14",
+"ov": "A genealogical mystery straight out of 1998. Scour the early Internet for clues, uncover hidden connections, and piece together the family tree behind the secretive Roottree Corporation.",
+"ref": 288983,
+"trailer": "https://www.youtube.com/watch?v=PxoeIFH452k",
 "y": "2025"
 },
 "275850": {
@@ -6767,6 +6840,15 @@
 "ref": 362063,
 "trailer": "https://www.youtube.com/watch?v=JzYzYNVWZ_A",
 "y": "2026"
+},
+"307960": {
+"genres": [
+"Simulator"
+],
+"img": "co2gxv",
+"ov": "IL-2 Sturmovik: Battle of Stalingrad is the continuation of the legendary IL-2 Sturmovik series that has set the standard for combat flight games for more than 10 years. This new entry into the series will offer virtual pilots an even more accurate simulation of the legendary air battles of World War II. A new higher level of physics modeling, damage modeling and aerodynamics has been achieved which allows for far gr",
+"ref": 17995,
+"y": "2014"
 },
 "3097560": {
 "genres": [
@@ -7359,6 +7441,18 @@
 "ov": "DREADMOOR is a dark first-person fishing adventure game set in a submerged world, rotting from a past catastrophe. Fish in murky waters, upgrade your boat, craft survival gear, and fight monstrous creatures that lurk under the water and on the land.",
 "ref": 340334,
 "trailer": "https://www.youtube.com/watch?v=z16ngiZZerw",
+"y": "2026"
+},
+"3641000": {
+"genres": [
+"Puzzle",
+"Adventure",
+"Visual Novel"
+],
+"img": "cocc8q",
+"ov": "In 1936, something terrible happened at Galley House. Decades later, with a strange contraption that reveals echoes of the past, you must uncover the truth behind this grisly mystery.",
+"ref": 350434,
+"trailer": "https://www.youtube.com/watch?v=UTDcP5s5gGQ",
 "y": "2026"
 },
 "364360": {
@@ -8106,6 +8200,19 @@
 "ref": 404939,
 "trailer": "https://www.youtube.com/watch?v=8N9QN4X1pIk",
 "y": "2026"
+},
+"42680": {
+"critics": 81,
+"genres": [
+"Shooter",
+"Tactical",
+"Adventure"
+],
+"img": "co1wkn",
+"ov": "Call of Duty: Modern Warfare 3 is a first-person shooter video game, developed by Infinity Ward and Sledgehammer Games (Treyarch for the Wii version), with Raven Software having assisted in development and published by Activision.",
+"ref": 979,
+"trailer": "https://www.youtube.com/watch?v=1xjCdN_rWCE",
+"y": "2011"
 },
 "42700": {
 "critics": 81,
@@ -9158,6 +9265,18 @@
 "trailer": "https://www.youtube.com/watch?v=SEJOJ4AUBic",
 "y": "2019"
 },
+"637650": {
+"genres": [
+"Role-playing (RPG)",
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"img": "co205r",
+"ov": "Get ready to be at the centre of the ultimate fantasy adventure, now for Windows PC.\n\nJoined by your closest friends on the roadtrip of a lifetime through a breathtaking open world, witness stunning landscapes and encounter larger-than-life beasts on your journey to reclaim your homeland from an unimaginable foe.\n\nIn an action-packed battle system, channel the power of your ancestors to warp effortlessly through the ",
+"ref": 55034,
+"trailer": "https://www.youtube.com/watch?v=O0EQlItIDTg",
+"y": "2018"
+},
 "641990": {
 "critics": 75,
 "genres": [
@@ -9269,6 +9388,18 @@
 "trailer": "https://www.youtube.com/watch?v=Jjz64W08HrA",
 "y": "2019"
 },
+"690830": {
+"genres": [
+"Real Time Strategy (RTS)",
+"Simulator",
+"Strategy"
+],
+"img": "coawhe",
+"ov": "Setting to redefine the city-building genre, Foundation puts the emphasis on the organic aspects of urbanism in the cities of old, powered by Polymorph Games’ proprietary game engine, Hurricane, which allows for full mod support and is optimized for the thousands of moving parts that come with building humongous cities.\n\nThe game features in-depth resource management akin to the Anno (Dawn of Discovery) series, exper",
+"ref": 88392,
+"trailer": "https://www.youtube.com/watch?v=6aB4ddFPMLE",
+"y": "2025"
+},
 "699130": {
 "genres": [
 "Shooter",
@@ -9379,6 +9510,19 @@
 "ref": 20,
 "trailer": "https://www.youtube.com/watch?v=CoYorK3E4aM",
 "y": "2007"
+},
+"779340": {
+"critics": 82,
+"genres": [
+"Real Time Strategy (RTS)",
+"Strategy",
+"Turn-based strategy (TBS)"
+],
+"img": "coc2o2",
+"ov": "Total War: Three Kingdoms is the first in the series to recreate epic conflict across ancient China. Combining a gripping turn-based campaign of empire-building & conquest with stunning real-time battles, Three Kingdoms redefines the series in an age of heroes & legends.",
+"ref": 80961,
+"trailer": "https://www.youtube.com/watch?v=rCuDyoo2ADE",
+"y": "2019"
 },
 "782330": {
 "critics": 86,
@@ -10250,6 +10394,10 @@
 0,
 "2026-12-24"
 ],
+"1458140": [
+0,
+"2026-12-24"
+],
 "1462040": [
 0,
 "2026-12-24"
@@ -10304,6 +10452,10 @@
 ],
 "1569580": [
 92,
+"2026-12-24"
+],
+"1575940": [
+0,
 "2026-12-24"
 ],
 "1577120": [
@@ -10782,6 +10934,10 @@
 0,
 "2026-12-24"
 ],
+"2104890": [
+0,
+"2026-12-24"
+],
 "2114740": [
 83,
 "2026-12-24"
@@ -11054,6 +11210,10 @@
 0,
 "2026-12-24"
 ],
+"24010": [
+0,
+"2026-12-24"
+],
 "2402680": [
 0,
 "2026-12-24"
@@ -11214,6 +11374,10 @@
 85,
 "2026-12-24"
 ],
+"2561580": [
+0,
+"2026-12-24"
+],
 "2569760": [
 0,
 "2026-12-24"
@@ -11348,6 +11512,10 @@
 ],
 "2753970": [
 0,
+"2026-12-24"
+],
+"2754380": [
+86,
 "2026-12-24"
 ],
 "275850": [
@@ -11538,6 +11706,10 @@
 0,
 "2026-12-24"
 ],
+"3014320": [
+0,
+"2026-12-24"
+],
 "3017860": [
 0,
 "2026-12-24"
@@ -11592,6 +11764,10 @@
 ],
 "3079210": [
 0,
+"2026-12-24"
+],
+"307960": [
+74,
 "2026-12-24"
 ],
 "3097560": [
@@ -11868,6 +12044,10 @@
 ],
 "3629430": [
 0,
+"2026-12-24"
+],
+"3641000": [
+84,
 "2026-12-24"
 ],
 "364360": [
@@ -12698,6 +12878,10 @@
 97,
 "2026-12-24"
 ],
+"637650": [
+0,
+"2026-12-24"
+],
 "638230": [
 0,
 "2026-12-24"
@@ -12736,6 +12920,10 @@
 ],
 "686810": [
 79,
+"2026-12-24"
+],
+"690830": [
+84,
 "2026-12-24"
 ],
 "694560": [
@@ -12796,6 +12984,10 @@
 ],
 "775500": [
 78,
+"2026-12-24"
+],
+"779340": [
+85,
 "2026-12-24"
 ],
 "782330": [
@@ -15421,7 +15613,7 @@
 }
 ],
 "g--hack-z-e-r-o-": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 5478,
@@ -15631,7 +15823,7 @@
 "url": "https://www.igdb.com/games/alien-isolation"
 },
 "g-alien-isolation-2": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 6532,
@@ -15682,7 +15874,7 @@
 "url": "https://www.igdb.com/games/among-us"
 },
 "g-ananta": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": "2027-01-15",
 "datekind": "Android, iOS, PC, PS5",
@@ -15734,7 +15926,7 @@
 "url": "https://www.igdb.com/games/apex-legends"
 },
 "g-armored-core-prisoner-s-vigil": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 804,
@@ -15906,7 +16098,7 @@
 "url": "https://www.igdb.com/games/astros-playroom"
 },
 "g-atomic-heart-ii": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 12166,
@@ -16299,7 +16491,7 @@
 "url": "https://www.igdb.com/games/bioshock-infinite"
 },
 "g-bioshock-memento-mori": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 1,
@@ -16323,7 +16515,7 @@
 "url": "https://www.igdb.com/games/bioshock-memento-mori"
 },
 "g-bioshock-remake-": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 1,
@@ -16415,7 +16607,7 @@
 "url": "https://www.igdb.com/games/black-myth-wukong"
 },
 "g-black-myth-zhong-kui": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 12640,
@@ -17665,7 +17857,7 @@
 "url": "https://www.igdb.com/games/dead-cells"
 },
 "g-dead-rising-wreckoning": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 579,
@@ -18179,7 +18371,7 @@
 "url": "https://www.igdb.com/games/dispatch--3"
 },
 "g-divinity": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 1024,
@@ -18322,7 +18514,7 @@
 "url": "https://www.igdb.com/games/doom-eternal"
 },
 "g-dragon-ball-xenoverse-3": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 2392,
@@ -18439,7 +18631,7 @@
 "url": "https://www.igdb.com/games/dragon-quest-xi-echoes-of-an-elusive-age"
 },
 "g-dragon-quest-xii-beyond-dreams": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 7988,
@@ -18608,7 +18800,7 @@
 "url": "https://www.igdb.com/games/enter-the-gungeon"
 },
 "g-fable": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 92,
@@ -18836,7 +19028,7 @@
 "url": "https://www.igdb.com/games/final-fantasy-vii-remake"
 },
 "g-final-fantasy-vii-revelation": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 9321,
@@ -19531,7 +19723,7 @@
 "url": "https://www.igdb.com/games/god-of-war-iii"
 },
 "g-god-of-war-laufey": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 70,
@@ -20177,7 +20369,7 @@
 "url": "https://www.igdb.com/games/injustice-2"
 },
 "g-injustice-3": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 2179,
@@ -20231,7 +20423,7 @@
 "url": "https://www.igdb.com/games/injustice-gods-among-us"
 },
 "g-intergalactic-the-heretic-prophet": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -20253,7 +20445,7 @@
 "url": "https://www.igdb.com/games/intergalactic-the-heretic-prophet"
 },
 "g-into-the-unwell": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -20274,7 +20466,7 @@
 "url": "https://www.igdb.com/games/into-the-unwell"
 },
 "g-it-takes-another-two": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 16240,
@@ -20327,7 +20519,7 @@
 "url": "https://www.igdb.com/games/journey"
 },
 "g-judas": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -20602,7 +20794,7 @@
 "url": "https://www.igdb.com/games/kingdom-hearts-iii"
 },
 "g-kingdom-hearts-iv": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 272,
@@ -20752,7 +20944,7 @@
 "url": "https://www.igdb.com/games/kirby-and-the-forgotten-land"
 },
 "g-kirby-and-the-world-beyond": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 244,
@@ -21119,7 +21311,7 @@
 "url": "https://www.igdb.com/games/little-nightmares-ii"
 },
 "g-lords-of-the-fallen-ii": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 2320,
@@ -21479,7 +21671,7 @@
 "url": "https://www.igdb.com/games/marvel-rivals"
 },
 "g-marvel-s-blade": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -21665,7 +21857,7 @@
 "url": "https://www.igdb.com/games/marvel-tokon-fighting-souls"
 },
 "g-mega-man-dual-override": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 337,
@@ -21809,7 +22001,7 @@
 "url": "https://www.igdb.com/games/metaphor-refantazio"
 },
 "g-metro-2039": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 82,
@@ -21907,7 +22099,7 @@
 "url": "https://www.igdb.com/games/metroid-prime-4-beyond"
 },
 "g-metroid-ravenous": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 243,
@@ -22546,7 +22738,7 @@
 "url": "https://www.igdb.com/games/no-more-heroes-iii"
 },
 "g-nodusfall": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -22594,7 +22786,7 @@
 "url": "https://www.igdb.com/games/octopath-traveler-ii"
 },
 "g-okami-sequel": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 305,
@@ -23025,7 +23217,7 @@
 "url": "https://www.igdb.com/games/persona-3-reload"
 },
 "g-persona-4-revival": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 552,
@@ -23123,7 +23315,7 @@
 "url": "https://www.igdb.com/games/persona-5-royal"
 },
 "g-persona-6": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 552,
@@ -24638,7 +24830,7 @@
 "url": "https://www.igdb.com/games/resident-evil-requiem"
 },
 "g-resident-evil-veronica": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 83,
@@ -24719,7 +24911,7 @@
 "url": "https://www.igdb.com/games/returnal"
 },
 "g-rev-noir": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -25369,7 +25561,7 @@
 "url": "https://www.igdb.com/games/spore-hero"
 },
 "g-spyro-a-realm-beyond": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 322,
@@ -25422,7 +25614,7 @@
 "url": "https://www.igdb.com/games/star-fox"
 },
 "g-star-wars-fate-of-the-old-republic": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -25500,7 +25692,7 @@
 "url": "https://www.igdb.com/games/star-wars-jedi-survivor"
 },
 "g-star-wars-knights-of-the-old-republic-remake": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 23,
@@ -25583,7 +25775,7 @@
 "url": "https://www.igdb.com/games/stellar-blade"
 },
 "g-stellar-blade-blood-rain": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 14487,
@@ -25611,7 +25803,7 @@
 "url": "https://www.igdb.com/games/stellar-blade-blood-rain"
 },
 "g-stranger-than-heaven": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 380,
@@ -26279,7 +26471,7 @@
 "url": "https://www.igdb.com/games/team-fortress-2"
 },
 "g-teenage-mutant-ninja-turtles-the-last-ronin": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -26480,7 +26672,7 @@
 "url": "https://www.igdb.com/games/the-blood-of-dawnwalker"
 },
 "g-the-duskbloods": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": "2027-03-18",
 "datekind": "Switch 2",
@@ -26490,7 +26682,9 @@
 "FromSoftware"
 ]
 ],
-"genres": [],
+"genres": [
+"Role-playing (RPG)"
+],
 "hrs_at": "2026-12-23",
 "igdb": 338104,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdu.jpg",
@@ -26499,7 +26693,7 @@
 "url": "https://www.igdb.com/games/the-duskbloods"
 },
 "g-the-elder-scrolls-vi-sentinel": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 6,
@@ -26730,7 +26924,7 @@
 "url": "https://www.igdb.com/games/the-quarry"
 },
 "g-the-simpsons-hit-run": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -26877,7 +27071,7 @@
 "url": "https://www.igdb.com/games/the-witcher-3-wild-hunt"
 },
 "g-the-witcher-iv": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 62,
@@ -26934,7 +27128,7 @@
 "url": "https://www.igdb.com/games/the-wolf-among-us"
 },
 "g-the-wolf-among-us-2": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 2824,
@@ -26961,7 +27155,7 @@
 "url": "https://www.igdb.com/games/the-wolf-among-us-2"
 },
 "g-tides-of-annihilation": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -26984,7 +27178,7 @@
 "url": "https://www.igdb.com/games/tides-of-annihilation"
 },
 "g-tomb-raider-catalyst": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 183,
@@ -27012,7 +27206,7 @@
 "url": "https://www.igdb.com/games/tomb-raider-catalyst"
 },
 "g-tomb-raider-legacy-of-atlantis": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 183,
@@ -27152,7 +27346,7 @@
 "url": "https://www.igdb.com/games/until-dawn"
 },
 "g-until-dawn-2": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 1819,
@@ -27385,7 +27579,7 @@
 "url": "https://www.igdb.com/games/xenoblade-chronicles-definitive-edition"
 },
 "g-xenoblade-genesis": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "cols": [
 [
 1161,
@@ -38025,7 +38219,7 @@
 "votes": 234750
 },
 "w-28-years-later-part-iii": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 1565,
 "date": null,
 "datekind": null,
@@ -38351,7 +38545,7 @@
 "votes": 155166
 },
 "w-adolescence": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "genres": [
 "Drama",
 "Crime"
@@ -38912,7 +39106,7 @@
 "votes": 1525370
 },
 "w-avatar-4": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 87096,
 "date": "2029-12-21",
 "datekind": "US date",
@@ -38935,7 +39129,7 @@
 "tt": "tt3095356"
 },
 "w-avatar-5": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 87096,
 "date": "2031-12-19",
 "datekind": "US date",
@@ -39188,18 +39382,18 @@
 "votes": 1438547
 },
 "w-avengers-secret-wars": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 86311,
 "date": "2027-12-17",
 "datekind": "US date",
 "dirs": [
 [
-19272,
-"Joe Russo"
-],
-[
 19271,
 "Anthony Russo"
+],
+[
+19272,
+"Joe Russo"
 ]
 ],
 "genres": [
@@ -45483,7 +45677,7 @@
 "votes": 425348
 },
 "w-john-wick-chapter-5": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": null,
 "date": null,
 "datekind": null,
@@ -46626,7 +46820,7 @@
 "votes": 883495
 },
 "w-man-of-tomorrow": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 1540907,
 "date": "2027-07-09",
 "datekind": "US date",
@@ -50006,7 +50200,7 @@
 "votes": 569142
 },
 "w-shrek-5": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 2150,
 "date": "2027-06-30",
 "datekind": "US date",
@@ -50643,7 +50837,7 @@
 "votes": 568219
 },
 "w-spider-man-beyond-the-spider-verse": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 573436,
 "date": "2027-06-18",
 "datekind": "US date",
@@ -51747,7 +51941,7 @@
 "votes": 964492
 },
 "w-the-batman-part-ii": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": 948485,
 "date": "2028-02-18",
 "datekind": "US date",
@@ -52638,7 +52832,7 @@
 "votes": 737889
 },
 "w-the-haunting-of-hill-house": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "genres": [
 "Mystery",
 "Drama"
@@ -55461,7 +55655,7 @@
 "votes": 366206
 },
 "w-untitled-star-wars-new-jedi-order-film": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": null,
 "date": null,
 "datekind": null,
@@ -55811,7 +56005,7 @@
 "votes": 434525
 },
 "w-werwulf": {
-"at": "2026-12-23T20:34:03.718562+00:00",
+"at": "2026-12-24T12:51:50.646090+00:00",
 "col": null,
 "date": "2027-01-07",
 "datekind": "Danish cinemas",
