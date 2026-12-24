@@ -275,6 +275,11 @@ def in_cinemas(films, cache, key, no):
         if x:
             if not seen(x): want.append(dict(row, id=x['id'], t=x['t'], y=x['y']))
         elif ('movie', norm(h['title'])) not in no and h.get('vote_count', 0) >= 40 and h.get('vote_average', 0) >= 6.5: rest.append((h, row))
+    have, recent = {r['id'] for r in want}, (NOW - dt.timedelta(days=42)).date().isoformat()
+    for x in films:  # the Danish list has gaps, so a watchlist film that just came out counts too
+        d = cache[x['id']].get('date') or ''
+        if x['st'] == 'Want to watch' and not x.get('sn') and x['id'] not in have and recent <= d <= TODAY:
+            want.append(dict(id=x['id'], t=x['t'], y=x['y'], k='movie', st='', r=0, out=d, ref=cache[x['id']].get('tmdb')))
     for h, row in sorted(rest, key=lambda q: -q[0].get('popularity', 0))[:14]:
         row['id'] = f"r-m-{h['id']}"; c = cache.setdefault(row['id'], {}); c['tmdb'] = h['id']
         if due(c, False): movie(row, c, key); c['at'] = NOW.isoformat()
@@ -778,8 +783,8 @@ def main():
     jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
              ('deals', True, lambda: sale.update(deals([x for x in games if x['st'] == 'Wishlist'] + cache.get('_recg', []) + cache.get('_soong', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
              ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []) + [x for x in cache.get('_cine', []) if x['id'].startswith('r-m-')], cache))]
-    if cache.get('_cine_at', '') < (NOW - dt.timedelta(hours=6)).isoformat():
-        jobs.append(('cinemas', key, lambda: cache.update(_cine=in_cinemas(films, cache, key, no), _cine_at=NOW.isoformat())))
+    if cache.get('_cine_v2', '') < (NOW - dt.timedelta(hours=6)).isoformat():
+        jobs.append(('cinemas', key, lambda: cache.update(_cine=in_cinemas(films, cache, key, no), _cine_v2=NOW.isoformat())))
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
         jobs += [('next films', key, lambda: fresh('_nextf', lambda: next_films(films, cache, key))), ('next games', cid and sec, lambda: fresh('_nextg', lambda: next_games(games, cache, IGDB(cid, sec))))]
