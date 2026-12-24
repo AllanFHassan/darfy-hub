@@ -223,7 +223,8 @@ def playtime(games, cache, db):
         part = ids[n:n + 200]
         for h in db.ask('game_time_to_beats', f"fields *; where game_id = ({','.join(map(str, part))}); limit 500;"):
             secs = h.get('normally') or h.get('hastily') or h.get('completely')
-            if secs and h.get('game_id') in want: want[h['game_id']]['hrs'] = max(1, round(secs / 3600))
+            if secs and secs < 400 * 3600 and h.get('game_id') in want:  # a few entries are jokes
+                want[h['game_id']]['hrs'] = max(1, round(secs / 3600))
         for i in part: want[i]['hrs_at'] = TODAY
 
 
@@ -531,30 +532,53 @@ def steam_prices(apps):
     return out
 
 
+def metascores(apps, cache):
+    """Metacritic scores that Steam shows, a few at a time so Steam isn't rushed. Remembered for weeks."""
+    mc, day = cache.setdefault('_mc', {}), lambda n: (NOW - dt.timedelta(days=n)).date().isoformat()
+    ask = [a for a in dict.fromkeys(apps) if str(a) not in mc or mc[str(a)][1] < day(60 if mc[str(a)][0] else 14)]
+    most = 330 if len(mc) < 300 else 110
+    for a in ask[:most]:
+        try: v = (json.loads(get(f'https://store.steampowered.com/api/appdetails?appids={a}&cc=us&filters=metacritic', tries=1)) or {}).get(str(a)) or {}
+        except Exception as e: log('metascores paused:', type(e).__name__, getattr(e, 'code', '')); break
+        o = v.get('data') if isinstance(v.get('data'), dict) else {}
+        mc[str(a)] = [int((o.get('metacritic') or {}).get('score') or 0), TODAY]
+        time.sleep(1.5)
+    log('metascores left', max(0, len(ask) - most))
+    return lambda a: (mc.get(str(a)) or [0])[0]
+
+
 def deals(games, cache, db, own, lib):
     """Everything on sale, plus the exact price of each wishlist and suggested game."""
     ids = cache.setdefault('_apps', {})  # game number on IGDB -> its Steam numbers
-    want = {cache[x['id']]['igdb']: x for x in games if cache.get(x['id'], {}).get('igdb')}
+    want = {cache[x['id']]['igdb']: x for x in lib + games if cache.get(x['id'], {}).get('igdb')}
     old = (NOW - dt.timedelta(days=3)).date().isoformat()
     ask = [i for i in want if str(i) not in ids or (not ids[str(i)][0] and ids[str(i)][1] < old)] if db else []
-    for n in range(0, len(ask), 100):
-        part = ask[n:n + 100]
+    for n in range(0, len(ask), 60):
+        part = ask[n:n + 60]
         got = db.ask('external_games', f"fields uid,game; where game = ({','.join(map(str, part))}) & external_game_source = 1; limit 500;")
         for i in part: ids[str(i)] = [sorted({int(g['uid']) for g in got if g.get('game') == i and str(g.get('uid', '')).isdigit()}), TODAY]
     rows = steam_specials()
-    back = cache.setdefault('_games', {})  # Steam number -> [game number on IGDB, cover]
+    back = cache.setdefault('_info', {})  # Steam number -> what IGDB knows about the game
+    cache.pop('_games', None)
     ask = [d['app'] for d in rows if str(d['app']) not in back] if db else []
     for n in range(0, len(ask), 200):
         part = ask[n:n + 200]
-        got = db.ask('external_games', "fields uid,game.cover.image_id,game.name; where uid = (" + ','.join(f'"{a}"' for a in part) + ") & external_game_source = 1; limit 500;")
+        got = db.ask('external_games', "fields uid,game.cover.image_id,game.name,game.summary,game.genres.name,game.aggregated_rating,game.aggregated_rating_count,game.first_release_date,game.videos.video_id; where uid = (" + ','.join(f'"{a}"' for a in part) + ") & external_game_source = 1; limit 500;")
         for a in part: back[str(a)] = 0
         for g in got:
-            if isinstance(g.get('game'), dict): back[str(g['uid'])] = [g['game']['id'], (g['game'].get('cover') or {}).get('image_id', '')]
+            o = g.get('game')
+            if not isinstance(o, dict): continue
+            i = dict(ref=o['id'], img=(o.get('cover') or {}).get('image_id'), ov=(o.get('summary') or '')[:420], genres=[y['name'] for y in o.get('genres', [])][:3],
+                     critics=round(o['aggregated_rating']) if o.get('aggregated_rating') and o.get('aggregated_rating_count', 0) >= 4 else 0,
+                     y=str(dt.datetime.fromtimestamp(o['first_release_date'], dt.timezone.utc).year) if o.get('first_release_date', 0) > 0 else '',
+                     trailer='https://www.youtube.com/watch?v=' + o['videos'][0]['video_id'] if o.get('videos') else '')
+            back[str(g['uid'])] = {k: v for k, v in i.items() if v}
     for d in rows:
         b = back.get(str(d['app']))
         if b:
-            d['ref'] = b[0]
-            if b[1]: d['img'] = f'https://images.igdb.com/igdb/image/upload/t_cover_big/{b[1]}.jpg'
+            d['ref'] = b['ref']
+            if b.get('critics'): d['critics'] = b['critics']
+            if b.get('img'): d['img'] = f"https://images.igdb.com/igdb/image/upload/t_cover_big/{b['img']}.jpg"
     here, names = {d['app']: d for d in rows}, {norm(d['t']): d['app'] for d in rows}
     mine = {}
     for x in games:
@@ -582,7 +606,18 @@ def deals(games, cache, db, own, lib):
     for d in here.values():
         if d.get('id') and d.get('n', 0) > best.get(d['id'], {}).get('n', -1): best[d['id']] = d
     here = {a: d for a, d in here.items() if not d.get('id') or best[d['id']] is d}
-    return dict(at=NOW.isoformat(), steam=list(here.values()), found=len(mine), priced=len(price))
+    nums = lambda x: [own[x['id']]] if own.get(x['id']) else (ids.get(str(cache.get(x['id'], {}).get('igdb'))) or [[]])[0][:3]
+    score = metascores([d['app'] for d in here.values() if d.get('id')] + [a for x in games + lib for a in nums(x)] + [d['app'] for d in here.values()], cache)
+    for x in games + lib:
+        s = max([score(a) for a in nums(x)] + [score(d['app']) for d in here.values() if d.get('id') == x['id']] or [0])
+        if s: cache[x['id']]['mc'] = s
+    for d in here.values():
+        s = score(d['app']) or cache.get(d.get('id'), {}).get('mc')
+        if s: d['mc'] = s
+        elif not d.get('critics') and cache.get(d.get('id'), {}).get('critics'): d['critics'] = cache[d['id']]['critics']
+        d.pop('rev', None)
+    more = {str(a): {k: back[str(a)][k] for k in ('ov', 'genres', 'trailer', 'y') if k in back[str(a)]} for a in here if back.get(str(a))}
+    return dict(more=more, at=NOW.isoformat(), steam=list(here.values()), found=len(mine), priced=len(price))
 
 
 # ---------- news ----------
@@ -605,6 +640,8 @@ def spoilers(news, lib, extra):
         for x, new, r in watch:
             if r.search(t) and (SPOIL.search(t) or new and not SAFE.search(t)):
                 n['sp'] = [x['id'], x['t'], x['k']]; break
+            e = (n.get('ex') or '').replace('’', "'").replace('‘', "'")
+            if (r.search(e) or r.search(t)) and (new or SPOIL.search(e)): n['ex'] = ''  # the headline is fine, the text might not be
 
 
 def text(s): return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', html.unescape(s or ''))).split())
@@ -654,7 +691,9 @@ def feeds(match):
             cats = ' '.join(e.text or '' for e in it.iter('category')).lower() + ' ' + link.lower()
             k = kind or k2 or ('movie' if re.search(r'movie|film|marvel-movies|dc-movies|entertainment', cats) else 'game')
             if kind and k2 and k2 != kind: k = 'both'
-            items.append(dict(d=when.date().isoformat(), at=when.isoformat(), k=k, t=t, s='', why=why, score=score, url=link, src=src, img=picture(it, desc)))
+            short = re.sub(r'\s*(The post .* appeared first on .*|Read more.*|Continue reading.*)$', '', text(desc))
+            if len(short) > 230: short = short[:230].rsplit(' ', 1)[0].rstrip(',;:. ') + '…'
+            items.append(dict(ex=short if len(short) > 30 else '', d=when.date().isoformat(), at=when.isoformat(), k=k, t=t, s='', why=why, score=score, url=link, src=src, img=picture(it, desc)))
     return items
 
 
@@ -689,6 +728,8 @@ def main():
     films, games = [x for x in lib if x['k'] == 'movie'], [x for x in lib if x['k'] == 'game']
     more = lambda k: [x for x in steps.values() if x['k'] == k]
     status, sale = {}, {}
+    for c in cache.values():
+        if isinstance(c, dict) and isinstance(c.get('hrs'), int) and c['hrs'] > 400: del c['hrs']
 
     def run(rows, fn, *a):
         bad = 0
@@ -714,7 +755,7 @@ def main():
         if cache.get('_cat_' + part) != TODAY: jobs.append((part + ' catalog', on, lambda part=part, fn=fn: (catalog(part, fn()), cache.__setitem__('_cat_' + part, TODAY))))
     ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
     jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
-             ('deals', True, lambda: sale.update(deals([x for x in games if x['st'] == 'Wishlist'] + cache.get('_recg', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
+             ('deals', True, lambda: sale.update(deals([x for x in games if x['st'] == 'Wishlist'] + cache.get('_recg', []) + cache.get('_soong', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
              ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []), cache))]
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
@@ -728,7 +769,7 @@ def main():
     if status.get('next films') == 'ok' or status.get('next games') == 'ok': cache['_next'] = TODAY
     if 'ok' in (status.get('film ideas'), status.get('game ideas')): cache['_rec'] = tried
     if status.get('coming films') == status.get('coming games') == 'ok': cache['_soon'] = tried
-    extra = ('hrs', 'img', 'imdb', 'votes', 'critics', 'ov', 'trailer', 'date', 'datekind', 'genres', 'mins', 'url', 'tt')
+    extra = ('hrs', 'img', 'imdb', 'votes', 'critics', 'mc', 'ov', 'trailer', 'date', 'datekind', 'genres', 'mins', 'url', 'tt')
     for x in lib: x.update({k: cache[x['id']][k] for k in extra if cache[x['id']].get(k)})
     idx = {(x['k'], norm(x['t'])): x for x in reversed(lib)}
 
@@ -739,6 +780,7 @@ def main():
         for r in cur.get(part, []):
             x = find(r['k'], r['t'])
             if x: r.update({k: x[k] for k in ('img', 'imdb') if x.get(k)}, id=x['id'])
+            if x and part == 'scores': x['mc'] = r['s']  # checked by hand on Metacritic
 
     rel = {}
     for r in cur.get('releases', []): rel[r.get('id') or r['t']] = r
@@ -792,6 +834,8 @@ def main():
                       if x['id'] in cache and (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no
                       and cache[x['id']].get('imdb', 10) >= 7.1])
     if len(sale.get('steam', [])) > 20:  # a failed or empty answer keeps the last good prices
+        more = sale.pop('more')
+        (ROOT / 'site' / 'more.json').write_text(json.dumps(more, ensure_ascii=False, separators=(',', ':')).replace('},"', '},\n"'), 'utf8')
         (ROOT / 'site' / 'deals.json').write_text(json.dumps(sale, ensure_ascii=False, separators=(',', ':')).replace('},{', '},\n{'), 'utf8')
         log('deals', len(sale['steam']), 'found', sale['found'], 'priced', sale['priced'])
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), 'utf8')

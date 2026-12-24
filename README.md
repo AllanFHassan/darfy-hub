@@ -25,3 +25,5 @@ What you log on the site itself. The site writes it through GitHub with a token 
 - `data/curated.json` → `steam`: optional `{library id: Steam number}` for a game that isn't matched on its own.
 - `data/curated.json` → `spoilers`: `{t, words}`. Extra words that make a headline risky until that title is logged as finished.
 - Opening the site with a connected token and data over an hour old starts an update (`repository_dispatch`, type `refresh`).
+- `site/more.json` holds descriptions for games on sale; the page loads it when one is opened.
+- Metacritic scores for games come from Steam's store data, a few per update, and are kept in `data/cache.json` (`_mc`). Games without one show IGDB's critics' average, labelled "Critics".
