@@ -28,3 +28,4 @@ What you log on the site itself. The site writes it through GitHub with a token 
 - `site/more.json` holds descriptions for games on sale; the page loads it when one is opened.
 - Metacritic scores for games come from Steam's store data, a few per update, and are kept in `data/cache.json` (`_mc`). Games without one show IGDB's critics' average, labelled "Critics".
 - `data/curated.json` → `events`: `{k, t, d, to, when, note, url}`. `d` is the day (or, for an unconfirmed one, the last likely day), `to` the last day, `when` the text shown for unconfirmed dates.
+- Newly announced shows (Nintendo Direct, State of Play and so on) are found in the news feeds by `find_show` and added to the events until they are over. Hand-written events win.

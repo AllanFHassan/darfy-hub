@@ -703,9 +703,85 @@ def picture(it, desc):
     return m[1] if m else None
 
 
-def feeds(match):
+# ---------- newly announced shows, found in the news ----------
+SHOWS = re.compile(r"\b(Nintendo Direct(?: Mini|:? Partner Showcase)?|(?:[A-Z0-9][\w'’é&-]*:? ){1,4}Direct\b(?! (?:sequel|control|impact))|State of Play|PlayStation Showcase|Xbox (?:Games )?Showcase|(?:Xbox )?Developer[_ ]Direct|Xbox Partner (?:Preview|Showcase)|Indie World(?: Showcase)?|Pok[eé]mon Presents|Summer Game Fest|The Game Awards|Capcom Spotlight|Ubisoft Forward|Opening Night Live)")
+SURE = re.compile(r"\b(announc\w*|confirm\w*|set for|airs?|airing|scheduled|coming|dated?|tomorrow|today|tonight|next week|this week|returns?|will|kicks? off|begins?|starts?|on (?:mon|tues|wednes|thurs|fri|satur|sun)day)\b", re.I)
+UNSURE = re.compile(r"\b(recap|round-?up|everything|every|all the|biggest|best|reactions?|rumou?r\w*|report(?:s|ed|edly)?|predict\w*|leak\w*|insider|expect\w*|wish\w*|hop(?:e|es|ing)|could|might|may be|should|opinion|poll|winners?|winning|nomin\w*|viewers?|viewership|fake|cancel\w*)\b|\?", re.I)
+MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december']
+MON = r'(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?'
+DAYS = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
+
+
+def show_day(part, told):
+    """The day a sentence gives for a show, counted from the day the story was written."""
+    t = part.lower()
+    m = re.search(MON + r'\s+(\d{1,2})(?:st|nd|rd|th)?\b(?!:)', t) or re.search(r'\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?' + MON + r'\b', t)
+    if m:
+        a, b = m[1], m[2]
+        mon, d = (a, b) if b.isdigit() else (b, a)
+        n = next(i for i, x in enumerate(MONTHS, 1) if x.startswith(mon[:3]))
+        for y in (told.year, told.year + 1):
+            try: day = dt.date(y, n, int(d))
+            except ValueError: return None
+            if day >= told: return day
+    if re.search(r'\btomorrow\b', t): return told + dt.timedelta(days=1)
+    if re.search(r'\b(today|tonight)\b', t): return told
+    m = re.search(r'\b(?:this|next|on|coming)\s+(?:coming\s+)?(' + '|'.join(DAYS) + r')\b', t)
+    if m: return told + dt.timedelta(days=(DAYS.index(m[1]) - told.weekday()) % 7 or 7)
+
+
+def danish_time(part, day):
+    """Turns '2pm PT' into Danish day and time, because late shows in America land on the next day here."""
+    from zoneinfo import ZoneInfo
+    for m in re.finditer(r'\b(\d{1,2})(?:[:.](\d\d))?\s*(am|pm|a\.m\.|p\.m\.)?\s*(cet|cest|gmt|bst|uk|pt|pst|pdt|pacific|et|est|edt|eastern)\b', part.lower()):
+        zone = {'c': 'Europe/Copenhagen', 'g': 'Europe/London', 'b': 'Europe/London', 'u': 'Europe/London', 'p': 'America/Los_Angeles', 'e': 'America/New_York'}[m[4][0]]
+        h = int(m[1]) % 12 + 12 * m[3].startswith('p') if m[3] else int(m[1])
+        if h > 23 or (not m[3] and zone.startswith('America')): continue
+        at = dt.datetime(day.year, day.month, day.day, h, int(m[2] or 0), tzinfo=ZoneInfo(zone)).astimezone(ZoneInfo('Europe/Copenhagen'))
+        return at.date(), at.strftime('%H:%M')
+    return day, ''
+
+
+def find_show(title, body, told):
+    t = title.replace('’', "'")
+    m = SHOWS.search(t)
+    if not m or UNSURE.search(t) or not SURE.search(t): return None
+    name = re.sub(r'^(?:The First|First|New|Next|A|Another|Watch|Surprise|Today\'s|Tomorrow\'s|January|February|Xbox\'s|Sony\'s|Nintendo\'s|Nintendo Announces?|Announces?)\s+', '', m[1].replace('_', ' ').strip())
+    if name in ('Direct', 'Nintendo'): name = 'Nintendo Direct'
+    if name == 'Developer Direct': name = 'Xbox Developer Direct'
+    text_ = body.replace('’', "'")
+    lines = [x for x in re.split(r'(?<=[.!?])\s+(?=[A-Z"\'])', text_[:1500])]
+    key = name.split()[-1].lower()
+    for part in [t] + [x for x in lines if key in x.lower() or re.search(r'\b(broadcast|livestream|stream|show|presentation|airs?|tune in)\b', x, re.I)]:
+        if UNSURE.search(part) and part is not t: continue
+        day = show_day(part, told)
+        if day and told <= day <= told + dt.timedelta(days=45):
+            day, clock = danish_time(part + ' ' + ' '.join(lines[:4]), day)
+            return name, day.isoformat(), clock
+
+
+def add_shows(cur, found, cache):
+    """Keeps shows until they are over. Hand-checked events win over found ones."""
+    got = cache.setdefault('_shows', {})
+    for name, day, clock, url, told in sorted(found, key=lambda f: f[4]): got[name] = dict(d=day, clock=clock or (got.get(name, {}).get('clock', '') if got.get(name, {}).get('d') == day else ''), url=url)
+    for n in [n for n, v in got.items() if v['d'] < TODAY]: del got[n]
+    words = lambda t: {w for w in norm(t).split() if w not in ('nintendo', 'xbox', 'playstation', 'the', 'direct', 'showcase')} or set(norm(t).split())
+    out = [dict(x) for x in cur.get('events', [])]
+    for name, v in got.items():
+        day = dt.date.fromisoformat(v['d'])
+        same = next((x for x in out if (words(x['t']) <= words(name) or words(name) <= words(x['t'])) and (x.get('when') or abs((dt.date.fromisoformat(x['d']) - day).days) <= 1)), None)
+        clock = f"Starts at {v['clock']} Danish time." if v['clock'] else ''
+        if same:
+            if same.get('when'): same.update(d=v['d'], when='', url=v['url'])  # a guess that is now a real date
+            if clock and 'Danish time' not in same.get('note', ''): same['note'] = (same.get('note', '') + ' ' + clock).strip()
+        elif not any(name == 'Nintendo Direct' and 'Direct' in x['t'] and x['d'] == v['d'] for x in out):
+            out.append(dict(k='game', t=name, d=v['d'], to='', when='', note=(clock or 'Newly announced.'), url=v['url']))
+    return out
+
+
+def feeds(match, shows=None):
     items = []
-    for src, kind, url in FEEDS:
+    for src, kind, url in FEEDS + [('PlayStation Blog', '', 'https://blog.playstation.com/feed/'), ('Xbox Wire', '', 'https://news.xbox.com/en-us/feed/')]:
         try: root = ET.fromstring(get(url))
         except Exception as e: log('news feed failed:', src, e); continue
         for it in list(root.iter('item'))[:60]:
@@ -714,6 +790,11 @@ def feeds(match):
                 when = email.utils.parsedate_to_datetime(it.findtext('pubDate'))
                 when = (when if when.tzinfo else when.replace(tzinfo=dt.timezone.utc)).astimezone(dt.timezone.utc)
             except (TypeError, ValueError): continue
+            if shows is not None and link.startswith('https://') and kind != 'movie' and when <= NOW + dt.timedelta(hours=2):
+                body = text(it.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or '')[:3000]
+                hit = find_show(t, text(desc) + ' ' + body, when.date())
+                if hit: shows.append((*hit, link, when.isoformat()))
+            if kind == '': continue  # the makers' own blogs are only read for shows
             if not t or not link.startswith('https://') or SKIP.search(t) or when > NOW + dt.timedelta(hours=2): continue
             score, why, k2 = match(t, kind)
             cats = ' '.join(e.text or '' for e in it.iter('category')).lower() + ' ' + link.lower()
@@ -852,7 +933,11 @@ def main():
             if y: st.update({k: y[k] for k in ('img', 'imdb', 'hrs', 'mins') if y.get(k)}, id=y['id'])
             else: st.update({k: v for k, v in cache.get(f"s-{n['k'][0]}-{slug(st['t'])}-{st.get('y') or ''}", {}).items() if k in ('img', 'imdb', 'hrs', 'mins') and v})
     paths.sort(key=lambda n: (n['d'] or '9999', n['t']))
-    news = merge_news(old, feeds(matcher(lib, taste)), cur.get('news', []))
+    shows = []
+    news = merge_news(old, feeds(matcher(lib, taste), shows), cur.get('news', []))
+    try: cur['events'] = add_shows(cur, shows, cache)
+    except Exception as e: log('shows failed:', type(e).__name__)
+    log('shows', [(s[0], s[1], s[2]) for s in shows])
     spoilers(news, lib, cur.get('spoilers', []))
     out = dict(updated=TODAY, at=NOW.isoformat(), status=status, picks=picks, news=news, releases=sorted((r for r in rel.values() if r['d'] >= TODAY), key=lambda r: r['d']),
                later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib, events=sorted((x for x in cur.get('events', []) if (x.get('to') or x['d']) >= TODAY), key=lambda x: x['d']), sales=[x for x in cur.get('sales', []) if x['to'] >= TODAY],
