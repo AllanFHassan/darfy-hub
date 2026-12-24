@@ -27,3 +27,4 @@ What you log on the site itself. The site writes it through GitHub with a token 
 - Opening the site with a connected token and data over an hour old starts an update (`repository_dispatch`, type `refresh`).
 - `site/more.json` holds descriptions for games on sale; the page loads it when one is opened.
 - Metacritic scores for games come from Steam's store data, a few per update, and are kept in `data/cache.json` (`_mc`). Games without one show IGDB's critics' average, labelled "Critics".
+- `data/curated.json` → `events`: `{k, t, d, to, when, note, url}`. `d` is the day (or, for an unconfirmed one, the last likely day), `to` the last day, `when` the text shown for unconfirmed dates.

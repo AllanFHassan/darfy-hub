@@ -855,7 +855,7 @@ def main():
     news = merge_news(old, feeds(matcher(lib, taste)), cur.get('news', []))
     spoilers(news, lib, cur.get('spoilers', []))
     out = dict(updated=TODAY, at=NOW.isoformat(), status=status, picks=picks, news=news, releases=sorted((r for r in rel.values() if r['d'] >= TODAY), key=lambda r: r['d']),
-               later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib, sales=[x for x in cur.get('sales', []) if x['to'] >= TODAY],
+               later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib, events=sorted((x for x in cur.get('events', []) if (x.get('to') or x['d']) >= TODAY), key=lambda x: x['d']), sales=[x for x in cur.get('sales', []) if x['to'] >= TODAY],
                cinema=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k) and k not in ('date', 'datekind')}) for x in cache.get('_cine', []) if ('movie', norm(x['t'])) not in no],
                soon=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k)}) for x in cache.get('_soonf', []) + cache.get('_soong', [])
                      if (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no and (cache.get(x['id'], {}).get('date') or '9') >= TODAY],

@@ -1135,5 +1135,124 @@
   "g-chrono-trigger": 613830,
   "g-final-fantasy-x": 359870,
   "g-dragon-quest-xi-echoes-of-an-elusive-age": 1295510
- }
+ },
+ "events": [
+  {
+   "k": "game",
+   "t": "Metroid Ravenous Direct",
+   "d": "2027-01-07",
+   "to": "",
+   "when": "",
+   "note": "15 minutes from Nintendo about a game on your wishlist.",
+   "url": "https://screenrant.com/nintendo-direct-february-2027-confirmed/"
+  },
+  {
+   "k": "movie",
+   "t": "Golden Globes",
+   "d": "2027-01-10",
+   "to": "",
+   "when": "",
+   "note": "Film and TV awards. Runs into the night in Denmark.",
+   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/"
+  },
+  {
+   "k": "game",
+   "t": "Xbox Developer Direct",
+   "d": "2027-01-21",
+   "to": "",
+   "when": "Likely 14 or 21 January",
+   "note": "Fable and Clockwork Revolution are expected.",
+   "url": "https://www.purexbox.com/news/2026/12/xboxs-next-showcase-is-just-around-the-corner-and-heres-what-we-expect"
+  },
+  {
+   "k": "movie",
+   "t": "Oscar nominations",
+   "d": "2027-01-21",
+   "to": "",
+   "when": "",
+   "note": "The nominees for the 99th Academy Awards.",
+   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/"
+  },
+  {
+   "k": "movie",
+   "t": "Super Bowl trailers",
+   "d": "2027-02-14",
+   "to": "",
+   "when": "",
+   "note": "Big films often show new trailers during the game. Night to Monday in Denmark.",
+   "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXI"
+  },
+  {
+   "k": "movie",
+   "t": "The Oscars",
+   "d": "2027-03-14",
+   "to": "",
+   "when": "",
+   "note": "The 99th Academy Awards. Night to Monday in Denmark.",
+   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/"
+  },
+  {
+   "k": "movie",
+   "t": "Star Wars Celebration",
+   "d": "2027-04-01",
+   "to": "2027-04-04",
+   "when": "",
+   "note": "Star Wars news from Los Angeles, 50 years after the first film.",
+   "url": "https://hauntedattractionnetwork.com/star-wars-celebration/"
+  },
+  {
+   "k": "game",
+   "t": "BAFTA Games Awards",
+   "d": "2027-04-14",
+   "to": "",
+   "when": "",
+   "note": "The British game awards, in London.",
+   "url": "https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/"
+  },
+  {
+   "k": "game",
+   "t": "Summer Game Fest",
+   "d": "2027-06-15",
+   "to": "",
+   "when": "Usually early June",
+   "note": "The biggest summer show for new games.",
+   "url": "https://en.wikipedia.org/wiki/Summer_Game_Fest"
+  },
+  {
+   "k": "movie",
+   "t": "San Diego Comic-Con",
+   "d": "2027-07-22",
+   "to": "2027-07-25",
+   "when": "",
+   "note": "Film and series panels, often with new trailers.",
+   "url": "https://www.comic-con.org/cc/things-to-do/programming-schedule/"
+  },
+  {
+   "k": "game",
+   "t": "gamescom Opening Night Live",
+   "d": "2027-08-24",
+   "to": "",
+   "when": "",
+   "note": "An evening of new games and trailers from Cologne.",
+   "url": "https://www.gamescom.global/en"
+  },
+  {
+   "k": "game",
+   "t": "Tokyo Game Show",
+   "d": "2027-09-16",
+   "to": "2027-09-20",
+   "when": "",
+   "note": "News from the Japanese studios.",
+   "url": "https://www.conversanttraveller.com/planning-a-year-of-gaming-events-around-the-world/"
+  },
+  {
+   "k": "game",
+   "t": "The Game Awards",
+   "d": "2027-12-15",
+   "to": "",
+   "when": "Usually in December",
+   "note": "Game of the Year, plus many new trailers.",
+   "url": "https://thegameawards.com/"
+  }
+ ]
 }
