@@ -2442,6 +2442,36 @@
 "_cat_movie": "2026-12-24",
 "_cine": [
 {
+"id": "w-dune-part-three",
+"k": "movie",
+"out": "2026-12-18",
+"r": 0,
+"ref": 1170608,
+"st": "",
+"t": "Dune: Part Three",
+"y": "2026"
+},
+{
+"id": "w-avengers-doomsday",
+"k": "movie",
+"out": "2026-12-18",
+"r": 0,
+"ref": 1003596,
+"st": "",
+"t": "Avengers: Doomsday",
+"y": "2026"
+},
+{
+"id": "w-the-hunger-games-sunrise-on-the-reaping",
+"k": "movie",
+"out": "2026-11-20",
+"r": 0,
+"ref": 1300968,
+"st": "",
+"t": "The Hunger Games: Sunrise on the Reaping",
+"y": "2026"
+},
+{
 "id": "w-you-can-see-everything",
 "k": "movie",
 "out": "2026-11-19",
@@ -2486,6 +2516,7 @@
 }
 ],
 "_cine_at": "2026-12-24T06:23:53.237249+00:00",
+"_cine_v2": "2026-12-24T06:25:10.526802+00:00",
 "_info": {
 "1004640": {
 "critics": 90,
@@ -31087,12 +31118,15 @@
 "Drama",
 "Thriller"
 ],
+"imdb": 6.8,
 "img": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
 "mins": 115,
 "ov": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+"rated": 1,
 "tmdb": 1381273,
 "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
-"tt": "tt34385689"
+"tt": "tt34385689",
+"votes": 10698
 },
 "r-m-1383500": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -31725,12 +31759,15 @@
 "Music",
 "Drama"
 ],
+"imdb": 7.2,
 "img": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
 "mins": 127,
 "ov": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+"rated": 1,
 "tmdb": 1452168,
 "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
-"tt": "tt36415529"
+"tt": "tt36415529",
+"votes": 6230
 },
 "r-m-1461519": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -36382,12 +36419,15 @@
 "Crime",
 "Thriller"
 ],
+"imdb": 8.1,
 "img": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
 "mins": 117,
 "ov": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+"rated": 1,
 "tmdb": 891621,
 "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
-"tt": "tt15799564"
+"tt": "tt15799564",
+"votes": 37913
 },
 "r-m-920708": {
 "at": "2026-12-24T00:44:12.730487+00:00",
