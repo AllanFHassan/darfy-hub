@@ -4815,6 +4815,17 @@
 "trailer": "https://www.youtube.com/watch?v=9pnK8akbd2M",
 "y": "2013"
 },
+"209160": {
+"critics": 74,
+"genres": [
+"Shooter"
+],
+"img": "co3b15",
+"ov": "Call of Duty: Ghosts is a first-person shooter set in a near-future scenario where the United States has been devastated by an orbital weapons strike. The single-player campaign follows Logan Walker, a soldier fighting alongside an elite special operations unit called the Ghosts against the Federation of the Americas, a South American military superpower. Multiplayer introduces destructible map elements, new game mod",
+"ref": 2033,
+"trailer": "https://www.youtube.com/watch?v=Zxnx3W-HA18",
+"y": "2013"
+},
 "2101960": {
 "critics": 80,
 "genres": [
@@ -15077,6 +15088,7 @@
 "y": "2016"
 }
 ],
+"_shows": {},
 "_soon": "v3 2026-12-24 44 1096 0",
 "_soonf": [
 {
