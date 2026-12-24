@@ -566,7 +566,7 @@ def deals(games, cache, db, own, lib):
     for x in games:
         got = [(price[a][0], a) for a in mine.get(x['id'], []) if a in price]
         if not got: continue
-        a = max(got)[1]; was, now, pct = price[a]  # the game itself costs more than a soundtrack listed beside it
+        a = max(got, key=lambda g: (g[0], here.get(g[1], {}).get('n', -1)))[1]; was, now, pct = price[a]  # the game itself costs more than a soundtrack listed beside it
         if pct <= 0: continue
         d = here.setdefault(a, dict(app=a, t=x['t']))
         d.update(was=was, now=now, pct=pct, id=x['id'])
@@ -578,6 +578,10 @@ def deals(games, cache, db, own, lib):
         if not d.get('id'):
             i = by.get(d.get('ref')) or said.get(norm(d['t']))
             if i: d['id'] = i
+    best = {}  # Steam sometimes sells one game twice (regional editions): keep the one most people reviewed
+    for d in here.values():
+        if d.get('id') and d.get('n', 0) > best.get(d['id'], {}).get('n', -1): best[d['id']] = d
+    here = {a: d for a, d in here.items() if not d.get('id') or best[d['id']] is d}
     return dict(at=NOW.isoformat(), steam=list(here.values()), found=len(mine), priced=len(price))
 
 
