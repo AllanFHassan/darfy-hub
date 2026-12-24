@@ -2617,6 +2617,18 @@
 "trailer": "https://www.youtube.com/watch?v=fqTt28Lx11k",
 "y": "2026"
 },
+"1066890": {
+"genres": [
+"Racing",
+"Simulator",
+"Sport"
+],
+"img": "co5wa5",
+"ov": "Automobilista 2 once again puts you in the driving seat of an advanced and diverse racing simulator - now with incredible graphical quality, high profile cars and tracks, advanced dynamic track condition system and VR support.",
+"ref": 119811,
+"trailer": "https://www.youtube.com/watch?v=Hv_s-VcSqRA",
+"y": "2020"
+},
 "107410": {
 "critics": 73,
 "genres": [
@@ -4432,6 +4444,19 @@
 "ov": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based RPG with real-time mechanics.",
 "ref": 305152,
 "trailer": "https://www.youtube.com/watch?v=ejgW-upPMgk",
+"y": "2025"
+},
+"1904480": {
+"critics": 90,
+"genres": [
+"Role-playing (RPG)",
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"img": "coatin",
+"ov": "Crafted with passion by the dream team that redefined side-scrolling beat 'em ups, Absolum mixes top-of-the-class combat action with modern roguelite elements, bringing all the vibes of the fantasy arcade hits of the past into an immersive adventure set in the original world of Talamh.",
+"ref": 334239,
+"trailer": "https://www.youtube.com/watch?v=YvI172bkKDk",
 "y": "2025"
 },
 "1911610": {
@@ -9790,6 +9815,10 @@
 85,
 "2026-12-24"
 ],
+"1066890": [
+0,
+"2026-12-24"
+],
 "107410": [
 74,
 "2026-12-24"
@@ -10556,6 +10585,10 @@
 ],
 "1903340": [
 91,
+"2026-12-24"
+],
+"1904480": [
+87,
 "2026-12-24"
 ],
 "1911610": [
