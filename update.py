@@ -260,6 +260,31 @@ def rec_films(films, cache, key, no):
     return out
 
 
+def in_cinemas(films, cache, key, no):
+    """Films showing in Denmark now: the ones you want to see, then a few that fit your taste."""
+    mine, like = {cache[x['id']].get('tmdb'): x for x in films if cache[x['id']].get('tmdb')}, liking(films, cache)
+    names, first, got = {norm(x['t']): x for x in films}, (NOW - dt.timedelta(days=75)).date().isoformat(), {}
+    for p in (1, 2, 3):
+        r = tmdb('/movie/now_playing', key, region='DK', page=p)
+        for h in r.get('results', []):
+            if h.get('title') and first <= (h.get('release_date') or '') <= TODAY: got[h['id']] = h
+        if p >= r.get('total_pages', 1): break
+    want, rest = [], []
+    for i, h in got.items():
+        x, row = mine.get(i) or names.get(norm(h['title'])), dict(t=h['title'], y=h['release_date'][:4], k='movie', st='', r=0, out=h['release_date'], ref=i)
+        if x:
+            if not seen(x): want.append(dict(row, id=x['id'], t=x['t'], y=x['y']))
+        elif ('movie', norm(h['title'])) not in no and h.get('vote_count', 0) >= 40 and h.get('vote_average', 0) >= 6.5: rest.append((h, row))
+    for h, row in sorted(rest, key=lambda q: -q[0].get('popularity', 0))[:14]:
+        row['id'] = f"r-m-{h['id']}"; c = cache.setdefault(row['id'], {}); c['tmdb'] = h['id']
+        if due(c, False): movie(row, c, key); c['at'] = NOW.isoformat()
+        fit = tidy(c.get('genres', []), like)
+        row['why'], row['_s'] = f'You often love {fit}' if fit else '', h['vote_average'] + 2 * max([like.get(g, 0) for g in c.get('genres', [])] or [0])
+    rest = sorted((r for _, r in rest if r.get('why')), key=lambda r: -r.pop('_s'))
+    for r in rest: r.pop('_s', None)
+    return sorted(want, key=lambda r: r['out'], reverse=True) + rest[:6]
+
+
 def rec_games(games, cache, db, no):
     loved = {cache[x['id']]['igdb']: x for x in games if x['r'] >= 4.5 and cache[x['id']].get('igdb')}
     if not loved: return []
@@ -752,7 +777,9 @@ def main():
     ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
     jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
              ('deals', True, lambda: sale.update(deals([x for x in games if x['st'] == 'Wishlist'] + cache.get('_recg', []) + cache.get('_soong', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
-             ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []), cache))]
+             ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []) + [x for x in cache.get('_cine', []) if x['id'].startswith('r-m-')], cache))]
+    if cache.get('_cine_at', '') < (NOW - dt.timedelta(hours=6)).isoformat():
+        jobs.append(('cinemas', key, lambda: cache.update(_cine=in_cinemas(films, cache, key, no), _cine_at=NOW.isoformat())))
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
         jobs += [('next films', key, lambda: fresh('_nextf', lambda: next_films(films, cache, key))), ('next games', cid and sec, lambda: fresh('_nextg', lambda: next_games(games, cache, IGDB(cid, sec))))]
@@ -824,6 +851,7 @@ def main():
     spoilers(news, lib, cur.get('spoilers', []))
     out = dict(updated=TODAY, at=NOW.isoformat(), status=status, picks=picks, news=news, releases=sorted((r for r in rel.values() if r['d'] >= TODAY), key=lambda r: r['d']),
                later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib, sales=[x for x in cur.get('sales', []) if x['to'] >= TODAY],
+               cinema=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k) and k not in ('date', 'datekind')}) for x in cache.get('_cine', []) if ('movie', norm(x['t'])) not in no],
                soon=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k)}) for x in cache.get('_soonf', []) + cache.get('_soong', [])
                      if (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no and (cache.get(x['id'], {}).get('date') or '9') >= TODAY],
                ideas=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k) and k not in ('date', 'datekind')}) for x in ideas()
