@@ -1054,6 +1054,10 @@
 ],
 "2026-12-24"
 ],
+"2155": [
+[],
+"2026-12-24"
+],
 "215769": [
 [
 2138330
@@ -14123,6 +14127,7 @@
 "m1378736": "",
 "m1378746": "",
 "m1378760": "",
+"m1380163": "2026-12-24",
 "m1382782": "",
 "m1383500": "",
 "m1384758": "",
@@ -14296,6 +14301,7 @@
 "m1713187": "",
 "m1713765": "",
 "m1718699": "",
+"m1726370": "2026-12-24",
 "m1727230": "",
 "m1727503": "",
 "m1727549": "",
@@ -14379,6 +14385,7 @@
 "m1874992": "2026-12-24",
 "m1878357": "",
 "m216527": "",
+"m347196": "2026-12-24",
 "m393209": "",
 "m421892": "",
 "m458896": "",
@@ -14404,7 +14411,7 @@
 "_noticed_g": 1,
 "_noticed_m": 1,
 "_ratings": "2026-12-24",
-"_rec": "v3 2026-12-24 44 1096 0",
+"_rec": "v3 2026-12-24 44 1097 0",
 "_recf": [
 {
 "because": [
@@ -14417,6 +14424,18 @@
 "st": "",
 "t": "Nuremberg",
 "y": "2025"
+},
+{
+"because": [
+"Fight Club",
+"Joker"
+],
+"id": "r-m-187",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Sin City",
+"y": "2005"
 },
 {
 "because": [
@@ -14512,17 +14531,6 @@
 },
 {
 "because": [
-"Fight Club"
-],
-"id": "r-m-187",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Sin City",
-"y": "2005"
-},
-{
-"because": [
 "Sinners"
 ],
 "id": "r-m-9495",
@@ -14586,6 +14594,17 @@
 "st": "",
 "t": "The Kissing Booth 2",
 "y": "2020"
+},
+{
+"because": [
+"Howl's Moving Castle"
+],
+"id": "r-m-149871",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "The Tale of The Princess Kaguya",
+"y": "2013"
 },
 {
 "because": [
@@ -14666,39 +14685,6 @@
 },
 {
 "because": [
-"The Batman"
-],
-"id": "r-m-40662",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Batman: Under the Red Hood",
-"y": "2010"
-},
-{
-"because": [
-"Baby Driver"
-],
-"id": "r-m-949",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Heat",
-"y": "1995"
-},
-{
-"because": [
-"Forrest Gump"
-],
-"id": "r-m-840430",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "The Holdovers",
-"y": "2023"
-},
-{
-"because": [
 "Everything Everywhere All at Once"
 ],
 "id": "r-m-618344",
@@ -14721,6 +14707,39 @@
 },
 {
 "because": [
+"The Batman"
+],
+"id": "r-m-40662",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Batman: Under the Red Hood",
+"y": "2010"
+},
+{
+"because": [
+"Forrest Gump"
+],
+"id": "r-m-840430",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "The Holdovers",
+"y": "2023"
+},
+{
+"because": [
+"Baby Driver"
+],
+"id": "r-m-949",
+"k": "movie",
+"r": 0,
+"st": "",
+"t": "Heat",
+"y": "1995"
+},
+{
+"because": [
 "Zootopia"
 ],
 "id": "r-m-1007757",
@@ -14729,32 +14748,9 @@
 "st": "",
 "t": "Swapped",
 "y": "2026"
-},
-{
-"because": [
-"Fight Club"
-],
-"id": "r-m-638",
-"k": "movie",
-"r": 0,
-"st": "",
-"t": "Lost Highway",
-"y": "1997"
 }
 ],
 "_recg": [
-{
-"because": [
-"Elden Ring",
-"Dark Souls III"
-],
-"id": "r-g-2368",
-"k": "game",
-"r": 0,
-"st": "",
-"t": "Dark Souls II",
-"y": "2014"
-},
 {
 "because": [
 "Baldur's Gate III",
@@ -14802,6 +14798,17 @@
 "st": "",
 "t": "Scarlet Nexus",
 "y": "2021"
+},
+{
+"because": [
+"Elden Ring"
+],
+"id": "r-g-2155",
+"k": "game",
+"r": 0,
+"st": "",
+"t": "Dark Souls",
+"y": "2011"
 },
 {
 "because": [
@@ -15089,7 +15096,7 @@
 }
 ],
 "_shows": {},
-"_soon": "v3 2026-12-24 44 1096 0",
+"_soon": "v3 2026-12-24 44 1097 0",
 "_soonf": [
 {
 "id": "r-m-1306322",
@@ -15156,6 +15163,17 @@
 "t": "Miami Vice '85",
 "why": "With Michael B. Jordan from Sinners",
 "y": "2028"
+},
+{
+"id": "r-m-1380163",
+"k": "movie",
+"new": true,
+"r": 0,
+"ref": 1380163,
+"st": "",
+"t": "Pendulum",
+"why": "With Joseph Gordon-Levitt from Inception",
+"y": "2026"
 },
 {
 "id": "r-m-615121",
@@ -28296,6 +28314,35 @@
 "trailer": "https://www.youtube.com/watch?v=7O95JgXgqbQ",
 "url": "https://www.igdb.com/games/soulframe"
 },
+"r-g-2155": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cols": [
+[
+543,
+"Dark Souls"
+]
+],
+"critics": 91,
+"date": "2011-10-04",
+"datekind": "PS3, X360",
+"devs": [
+[
+1012,
+"FromSoftware"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"hrs": 50,
+"hrs_at": "2026-12-24",
+"igdb": 2155,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x78.jpg",
+"ov": "Dark Souls is an action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. Released in September 2011 as a spiritual sequel to Demon's Souls, it is set in a dark, medieval fantasy world. It is renowned for its challenging gameplay, intricate level design, and deep lore. Players control a customizable character known as the Chosen Undead, embarking on a perilous journey to uncover",
+"trailer": "https://www.youtube.com/watch?v=9IbPrk-yuts",
+"url": "https://www.igdb.com/games/dark-souls"
+},
 "r-g-216315": {
 "at": "2026-12-24T00:44:12.730487+00:00",
 "cols": [],
@@ -31263,6 +31310,102 @@
 "trailer": "https://www.youtube.com/watch?v=RLQXZNscfcY",
 "tt": "tt8382400"
 },
+"r-m-1378760": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+1654001,
+"Amber Midthunder"
+],
+[
+27740,
+"Walton Goggins"
+],
+[
+150802,
+"Claes Bang"
+],
+[
+1998541,
+"Florian Munteanu"
+],
+[
+9452,
+"Daniel Bernhardt"
+],
+[
+10182,
+"Ving Rhames"
+]
+],
+"col": null,
+"date": "2027-01-15",
+"datekind": "First release date",
+"dirs": [
+[
+956198,
+"Garrett Warren"
+]
+],
+"genres": [
+"Action",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
+"mins": 0,
+"ov": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor—tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
+"tmdb": 1378760,
+"trailer": "https://www.youtube.com/watch?v=Dp2OqbNz9yQ",
+"tt": "tt34346117"
+},
+"r-m-1380163": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+24045,
+"Joseph Gordon-Levitt"
+],
+[
+1232756,
+"Phoebe Dynevor"
+],
+[
+20089,
+"Jena Malone"
+],
+[
+4886,
+"Norman Reedus"
+],
+[
+67837,
+"Jacki Weaver"
+],
+[
+63279,
+"Anna Deavere Smith"
+]
+],
+"col": null,
+"date": "2027-01-01",
+"datekind": "US date",
+"dirs": [
+[
+143258,
+"Mark Heyman"
+]
+],
+"genres": [
+"Horror",
+"Mystery"
+],
+"img": "https://image.tmdb.org/t/p/w342/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+"mins": 109,
+"ov": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+"tmdb": 1380163,
+"trailer": "https://www.youtube.com/watch?v=0z9o6EP6wvw",
+"tt": "tt34378250"
+},
 "r-m-1381273": {
 "at": "2026-12-24T06:23:53.237249+00:00",
 "col": null,
@@ -31905,6 +32048,55 @@
 "trailer": "https://www.youtube.com/watch?v=J1rximt1bEQ",
 "tt": "tt37360759"
 },
+"r-m-1450980": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+3587492,
+"Iona Bell"
+],
+[
+55934,
+"Taika Waititi"
+],
+[
+76070,
+"Mia Wasikowska"
+],
+[
+12206,
+"Richard Roxburgh"
+],
+[
+26209,
+"Matt Lucas"
+],
+[
+1249,
+"Penelope Wilton"
+]
+],
+"col": null,
+"date": "2027-01-15",
+"datekind": "US date",
+"dirs": [
+[
+131776,
+"Jeffrey Walker"
+]
+],
+"genres": [
+"Adventure",
+"Family",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
+"mins": 97,
+"ov": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle’s curiosity turns into a rescue mission, and s",
+"tmdb": 1450980,
+"trailer": "https://www.youtube.com/watch?v=_WJ7rBaAC_Y",
+"tt": "tt31888498"
+},
 "r-m-1452168": {
 "at": "2026-12-24T06:23:53.237249+00:00",
 "col": null,
@@ -31929,6 +32121,52 @@
 "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
 "tt": "tt36415529",
 "votes": 6230
+},
+"r-m-1454106": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+1186075,
+"Tarek Boudali"
+],
+[
+1186076,
+"Philippe Lacheau"
+],
+[
+146630,
+"Élodie Fontan"
+],
+[
+1291810,
+"Julien Arruti"
+],
+[
+1306309,
+"Alice David"
+],
+[
+21171,
+"Gérard Jugnot"
+]
+],
+"col": null,
+"date": "2027-02-03",
+"datekind": "First release date",
+"dirs": [
+[
+1186075,
+"Tarek Boudali"
+]
+],
+"genres": [
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/71dsQ2w28Iy0owZTiRJHApPKkXN.jpg",
+"mins": 0,
+"ov": "Adam is a sleepwalker: as soon as he falls asleep, his personality completely changes... and he does crazy things. One morning, upon waking up, he sees Estelle, his boss's daughter, tied up in his bathroom. He has no memory of what happened. Pursued by the police, he must solve this mystery to avoid ending up in prison.",
+"tmdb": 1454106,
+"tt": "tt37427511"
 },
 "r-m-1461519": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -32619,6 +32857,32 @@
 "trailer": "https://www.youtube.com/watch?v=fq7Q-dtIZeM",
 "tt": "tt26443610"
 },
+"r-m-149871": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"col": null,
+"date": "2015-04-30",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+628,
+"Isao Takahata"
+]
+],
+"genres": [
+"Animation",
+"Drama",
+"Fantasy"
+],
+"imdb": 8.0,
+"img": "https://image.tmdb.org/t/p/w342/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
+"mins": 137,
+"ov": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+"rated": 1,
+"tmdb": 149871,
+"trailer": "https://www.youtube.com/watch?v=iPm7HfO3mis",
+"tt": "tt2576852",
+"votes": 63973
+},
 "r-m-1504729": {
 "at": "2026-12-23T07:00:37.433347+00:00",
 "cast": [
@@ -32883,6 +33147,52 @@
 "tmdb": 1518403,
 "tt": "tt37676881"
 },
+"r-m-1519647": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+2154031,
+"Schuyler White"
+],
+[
+211484,
+"Natalie Alyn Lind"
+],
+[
+1591212,
+"Matt Cornett"
+],
+[
+2129491,
+"Lilia Buckingham"
+],
+[
+1531041,
+"John Owen Lowe"
+],
+[
+2775092,
+"Summer Madison"
+]
+],
+"col": 1855382,
+"date": "2027-08-13",
+"datekind": "US date",
+"dirs": [
+[
+58712,
+"Steve Miner"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/plQbv99HMBykn98HzKxUlhrEiwz.jpg",
+"mins": 0,
+"ov": "Plot TBA. The thirteenth installment in the \"Friday the 13th\" franchise.",
+"tmdb": 1519647,
+"tt": "tt7464054"
+},
 "r-m-1520592": {
 "at": "2026-12-24T00:44:12.730487+00:00",
 "cast": [
@@ -33023,6 +33333,52 @@
 "ov": "Two wildly unqualified chaperones are tasked with escorting a troubled teen across the country over the holidays.",
 "tmdb": 1523135,
 "tt": "tt37898908"
+},
+"r-m-1533611": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+58650,
+"Raymond Cruz"
+],
+[
+1293753,
+"Edy Ganem"
+],
+[
+221600,
+"Monica Raymund"
+],
+[
+19487,
+"Jay Hernandez"
+],
+[
+2259007,
+"Martín Fajardo"
+],
+[
+5374936,
+"Acston Luca Porto"
+]
+],
+"col": 1533646,
+"date": "2027-05-21",
+"datekind": "US date",
+"dirs": [
+[
+1376224,
+"Santiago Menghini"
+]
+],
+"genres": [
+"Horror"
+],
+"img": "https://image.tmdb.org/t/p/w342/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
+"mins": 0,
+"ov": "When the vengeful spirit of La Llorona returns, the already fractured Olvera family must confront their past and join forces with their estranged curandero grandfather to battle ancient evils… before the Weeping Woman destroys their family forever. However, they soon discover that defeating one supernatural force may require summoning another in this haunting tale of folklore, family bonds and survival.",
+"tmdb": 1533611,
+"tt": "tt37897207"
 },
 "r-m-1534061": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -33622,6 +33978,53 @@
 "tmdb": 1611116,
 "tt": "tt39310806"
 },
+"r-m-1619315": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+2435451,
+"Natsumi Haruse"
+],
+[
+1279666,
+"Takeo Otsuka"
+],
+[
+1972402,
+"Kana Ichinose"
+],
+[
+1492992,
+"Yuma Uchida"
+],
+[
+2241366,
+"Ayasa Ito"
+],
+[
+1645397,
+"Makoto Koichi"
+]
+],
+"col": null,
+"date": "2027-02-19",
+"datekind": "First release date",
+"dirs": [
+[
+1848755,
+"Yasutaka Yamamoto"
+]
+],
+"genres": [
+"Animation",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/uQUPa7bJ41JDSUJcYIPblucvf1P.jpg",
+"mins": 0,
+"ov": "Sequel to Medalist 2nd Season.",
+"tmdb": 1619315,
+"tt": "tt48284343"
+},
 "r-m-1619903": {
 "at": "2026-12-24T00:44:12.730487+00:00",
 "cast": [
@@ -33864,6 +34267,50 @@
 "ov": "The third of a 3-part theatrical series taking place in 2036, 38 years after the events of Patlabor on Television and The New Files.",
 "tmdb": 1633794,
 "tt": "tt39382762"
+},
+"r-m-1634572": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+12776,
+"Senta Berger"
+],
+[
+6698,
+"Friedrich von Thun"
+],
+[
+4210307,
+"Derya Akyol"
+],
+[
+3514081,
+"Elise Eikermann"
+],
+[
+24439,
+"Jule Böwe"
+]
+],
+"col": null,
+"date": "2027-02-25",
+"datekind": "First release date",
+"dirs": [
+[
+1163021,
+"Ute von Münchow-Pohl"
+]
+],
+"genres": [
+"Animation",
+"Comedy",
+"Family"
+],
+"img": "https://image.tmdb.org/t/p/w342/662i1camaFGBTbhy1KbXE738d54.jpg",
+"mins": 76,
+"ov": "Rabbit girl Emmy is chosen as the new Guardian of the Golden Egg — the magical source of Easter — but she doubts she can live up to the legacy. Her worries grow when a group of badgers takes over the Rabbit School and steals the Egg. On her rescue mission, she uncovers a hidden truth: the badgers are trying to save their dying ancient tree, the heart of their world. Faced with an impossible choice, Emmy unites rabbit",
+"tmdb": 1634572,
+"tt": "tt39050081"
 },
 "r-m-1642283": {
 "at": "2026-12-23T07:00:37.433347+00:00",
@@ -34187,6 +34634,55 @@
 "tmdb": 1663823,
 "tt": null
 },
+"r-m-1675781": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+4603753,
+"Freya Jayawardana"
+],
+[
+4524879,
+"Devano"
+],
+[
+1443667,
+"Emir Mahira"
+],
+[
+2024921,
+"Diandra Agatha"
+],
+[
+2419617,
+"Jourdy Pranata"
+],
+[
+2517472,
+"Vonny Anggraini"
+]
+],
+"col": null,
+"date": "2027-01-21",
+"datekind": "First release date",
+"dirs": [
+[
+2504649,
+"Andrew Kose"
+]
+],
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/f4KIrPMSDJe0jGlzNWhrM0VrLIc.jpg",
+"mins": 119,
+"ov": "After getting fired, Uji, a graphic designer, teams up with her three closest friends to start a creative agency. Amid client demands, family expectations, and friendship dilemmas, she hopes this could be a new beginning. But deeper she goes, the more she realizes: every relationship has its price, friendship included.",
+"tmdb": 1675781,
+"trailer": "https://www.youtube.com/watch?v=TxZPRtpxPO8",
+"tt": "tt41941030"
+},
 "r-m-1691999": {
 "at": "2026-12-23T06:59:01.963090+00:00",
 "col": null,
@@ -34448,6 +34944,53 @@
 "tmdb": 1718699,
 "trailer": "https://www.youtube.com/watch?v=pBfsgvaLN0M",
 "tt": "tt43609247"
+},
+"r-m-1726370": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+227376,
+"Vice Ganda"
+],
+[
+223181,
+"Vic Sotto"
+],
+[
+5203314,
+"Lucas Andalio"
+],
+[
+223187,
+"Jose Manalo"
+],
+[
+1348735,
+"Ruby Ruiz"
+],
+[
+1430891,
+"Ryzza Mae Dizon"
+]
+],
+"col": null,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+591994,
+"Jun Robles Lana"
+]
+],
+"genres": [
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+"mins": 109,
+"ov": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
+"tmdb": 1726370,
+"trailer": "https://www.youtube.com/watch?v=uosbfIfX704",
+"tt": "tt43649827"
 },
 "r-m-1727549": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -34820,6 +35363,58 @@
 "trailer": "https://www.youtube.com/watch?v=sWu8qE9P9t8",
 "tt": "tt49527359"
 },
+"r-m-1789548": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+3048114,
+"Sheshadrie Priyasad"
+],
+[
+6529108,
+"Anushka Indunil"
+],
+[
+1983716,
+"Priyantha Sirikumara"
+],
+[
+4878014,
+"Chanuka Prabuddha"
+],
+[
+2591861,
+"Anjana Premarathna"
+],
+[
+2053665,
+"Nilmini Kottegoda"
+]
+],
+"col": null,
+"date": "2027-12-05",
+"datekind": "First release date",
+"dirs": [
+[
+6529114,
+"Malinga Wijesiri"
+],
+[
+6529115,
+"Mahesh Vidanapathiranage"
+]
+],
+"genres": [
+"Romance",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/w0fxnkJOAXrRFB5N5R3PANVKcCi.jpg",
+"mins": 110,
+"ov": "A film that centers on a young, lower-middle-class man named Anush. Living in tight, limited housing, Anush plans to keep things simple and spend his honeymoon right at home with his new wife. However, his plans completely unravel on his wedding day when his mother is unexpectedly forced to move into their tiny, single-bedroom apartment.",
+"tmdb": 1789548,
+"trailer": "https://www.youtube.com/watch?v=HVHLREofS2M",
+"tt": "tt43716814"
+},
 "r-m-1792017": {
 "at": "2026-12-24T00:44:12.730487+00:00",
 "cast": [
@@ -34969,6 +35564,52 @@
 "trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk",
 "tt": null
 },
+"r-m-1812681": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+106786,
+"Zafer Algöz"
+],
+[
+5620497,
+"Melek Mosso"
+],
+[
+143007,
+"Mehmet Ali Erbil"
+],
+[
+90282,
+"Erkan Can"
+],
+[
+120877,
+"Cemal Hünal"
+],
+[
+1744300,
+"Bedia Ener"
+]
+],
+"col": null,
+"date": "2026-12-25",
+"datekind": "First release date",
+"dirs": [
+[
+6587311,
+"Aras Uğur Kılıçaslan"
+]
+],
+"genres": [
+"Animation"
+],
+"img": "https://image.tmdb.org/t/p/w342/ugGtNIVttDDkBERUtXrW4Iy6iK7.jpg",
+"mins": 0,
+"ov": "The Turkish animation movie directed by Aras Ugur Kilichaslan",
+"tmdb": 1812681,
+"tt": null
+},
 "r-m-1820088": {
 "at": "2026-12-24T00:44:12.730487+00:00",
 "cast": [
@@ -35015,6 +35656,52 @@
 "tmdb": 1820088,
 "trailer": "https://www.youtube.com/watch?v=xzTFYPnoum8",
 "tt": "tt50488328"
+},
+"r-m-1821822": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cast": [
+[
+1921735,
+"Pradeep Khadka"
+],
+[
+1943265,
+"Paul Shah"
+],
+[
+5298841,
+"Simran Pant"
+],
+[
+6618270,
+"Juna Biswakarma"
+],
+[
+1943268,
+"Rajaram Poudyal"
+],
+[
+1372574,
+"Laxmi Giri"
+]
+],
+"col": null,
+"date": "2027-04-14",
+"datekind": "First release date",
+"dirs": [
+[
+4393000,
+"Krisha Chaulagain"
+]
+],
+"genres": [
+"Romance"
+],
+"img": "https://image.tmdb.org/t/p/w342/8lCz5dvxJdWQUWUyY1zePjU08jh.jpg",
+"mins": 0,
+"ov": "Plot TBA.",
+"tmdb": 1821822,
+"tt": null
 },
 "r-m-1821892": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -37117,6 +37804,36 @@
 "trailer": "https://www.youtube.com/watch?v=6WrpvCmv0hk",
 "tt": "tt11138512",
 "votes": 311040
+},
+"u-my18r36v-dark-souls-ii": {
+"at": "2026-12-24T07:29:54.590198+00:00",
+"cols": [
+[
+543,
+"Dark Souls"
+]
+],
+"critics": 90,
+"date": "2014-03-11",
+"datekind": "PS3, X360",
+"devs": [
+[
+1012,
+"FromSoftware"
+]
+],
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"hrs": 59,
+"hrs_at": "2026-12-24",
+"igdb": 2368,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobysr.jpg",
+"mc": 91,
+"ov": "Dark Souls II is an action role-playing game set in the kingdom of Drangleic. Players control the Bearer of the Curse, navigating a dark, interconnected world filled with challenging enemies and complex boss encounters. Combat emphasizes precise timing, stamina management, and adaptability, with options for dual-wielding, varied weapon types, and a flexible character progression system.\n\nThe online servers were shut ",
+"trailer": "https://www.youtube.com/watch?v=gWybBWmhv-M",
+"url": "https://www.igdb.com/games/dark-souls-ii"
 },
 "w-12-years-a-slave": {
 "at": "2026-12-23T05:28:28.739444+00:00",
