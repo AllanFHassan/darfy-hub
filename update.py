@@ -635,13 +635,11 @@ def spoilers(news, lib, extra):
         words = [x['t']] + [w for e in extra if norm(e['t']) == norm(x['t']) for w in e.get('words', [])]
         if len(norm(x['t'])) > 5: watch.append((x, out and x['date'] >= fresh, re.compile(r'(?<!\w)(' + '|'.join(map(re.escape, words)) + r')(?!\w)', re.I)))
     for n in news:
-        n.pop('sp', None)
+        n.pop('sp', None); n.pop('ex', None)
         t = n['t'].replace('’', "'").replace('‘', "'")
         for x, new, r in watch:
             if r.search(t) and (SPOIL.search(t) or new and not SAFE.search(t)):
                 n['sp'] = [x['id'], x['t'], x['k']]; break
-            e = (n.get('ex') or '').replace('’', "'").replace('‘', "'")
-            if (r.search(e) or r.search(t)) and (new or SPOIL.search(e)): n['ex'] = ''  # the headline is fine, the text might not be
 
 
 def text(s): return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', html.unescape(s or ''))).split())
@@ -691,9 +689,7 @@ def feeds(match):
             cats = ' '.join(e.text or '' for e in it.iter('category')).lower() + ' ' + link.lower()
             k = kind or k2 or ('movie' if re.search(r'movie|film|marvel-movies|dc-movies|entertainment', cats) else 'game')
             if kind and k2 and k2 != kind: k = 'both'
-            short = re.sub(r'\s*(The post .* appeared first on .*|Read more.*|Continue reading.*)$', '', text(desc))
-            if len(short) > 230: short = short[:230].rsplit(' ', 1)[0].rstrip(',;:. ') + '…'
-            items.append(dict(ex=short if len(short) > 30 else '', d=when.date().isoformat(), at=when.isoformat(), k=k, t=t, s='', why=why, score=score, url=link, src=src, img=picture(it, desc)))
+            items.append(dict(d=when.date().isoformat(), at=when.isoformat(), k=k, t=t, s='', why=why, score=score, url=link, src=src, img=picture(it, desc)))
     return items
 
 
