@@ -3992,6 +3992,18 @@
 "trailer": "https://www.youtube.com/watch?v=IfrfJn_-24g",
 "y": "2022"
 },
+"1663850": {
+"genres": [
+"Platform",
+"Adventure",
+"Indie"
+],
+"img": "co39rf",
+"ov": "Replaced is a 2.5D sci-fi retro-futuristic action platformer where you play as R.E.A.C.H. - an artificial intelligence trapped in a human body against its own will. Replaced combines cinematic platforming, pixel art and free-flow action combat set in an alternative 1980's.",
+"ref": 152244,
+"trailer": "https://www.youtube.com/watch?v=cWkOcpZEk4I",
+"y": "2026"
+},
 "1669000": {
 "genres": [
 "Strategy",
@@ -9265,6 +9277,16 @@
 "trailer": "https://www.youtube.com/watch?v=SEJOJ4AUBic",
 "y": "2019"
 },
+"633230": {
+"genres": [
+"Fighting"
+],
+"img": "fwx6dgszjzxuyxegltlh",
+"ov": "Multiplayer battle game based on the Naruto manga and anime, as well as its sequel series about Naruto's son Boruto.",
+"ref": 28175,
+"trailer": "https://www.youtube.com/watch?v=9nsbKNAtwdw",
+"y": "2018"
+},
 "637650": {
 "genres": [
 "Role-playing (RPG)",
@@ -10547,6 +10569,10 @@
 "2026-12-24"
 ],
 "1659420": [
+0,
+"2026-12-24"
+],
+"1663850": [
 0,
 "2026-12-24"
 ],
@@ -12610,6 +12636,10 @@
 0,
 "2026-12-24"
 ],
+"4883590": [
+0,
+"2026-12-24"
+],
 "488790": [
 0,
 "2026-12-24"
@@ -12878,6 +12908,10 @@
 97,
 "2026-12-24"
 ],
+"633230": [
+0,
+"2026-12-24"
+],
 "637650": [
 0,
 "2026-12-24"
@@ -12904,6 +12938,10 @@
 ],
 "653530": [
 89,
+"2026-12-24"
+],
+"655500": [
+0,
 "2026-12-24"
 ],
 "668580": [
