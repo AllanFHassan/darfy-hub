@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '7,37 * * * *'   # twice an hour (GitHub may start it late when busy)
   workflow_dispatch:
+  repository_dispatch:   # the site asks for this when it is opened with old data
+    types: [refresh]
   push:
     branches: [main]
 permissions:

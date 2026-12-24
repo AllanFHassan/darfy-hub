@@ -498,7 +498,105 @@ def next_games(games, cache, db):
     return list(out.values())
 
 
+# ---------- deals: what is on sale on Steam, in US dollars ----------
+def steam_specials(pages=6):
+    """The most popular discounted games right now, in Steam's own order."""
+    out = {}
+    for n in range(pages):
+        q = urllib.parse.urlencode({'query': '', 'start': n * 100, 'count': 100, 'specials': 1, 'category1': 998, 'cc': 'us', 'l': 'english', 'infinite': 1, 'ndl': 1})
+        page = json.loads(get('https://store.steampowered.com/search/results/?' + q)).get('results_html') or ''
+        rows = re.split(r'(?=<a\b[^>]*search_result_row|<a\b[^>]*data-ds-appid)', page)[1:]
+        for r in rows:
+            f = lambda rx: (m := re.search(rx, r, re.S)) and html.unescape(m[1])
+            app, name, now, pct, was = f(r'data-ds-itemkey="App_(\d+)"'), f(r'class="title">(.*?)</span>'), f(r'data-price-final="(\d+)"'), f(r'data-discount="(\d+)"'), f(r'discount_original_price">\s*\$([\d.,]+)')
+            if not (app and name and now and was and int(pct or 0) > 0): continue  # bundles have no app number of their own
+            tip, img = f(r'data-tooltip-html="(.*?)"') or '', f(r'<img src="(https://[^"]+)"')
+            m = re.search(r'(\d+)% of the ([\d,]+)', tip)
+            out.setdefault(int(app), dict(app=int(app), t=re.sub('[™®©]', '', name).strip(), was=round(float(was.replace(',', '')) * 100), now=int(now), pct=int(pct), img=img, rev=int(m[1]) if m else 0, n=int(m[2].replace(',', '')) if m else 0))
+        if not rows: break
+        time.sleep(1)
+    return list(out.values())
+
+
+def steam_prices(apps):
+    """Current price of each Steam number: {number: (full price, price now, percent off)}."""
+    out, apps = {}, sorted(apps)
+    for n in range(0, len(apps), 50):
+        r = json.loads(get(f"https://store.steampowered.com/api/appdetails?appids={','.join(map(str, apps[n:n + 50]))}&cc=us&filters=price_overview")) or {}
+        for a, v in r.items():
+            o = v.get('data') if v.get('success') else None
+            if isinstance(o, dict) and o.get('price_overview', {}).get('currency') == 'USD':
+                o = o['price_overview']; out[int(a)] = (o['initial'], o['final'], o['discount_percent'])
+        time.sleep(1.5)
+    return out
+
+
+def deals(games, cache, db, own):
+    """Everything on sale, plus the exact price of each wishlist, backlog and suggested game."""
+    ids = cache.setdefault('_apps', {})  # game number on IGDB -> its Steam numbers
+    want = {cache[x['id']]['igdb']: x for x in games if cache.get(x['id'], {}).get('igdb')}
+    old = (NOW - dt.timedelta(days=3)).date().isoformat()
+    ask = [i for i in want if str(i) not in ids or (not ids[str(i)][0] and ids[str(i)][1] < old)] if db else []
+    for n in range(0, len(ask), 100):
+        part = ask[n:n + 100]
+        got = db.ask('external_games', f"fields uid,game; where game = ({','.join(map(str, part))}) & external_game_source = 1; limit 500;")
+        for i in part: ids[str(i)] = [sorted({int(g['uid']) for g in got if g.get('game') == i and str(g.get('uid', '')).isdigit()}), TODAY]
+    rows = steam_specials()
+    back = cache.setdefault('_games', {})  # Steam number -> [game number on IGDB, cover]
+    ask = [d['app'] for d in rows if str(d['app']) not in back] if db else []
+    for n in range(0, len(ask), 200):
+        part = ask[n:n + 200]
+        got = db.ask('external_games', "fields uid,game.cover.image_id,game.name; where uid = (" + ','.join(f'"{a}"' for a in part) + ") & external_game_source = 1; limit 500;")
+        for a in part: back[str(a)] = 0
+        for g in got:
+            if isinstance(g.get('game'), dict): back[str(g['uid'])] = [g['game']['id'], (g['game'].get('cover') or {}).get('image_id', '')]
+    for d in rows:
+        b = back.get(str(d['app']))
+        if b:
+            d['ref'] = b[0]
+            if b[1]: d['img'] = f'https://images.igdb.com/igdb/image/upload/t_cover_big/{b[1]}.jpg'
+    here, names = {d['app']: d for d in rows}, {norm(d['t']): d['app'] for d in rows}
+    mine = {}
+    for x in games:
+        g = cache.get(x['id'], {}).get('igdb')
+        a = [own[x['id']]] if own.get(x['id']) else (ids.get(str(g)) or [[]])[0]
+        if not a and norm(x['t']) in names: a = [names[norm(x['t'])]]
+        if a: mine[x['id']] = a
+    price = steam_prices({a for v in mine.values() for a in v})
+    for x in games:
+        got = [(price[a][0], a) for a in mine.get(x['id'], []) if a in price]
+        if not got: continue
+        a = max(got)[1]; was, now, pct = price[a]  # the game itself costs more than a soundtrack listed beside it
+        if pct <= 0: continue
+        d = here.setdefault(a, dict(app=a, t=x['t']))
+        d.update(was=was, now=now, pct=pct, id=x['id'])
+        if x.get('img'): d['img'] = x['img']
+        if cache.get(x['id'], {}).get('igdb'): d['ref'] = cache[x['id']]['igdb']
+    return dict(at=NOW.isoformat(), steam=list(here.values()), found=len(mine), priced=len(price))
+
+
 # ---------- news ----------
+SAFE = re.compile(r'box office|billion|million|record|surpass|tickets?|trailer|teaser|poster|streaming|release date|delay|patch|performance|sells|sold|copies', re.I)
+SPOIL = re.compile(r"\b(ending|explain\w*|dies|dead|deaths?|kill\w*|cameos?|post-?credits?|spoil\w*|finale|twist|fate|leak\w*|final (?:shot|scene|boss)|true identity)\b", re.I)
+
+
+def spoilers(news, lib, extra):
+    """Marks stories that may give away something the person hasn't finished. The site hides them until it's logged."""
+    fresh = (NOW - dt.timedelta(days=150)).date().isoformat()
+    watch = []
+    for x in lib:
+        if x['st'] not in ('Want to watch', 'Backlog', 'Playing', 'Wishlist') or x.get('sn'): continue
+        out = bool(x.get('date')) and x['date'] <= TODAY
+        words = [x['t']] + [w for e in extra if norm(e['t']) == norm(x['t']) for w in e.get('words', [])]
+        if len(norm(x['t'])) > 5: watch.append((x, out and x['date'] >= fresh, re.compile(r'(?<!\w)(' + '|'.join(map(re.escape, words)) + r')(?!\w)', re.I)))
+    for n in news:
+        n.pop('sp', None)
+        t = n['t'].replace('’', "'").replace('‘', "'")
+        for x, new, r in watch:
+            if r.search(t) and (SPOIL.search(t) or new and not SAFE.search(t)):
+                n['sp'] = [x['id'], x['t'], x['k']]; break
+
+
 def text(s): return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', html.unescape(s or ''))).split())
 
 
@@ -580,7 +678,7 @@ def main():
         if x.get('ref'): c.setdefault('tmdb' if x['k'] == 'movie' else 'igdb', x['ref'])
     films, games = [x for x in lib if x['k'] == 'movie'], [x for x in lib if x['k'] == 'game']
     more = lambda k: [x for x in steps.values() if x['k'] == k]
-    status = {}
+    status, sale = {}, {}
 
     def run(rows, fn, *a):
         bad = 0
@@ -606,6 +704,7 @@ def main():
         if cache.get('_cat_' + part) != TODAY: jobs.append((part + ' catalog', on, lambda part=part, fn=fn: (catalog(part, fn()), cache.__setitem__('_cat_' + part, TODAY))))
     ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
     jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
+             ('deals', True, lambda: sale.update(deals([x for x in games if not seen(x) and x['st'] != 'Dropped'] + cache.get('_recg', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {})))),
              ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []), cache))]
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
@@ -673,13 +772,17 @@ def main():
             else: st.update({k: v for k, v in cache.get(f"s-{n['k'][0]}-{slug(st['t'])}-{st.get('y') or ''}", {}).items() if k in ('img', 'imdb', 'hrs', 'mins') and v})
     paths.sort(key=lambda n: (n['d'] or '9999', n['t']))
     news = merge_news(old, feeds(matcher(lib, taste)), cur.get('news', []))
+    spoilers(news, lib, cur.get('spoilers', []))
     out = dict(updated=TODAY, at=NOW.isoformat(), status=status, picks=picks, news=news, releases=sorted((r for r in rel.values() if r['d'] >= TODAY), key=lambda r: r['d']),
-               later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib,
+               later=cur.get('later', ''), scores=cur.get('scores', []), next=paths, list=lib, sales=[x for x in cur.get('sales', []) if x['to'] >= TODAY],
                soon=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k)}) for x in cache.get('_soonf', []) + cache.get('_soong', [])
                      if (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no and (cache.get(x['id'], {}).get('date') or '9') >= TODAY],
                ideas=[dict({k: v for k, v in x.items() if k not in ('st', 'r')}, **{k: cache[x['id']][k] for k in extra if cache.get(x['id'], {}).get(k) and k not in ('date', 'datekind')}) for x in ideas()
                       if x['id'] in cache and (x['k'], norm(x['t'])) not in names and (x['k'], norm(x['t'])) not in no
                       and cache[x['id']].get('imdb', 10) >= 7.1])
+    if len(sale.get('steam', [])) > 20:  # a failed or empty answer keeps the last good prices
+        (ROOT / 'site' / 'deals.json').write_text(json.dumps(sale, ensure_ascii=False, separators=(',', ':')).replace('},{', '},\n{'), 'utf8')
+        log('deals', len(sale['steam']), 'found', sale['found'], 'priced', sale['priced'])
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), 'utf8')
     (DATA / 'cache.json').write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), 'utf8')
     (DATA / 'news.json').write_text(json.dumps([n for n in news if n.get('src')], ensure_ascii=False, indent=0), 'utf8')

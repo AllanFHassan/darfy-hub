@@ -1070,5 +1070,63 @@
     }
    ]
   }
+ ],
+ "sales": [
+  {
+   "store": "Steam",
+   "name": "Steam Winter Sale",
+   "from": "2026-12-17",
+   "to": "2027-01-04",
+   "url": "https://store.steampowered.com/specials",
+   "note": "Ends at 19:00"
+  },
+  {
+   "store": "PlayStation",
+   "name": "PlayStation Holiday Sale",
+   "from": "2026-12-21",
+   "to": "2027-01-20",
+   "url": "https://store.playstation.com/en-dk/pages/deals",
+   "note": "Many of the big deals end on 8 January"
+  },
+  {
+   "store": "Steam",
+   "name": "Steam Spring Sale",
+   "from": "2027-03-18",
+   "to": "2027-03-25",
+   "url": "https://store.steampowered.com/specials",
+   "note": ""
+  },
+  {
+   "store": "Steam",
+   "name": "Steam Summer Sale",
+   "from": "2027-06-24",
+   "to": "2027-07-08",
+   "url": "https://store.steampowered.com/specials",
+   "note": ""
+  }
+ ],
+ "spoilers": [
+  {
+   "t": "Avengers: Doomsday",
+   "words": [
+    "Doomsday",
+    "Secret Wars",
+    "Doctor Doom",
+    "Doom",
+    "Russos",
+    "Russo",
+    "Marvel",
+    "MCU",
+    "Multiverse",
+    "Avengers"
+   ]
+  },
+  {
+   "t": "Dune: Part Three",
+   "words": [
+    "Dune",
+    "Paul Atreides"
+   ]
+  }
  ]
 }
