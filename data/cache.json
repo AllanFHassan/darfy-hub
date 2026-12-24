@@ -2440,6 +2440,52 @@
 "_basics": "2026-12-23",
 "_cat_game": "2026-12-24",
 "_cat_movie": "2026-12-24",
+"_cine": [
+{
+"id": "w-you-can-see-everything",
+"k": "movie",
+"out": "2026-11-19",
+"r": 0,
+"ref": 1765072,
+"st": "",
+"t": "You Can See Everything",
+"y": "2026"
+},
+{
+"id": "r-m-891621",
+"k": "movie",
+"out": "2026-11-26",
+"r": 0,
+"ref": 891621,
+"st": "",
+"t": "Wild Horse Nine",
+"why": "You often love thriller and crime",
+"y": "2026"
+},
+{
+"id": "r-m-1381273",
+"k": "movie",
+"out": "2026-11-19",
+"r": 0,
+"ref": 1381273,
+"st": "",
+"t": "Paper Tiger",
+"why": "You often love drama and thriller",
+"y": "2026"
+},
+{
+"id": "r-m-1452168",
+"k": "movie",
+"out": "2026-12-03",
+"r": 0,
+"ref": 1452168,
+"st": "",
+"t": "Behemoth!",
+"why": "You often love drama",
+"y": "2026"
+}
+],
+"_cine_at": "2026-12-24T06:23:53.237249+00:00",
 "_info": {
 "1004640": {
 "critics": 90,
@@ -4701,6 +4747,18 @@
 "trailer": "https://www.youtube.com/watch?v=WvcwgUQgRFI",
 "y": "2015"
 },
+"209000": {
+"critics": 71,
+"genres": [
+"Hack and slash/Beat 'em up",
+"Adventure"
+],
+"img": "co1nmd",
+"ov": "Batman: Arkham Origins features an expanded Gotham City and introduces an original prequel storyline occurring several years before the events of Batman: Arkham Asylum and Batman: Arkham City.",
+"ref": 2003,
+"trailer": "https://www.youtube.com/watch?v=9pnK8akbd2M",
+"y": "2013"
+},
 "2101960": {
 "critics": 80,
 "genres": [
@@ -5105,6 +5163,18 @@
 "ref": 279661,
 "trailer": "https://www.youtube.com/watch?v=O3syM4tV8Xw",
 "y": "2025"
+},
+"2250600": {
+"genres": [
+"Role-playing (RPG)",
+"Strategy",
+"Turn-based strategy (TBS)"
+],
+"img": "co6o1e",
+"ov": "The next chapter in the Disgaea saga. In Disgaea 7, the story is set in a world called \"Hinomoto Netherworld Cluster,\" which is inspired by Japanese culture.",
+"ref": 214530,
+"trailer": "https://www.youtube.com/watch?v=HpH-xFGvKtU",
+"y": "2023"
 },
 "2254990": {
 "genres": [
@@ -6402,6 +6472,18 @@
 "ref": 335439,
 "trailer": "https://www.youtube.com/watch?v=cFwqxoF7MwM",
 "y": "2025"
+},
+"2975950": {
+"genres": [
+"Role-playing (RPG)",
+"Strategy",
+"Turn-based strategy (TBS)"
+],
+"img": "co9ko9",
+"ov": "In a Mana-infused land, a dark force led by the enigmatic Shadwyn threatens Neokos. Bring your party of adventurers together across perilous realms in this Turn-Based Tactical RPG based on the SRD 5e ruleset. You make the choices, dice decide your destiny.",
+"ref": 325589,
+"trailer": "https://www.youtube.com/watch?v=0Duk0BZMN2Y",
+"y": "2026"
 },
 "2988580": {
 "critics": 88,
@@ -9685,6 +9767,10 @@
 0,
 "2026-12-24"
 ],
+"1154030": [
+0,
+"2026-12-24"
+],
 "1158160": [
 0,
 "2026-12-24"
@@ -10113,6 +10199,10 @@
 0,
 "2026-12-24"
 ],
+"1629520": [
+75,
+"2026-12-24"
+],
 "1631270": [
 0,
 "2026-12-24"
@@ -10501,6 +10591,10 @@
 0,
 "2026-12-24"
 ],
+"209000": [
+74,
+"2026-12-24"
+],
 "209160": [
 68,
 "2026-12-24"
@@ -10555,6 +10649,14 @@
 ],
 "2138710": [
 81,
+"2026-12-24"
+],
+"2138720": [
+0,
+"2026-12-24"
+],
+"2141730": [
+0,
 "2026-12-24"
 ],
 "2142790": [
@@ -10682,6 +10784,10 @@
 "2026-12-24"
 ],
 "2246340": [
+0,
+"2026-12-24"
+],
+"2250600": [
 0,
 "2026-12-24"
 ],
@@ -10969,6 +11075,10 @@
 88,
 "2026-12-24"
 ],
+"262060": [
+84,
+"2026-12-24"
+],
 "2622380": [
 0,
 "2026-12-24"
@@ -11105,6 +11215,10 @@
 0,
 "2026-12-24"
 ],
+"2835570": [
+0,
+"2026-12-24"
+],
 "2840770": [
 0,
 "2026-12-24"
@@ -11225,6 +11339,10 @@
 0,
 "2026-12-24"
 ],
+"2975950": [
+0,
+"2026-12-24"
+],
 "2988580": [
 0,
 "2026-12-24"
@@ -11294,6 +11412,10 @@
 "2026-12-24"
 ],
 "3079210": [
+0,
+"2026-12-24"
+],
+"3097560": [
 0,
 "2026-12-24"
 ],
@@ -11635,6 +11757,10 @@
 ],
 "3722330": [
 0,
+"2026-12-24"
+],
+"373420": [
+94,
 "2026-12-24"
 ],
 "374320": [
@@ -12555,6 +12681,10 @@
 ],
 "892970": [
 89,
+"2026-12-24"
+],
+"8930": [
+90,
 "2026-12-24"
 ],
 "8980": [
@@ -29712,6 +29842,28 @@
 "trailer": "https://www.youtube.com/watch?v=u7LPjmId2ZM",
 "tt": "tt22379462"
 },
+"r-m-1078446": {
+"at": "2026-12-24T06:23:53.237249+00:00",
+"col": 1078456,
+"date": "2026-12-03",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+76927,
+"Tommy Wirkola"
+]
+],
+"genres": [
+"Action",
+"Comedy"
+],
+"img": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+"mins": 110,
+"ov": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+"tmdb": 1078446,
+"trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+"tt": "tt32432428"
+},
 "r-m-1119449": {
 "at": "2026-12-23T06:42:54.583040+00:00",
 "col": null,
@@ -30919,6 +31071,29 @@
 "trailer": "https://www.youtube.com/watch?v=RLQXZNscfcY",
 "tt": "tt8382400"
 },
+"r-m-1381273": {
+"at": "2026-12-24T06:23:53.237249+00:00",
+"col": null,
+"date": "2026-11-19",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+20561,
+"James Gray"
+]
+],
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+"mins": 115,
+"ov": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+"tmdb": 1381273,
+"trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+"tt": "tt34385689"
+},
 "r-m-1383500": {
 "at": "2026-12-24T00:44:12.730487+00:00",
 "cast": [
@@ -31534,6 +31709,28 @@
 "tmdb": 1442761,
 "trailer": "https://www.youtube.com/watch?v=J1rximt1bEQ",
 "tt": "tt37360759"
+},
+"r-m-1452168": {
+"at": "2026-12-24T06:23:53.237249+00:00",
+"col": null,
+"date": "2026-12-03",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+19242,
+"Tony Gilroy"
+]
+],
+"genres": [
+"Music",
+"Drama"
+],
+"img": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+"mins": 127,
+"ov": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+"tmdb": 1452168,
+"trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
+"tt": "tt36415529"
 },
 "r-m-1461519": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -32370,6 +32567,28 @@
 "ov": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
 "tmdb": 1511780,
 "tt": "tt34888026"
+},
+"r-m-1514026": {
+"at": "2026-12-24T06:23:53.237249+00:00",
+"col": null,
+"date": "2026-12-03",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+1232064,
+"Casper Kelly"
+]
+],
+"genres": [
+"Horror",
+"Comedy",
+"Fantasy"
+],
+"img": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+"mins": 96,
+"ov": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+"tmdb": 1514026,
+"tt": "tt37281055"
 },
 "r-m-1517333": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -36146,6 +36365,29 @@
 "trailer": "https://www.youtube.com/watch?v=ejm0XvT3rB8",
 "tt": "tt0120863",
 "votes": 215464
+},
+"r-m-891621": {
+"at": "2026-12-24T06:23:53.237249+00:00",
+"col": null,
+"date": "2026-11-26",
+"datekind": "Danish cinemas",
+"dirs": [
+[
+54472,
+"Martin McDonagh"
+]
+],
+"genres": [
+"Comedy",
+"Crime",
+"Thriller"
+],
+"img": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+"mins": 117,
+"ov": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+"tmdb": 891621,
+"trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
+"tt": "tt15799564"
 },
 "r-m-920708": {
 "at": "2026-12-24T00:44:12.730487+00:00",
@@ -46235,7 +46477,7 @@
 "votes": 445442
 },
 "w-nausica-of-the-valley-of-the-wind": {
-"at": "2026-12-23T06:15:31.473901+00:00",
+"at": "2026-12-24T06:23:53.237249+00:00",
 "tv": null
 },
 "w-neighbors": {
@@ -48519,7 +48761,7 @@
 "votes": 1618376
 },
 "w-school-of-rock": {
-"at": "2026-12-23T06:15:31.473901+00:00",
+"at": "2026-12-24T06:23:53.237249+00:00",
 "tv": null
 },
 "w-scooby-doo": {
