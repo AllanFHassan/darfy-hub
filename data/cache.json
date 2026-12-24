@@ -6124,6 +6124,18 @@
 "trailer": "https://www.youtube.com/watch?v=Yu32OisFgWI",
 "y": "2016"
 },
+"2742830": {
+"genres": [
+"Strategy",
+"Turn-based strategy (TBS)",
+"Indie"
+],
+"img": "coab4k",
+"ov": "It's time to raise Hell in Heaven! Monster Train returns with all new clans, new enemy factions, new challenges, new modes and more! Defend your Pyre in the classic three-tiered, vertical gameplay that made the original roguelike deckbuilder a hit.",
+"ref": 332273,
+"trailer": "https://www.youtube.com/watch?v=9um2KbFwHq8",
+"y": "2025"
+},
 "2753970": {
 "critics": 84,
 "genres": [
@@ -10922,6 +10934,10 @@
 0,
 "2026-12-24"
 ],
+"2320980": [
+0,
+"2026-12-24"
+],
 "2322010": [
 90,
 "2026-12-24"
@@ -11276,6 +11292,10 @@
 ],
 "271590": [
 96,
+"2026-12-24"
+],
+"2742830": [
+87,
 "2026-12-24"
 ],
 "2753970": [
