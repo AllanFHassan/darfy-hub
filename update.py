@@ -531,7 +531,7 @@ def steam_prices(apps):
     return out
 
 
-def deals(games, cache, db, own):
+def deals(games, cache, db, own, lib):
     """Everything on sale, plus the exact price of each wishlist, backlog and suggested game."""
     ids = cache.setdefault('_apps', {})  # game number on IGDB -> its Steam numbers
     want = {cache[x['id']]['igdb']: x for x in games if cache.get(x['id'], {}).get('igdb')}
@@ -572,6 +572,12 @@ def deals(games, cache, db, own):
         d.update(was=was, now=now, pct=pct, id=x['id'])
         if x.get('img'): d['img'] = x['img']
         if cache.get(x['id'], {}).get('igdb'): d['ref'] = cache[x['id']]['igdb']
+    by = {cache.get(x['id'], {}).get('igdb'): x['id'] for x in lib if cache.get(x['id'], {}).get('igdb')}
+    said = {norm(x['t']): x['id'] for x in lib}
+    for d in here.values():  # recognise everything in the library, whatever Steam calls it
+        if not d.get('id'):
+            i = by.get(d.get('ref')) or said.get(norm(d['t']))
+            if i: d['id'] = i
     return dict(at=NOW.isoformat(), steam=list(here.values()), found=len(mine), priced=len(price))
 
 
@@ -704,7 +710,7 @@ def main():
         if cache.get('_cat_' + part) != TODAY: jobs.append((part + ' catalog', on, lambda part=part, fn=fn: (catalog(part, fn()), cache.__setitem__('_cat_' + part, TODAY))))
     ideas = lambda: cache.get('_recf', []) + cache.get('_recg', [])
     jobs += [('playtime', cid and sec, lambda: playtime(games + more('game') + cache.get('_recg', []), cache, IGDB(cid, sec))),
-             ('deals', True, lambda: sale.update(deals([x for x in games if not seen(x) and x['st'] != 'Dropped'] + cache.get('_recg', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {})))),
+             ('deals', True, lambda: sale.update(deals([x for x in games if not seen(x) and x['st'] != 'Dropped'] + cache.get('_recg', []), cache, IGDB(cid, sec) if cid and sec else None, cur.get('steam', {}), games))),
              ('imdb', True, lambda: imdb(films + more('movie') + cache.get('_recf', []), cache))]
     if cache.get('_next') != TODAY:  # once a day is plenty
         def fresh(name, fn): cache[name] = fn()
