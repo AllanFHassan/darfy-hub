@@ -1,17 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Queue</title>
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-title" content="Queue"><meta name="theme-color" content="#1f2023"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-title" content="Queue"><meta name="theme-color" content="#000"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
-<link rel="preload" href="fonts/text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Schibsted;src:url(fonts/text.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:Schibsted;src:url(fonts/text-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
-/* Charcoal, white and one grey. Posters bring the colour. */
 :root{color-scheme:dark;--bg:light-dark(#fff,#1f2023);--ink:light-dark(#000,#f1f1f2);--dim:light-dark(#646464,#a9abb1);--line:light-dark(#e4e4e4,#37393e);--field:light-dark(#f3f3f3,#2c2e32);--side:max(20px,calc((100vw - 1160px)/2))}
 :root[data-mode=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Schibsted,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ol{margin:0}h2{font-size:26px;line-height:1.2;font-weight:600;letter-spacing:-.015em}h3{font-size:16px;line-height:1.35;font-weight:600}b,strong{font-weight:600}
 a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:var(--dim)}h3 a{text-decoration:none}h3 a:hover{text-decoration:underline}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
@@ -73,9 +70,100 @@ header{top:env(safe-area-inset-top,0px)}body{padding-top:env(safe-area-inset-top
 [data-see],[data-open]{cursor:pointer}.lnk{all:unset;cursor:pointer;font:inherit;color:inherit}@media(hover:hover){[data-see]:hover .lnk,.lnk:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}.lnk:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
 button.tix{background:none;padding:0;min-height:0;text-align:left;font-weight:400;border-radius:4px}
 .ext{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:var(--field);text-decoration:none;font-weight:500}.ext.go{background:var(--ink)}#dlg .btns{margin-top:18px}#dlg .lead{margin-bottom:10px}#dlg{overscroll-behavior:contain}html:has(dialog[open]){overflow:hidden}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+/* ---------- shapes, glass bar, tab bar on phones, sheets ---------- */
+:root{--gut:max(20px,calc((100vw - 1160px)/2));--side:var(--gut);--acc:#0071e3;--onacc:#fff;--r:18px;
+ --glass:rgba(255,255,255,.62);--edge:inset 0 1px 1px rgba(255,255,255,.9),inset 0 -1px 1px rgba(255,255,255,.35),0 0 0 .5px rgba(0,0,0,.08),0 10px 34px rgba(0,0,0,.13);--lit:#fff;--litink:#1d1d1f}
+body{font-family:-apple-system,"SF Pro Text",Inter,system-ui,sans-serif;font-size:16px}
+h1,h2{font-weight:700;letter-spacing:-.025em}h2{font-size:28px}
+.pic{border-radius:14px}.rel .pic,.steps .pic,.mon .pic,#hits .pic{border-radius:8px}.deal .pic{border-radius:10px}
+button,input,select,.ext{border-radius:999px}button,.ext{padding:0 18px;font-weight:600}
+.go,.ext.go{background:var(--acc);color:var(--onacc)}
+.lnk,.card,button.tix,#sales button,#hits button{border-radius:var(--r)}.lnk{border-radius:4px}
+#sales button{padding:16px 20px}
+button:not(:disabled){transition:transform .18s cubic-bezier(.3,1.6,.6,1),background-color .2s}
+button:not(.lnk):active{transform:scale(.96)}
+.pic{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+@media(hover:hover){.tix:hover .pic,.card:hover .pic,.idea:hover .pic{transform:scale(1.03)}}
+header{top:calc(12px + env(safe-area-inset-top,0px));margin:12px auto 0;width:min(1160px,calc(100vw - 32px));padding:0 10px 0 22px;border:0;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(190%);backdrop-filter:blur(22px) saturate(190%);box-shadow:var(--edge);min-height:60px;gap:0 20px}
+nav{gap:2px;justify-content:center}nav a{line-height:42px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;color:var(--ink);opacity:.78}nav a svg{display:none}
+nav a[aria-current]{box-shadow:none;opacity:1;color:var(--acc);background:color-mix(in srgb,var(--acc) 13%,transparent)}
+.seg{flex-wrap:nowrap;gap:2px;padding:3px;border-radius:999px;background:var(--field);overflow-x:auto;scrollbar-width:none;max-width:100%;width:fit-content}
+.seg button,.ctl .seg button,.kinds button{min-height:38px;padding:0 15px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:0;color:var(--ink);opacity:.8;flex:none}.ctl .seg{gap:0}
+.seg.seg.seg button[aria-pressed=true]{background:var(--lit);color:var(--litink);opacity:1;box-shadow:0 1px 1px rgba(0,0,0,.06),0 3px 10px rgba(0,0,0,.12)}
+.kinds button{font-size:18px;min-height:42px;padding:0 20px}
+dialog{border:0;border-radius:32px;box-shadow:0 30px 90px rgba(0,0,0,.4)}dialog::backdrop{background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}#dlg .x{background:var(--field);right:14px;top:14px}
+#dlg .edit{align-items:center}
+@media(max-width:1080px){
+ header,header:has(nav){background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;grid-template-columns:auto 1fr;padding:0;min-height:0;gap:12px}
+ h1,.ctl .seg{background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(190%);backdrop-filter:blur(22px) saturate(190%);box-shadow:var(--edge)}
+ h1{border-radius:999px;padding:0 18px;height:46px;display:grid;place-items:center;font-size:20px}h1 svg{height:16px}.ctl{justify-self:end}.ctl .seg{padding:3px}.ctl .seg button{min-height:40px;padding:0 13px}
+ nav{position:fixed;z-index:6;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(560px,calc(100vw - 20px));margin:0;padding:5px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(190%);backdrop-filter:blur(24px) saturate(190%);box-shadow:var(--edge);display:grid;grid-template-columns:repeat(7,1fr);gap:0;overflow:hidden}
+ nav a{display:grid;justify-items:center;gap:2px;line-height:1.2;font-size:10.5px;letter-spacing:-.01em;padding:7px 0 6px;white-space:nowrap}nav a svg{display:block;width:23px;height:23px}
+ body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:700px){h2{font-size:24px}:root #hmon h2::after,:root #hcin h2::after,:root :is(#p-home>.band:has(#picks)) h2::after{content:none!important}
+ dialog{margin:auto 0 0;width:100vw;max-width:none;border-radius:32px 32px 0 0}.deal{gap:12px}.head{margin-bottom:16px}#list{gap:22px 12px}}
+header .seg:not(:has(button:not([hidden]))){display:none}
+@media(max-width:700px){#q{flex:1 1 100%}}
+/* ---------- the look: white and blue by day, black and navy by night ---------- */
+:root{--panel:#fff;--bg:#fff;--ink:#1d1d1f;--dim:#6b6b70;--line:#e8e8ed;--field:#f2f2f5;--card:0 0 0 .5px rgba(0,0,0,.05),2px 6px 22px rgba(0,0,0,.1)}
+:root body{background:linear-gradient(#e9f3ff,#fff 620px) no-repeat #fff}
+:root #p-home h2,:root main:not(#p-home) .head h2{font-size:clamp(25px,3.1vw,34px)}
+:root #p-home h2::after{color:var(--dim);font-weight:700}
+:root #hmon h2::after{content:". Everything in one list."}:root #hcin h2::after{content:". Ready when you are."}
+:root #p-home>.band:first-child h2{font-size:clamp(32px,5vw,52px);line-height:1.06}
+:root #p-home>.band:first-child h2::after{content:". What you’re waiting for."}
+:root :is(#p-home>.band:has(#picks)) h2::after{content:". From what you love."}
+:root :is(.mon,#scores,.rel,.path,#start,.picks article,.news article,.tonight,.deal){border:0}
+:root :is(.picks article,.news article,.deal,#start,.path,.tonight){background:var(--panel);border-radius:24px;box-shadow:var(--card);padding:20px}
+:root :is(.picks,.news,.deals){gap:20px}:root #paths{display:grid;gap:20px}
+:root .mon,:root .rel{background:var(--panel);border-radius:24px;box-shadow:var(--card);padding:8px 22px;max-width:none}
+:root .stats .num{color:var(--acc);font-size:48px;font-weight:700}
+:root #sales button{border:0;box-shadow:var(--card)}:root #sales [aria-pressed=true]{box-shadow:0 0 0 2px var(--acc)}
+:root a.dim{color:var(--acc);text-decoration:none;font-size:16px}
+:root :is(.imdb,.meta){color:var(--dim)}:root .off{color:#d4351c;font-weight:600}
+/* night: true black with a blue glow, never charcoal */
+:root[data-mode=dark]{--bg:#000;--ink:#f5f7ff;--dim:#a3aec6;--line:rgba(150,180,255,.15);--field:rgba(140,172,255,.16);--panel:#0c1326;--acc:#2f8fff;--onacc:#fff;--lit:#f5f7ff;--litink:#0a1020;
+ --card:inset 0 1px 0 rgba(190,212,255,.16),0 0 0 .5px rgba(150,185,255,.2),0 14px 34px rgba(0,0,0,.55);
+ --glass:rgba(16,26,54,.55);--edge:inset 0 1px 1px rgba(205,222,255,.4),inset 0 -1px 1px rgba(205,222,255,.12),0 0 0 .5px rgba(150,185,255,.2),0 12px 36px rgba(0,0,0,.5)}
+:root[data-mode=dark] body{background:radial-gradient(70% 640px at 18% 0,#0f3f9c,transparent 72%),radial-gradient(60% 560px at 92% 0,#0a5f8f,transparent 70%),#000;background-repeat:no-repeat}
+html:root[data-mode=dark]{background:#000}
+:root[data-mode=dark] .go,:root[data-mode=dark] .ext.go{background:#0a6fe8}
+:root[data-mode=dark] nav a[aria-current]{color:#fff;background:#0a6fe8}
+:root[data-mode=dark] :is(a.dim,.stats .num){color:#5aa9ff}
+:root[data-mode=dark] .off{color:#ff8a70}
+:root[data-mode=dark] dialog{background:var(--panel);box-shadow:var(--card)}
+:root[data-mode=dark] .pic{background:#17233f}
+:root[data-mode=dark] select option{background:#0c1326;color:#fff}
+:root #mode{display:grid;margin:0;border-radius:999px;min-height:44px}
+@media(max-width:1080px){:root .ctl{gap:8px}:root #mode{width:46px;height:46px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(190%);backdrop-filter:blur(22px) saturate(190%);box-shadow:var(--edge)}}
+@media(max-width:420px){:root h1{padding:0 14px;font-size:18px}:root .ctl .seg button{padding:0 10px;font-size:14px}:root header{gap:8px;width:calc(100vw - 24px)}}
+/* ---------- Home is a grid of tiles, each tile holds its rows flat ---------- */
+:root[data-mode=light] body{background:linear-gradient(#d6e9ff,#eef6ff 700px) no-repeat #eef6ff}
+:root #p-home:not([hidden]){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;padding:16px var(--gut) 0;grid-auto-flow:dense}
+:root #p-home>.band{--side:28px;margin:0;padding:26px var(--side);border-radius:32px;overflow:clip;background:var(--panel);box-shadow:var(--card);grid-column:span 6}
+:root #p-home>:is(#hmon,.band:has(#tonight),#hcin,#hdeal){grid-column:span 3}
+:root #hmon{order:1}:root #p-home>.band:has(#tonight){order:2}:root #hcin{order:3}:root #hdeal{order:4}:root #p-home>.band:has(#picks){order:5}:root #p-home>.band:has(#stats){order:6}
+:root #p-home>#hcin:has(+#hdeal[hidden]),:root #p-home>#hcin[hidden]+#hdeal{grid-column:span 6}
+:root #p-home>.band.band h2{font-size:clamp(23px,2.3vw,28px)}:root #p-home>.band.band:first-child h2{font-size:clamp(28px,3.9vw,42px)}
+:root #p-home>:is(#hmon,#hcin) h2::after{content:none}
+:root #p-home :is(.mon,.deal,.tonight,.picks article){background:none;box-shadow:none;border-radius:0;padding:0}
+:root #p-home .mon li:first-child{border-top:0}:root #p-home .mon li{grid-template-columns:46px 40px 1fr}:root #hmon .d{color:var(--acc);font-size:24px;font-weight:700}
+:root #p-home .deals{gap:0 36px}:root #p-home #hdl .deal{padding:12px 0}:root #p-home .picks{gap:28px 36px}
+:root .shelf .tix:nth-child(n){width:172px}:root #shelf .tix:first-child{width:232px}:root .shelf .pic{box-shadow:0 8px 20px rgba(0,0,0,.22)}:root .shelf{gap:20px;padding-bottom:6px}:root #shelf{padding-bottom:0}
+:root #shelf .tix>div:last-child{height:92px}
+:root .tonight{grid-template-columns:min(42%,226px) 1fr;margin-top:26px}:root .tonight h3{font-size:24px;line-height:1.2}@media(min-width:821px){:root .tonight p{-webkit-line-clamp:6}}
+@media(max-width:820px){:root #p-home>.band.band{grid-column:1/-1!important}}
+@media(max-width:700px){:root #p-home:not([hidden]){gap:14px;padding-inline:12px}:root #p-home>.band{--side:20px;border-radius:28px;padding-block:22px}:root .tonight{grid-template-columns:104px 1fr;margin-top:0}:root .shelf .tix:nth-child(n){width:140px}:root #shelf .tix:first-child{width:204px}}
+@media(max-width:700px){.kinds button{font-size:16px;padding:0 13px}.head{column-gap:10px}.stats .num.num{font-size:34px}#addo{padding:0 15px}}
+body{display:flow-root}
+/* on the home screen of an iPhone the clock is always white, so it gets a dark glass strip */
+body::before{background:rgba(6,24,66,.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}:root[data-mode=dark] body::before{background:rgba(2,9,28,.6)}
 </style><script>{let m;try{m=localStorage.getItem('mode')}catch{}document.documentElement.dataset.mode=m==='light'?'light':'dark'}</script></head><body>
 <header><h1><a href="#home"><svg viewBox="0 0 20 18" fill="currentColor" aria-hidden="true"><path d="M0 0h8v18H0zM10 5h5v13h-5zM17 9h3v9h-3z"/></svg>Queue</a></h1>
-<nav aria-label="Pages"><a href="#home">Home</a><a href="#next">Next up</a><a href="#news">News</a><a href="#dates">Dates</a><a href="#discover">Discover</a><a href="#deals">Deals</a><a href="#library">Library</a></nav>
+<nav aria-label="Pages"><a href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5.5v-5.500h-5V20H4z"/></svg>Home</a><a href="#next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 5l9 7-9 7zM18.500 5v14"/></svg>Next up</a><a href="#news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-3 2M7.500 9h6M7.500 12.500h6"/></svg>News</a><a href="#dates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8.500 3.500V7M15.500 3.500V7"/></svg>Dates</a><a href="#discover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="m15.500 8.500-2 5-5 2 2-5z"/></svg>Discover</a><a href="#deals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12.500V4h8.500l8 8-8.500 8.500zM8.300 8.300h.01"/></svg>Deals</a><a href="#library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4.500 4v16M9 4v16M13 4.500l5.500 15.500"/></svg>Library</a></nav>
 <div class="ctl"><div class="seg" role="group" aria-label="Show"><button data-f="all" aria-pressed="true">All</button><button data-f="movie" aria-pressed="false">Movies</button><button data-f="game" aria-pressed="false">Games</button></div><button id="mode" type="button"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg></button></div></header>
 <p id="sub" role="status">Loading…</p>
 <main id="p-home"><section class="band"><div class="head"><h2>Coming soon</h2></div><div class="shelf" id="shelf" tabindex="0" aria-label="Next releases"></div></section>
@@ -257,7 +345,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button,a,[
  else if(b.id==='csv')csv()
  else if(b.id==='mode'){R.dataset.mode=R.dataset.mode==='dark'?'light':'dark';lab();try{localStorage.setItem('mode',R.dataset.mode)}catch{}}});
 $('dlg').addEventListener('change',e=>{const id=$('dlg').dataset.id;const v=e.target.value,x=byId[id],t=today();let p;if(e.target.id==='ds')p={status:v,...(DONE.includes(v)&&!x.on&&!DONE.includes(x.status)?{on:t}:{})};if(e.target.id==='dr')p={rating:+v};if(e.target.id==='don')p={on:v,...(v&&!DONE.includes(x.status)?{status:x.kind==='game'?'Finished':'Watched'}:{})};if(p)save(id,p).then(k=>{const y=byId[id];if(!k||!y)return;$('dsaved').textContent='Saved.';$('ds').value=y.status;$('don').value=y.on||''})});
-const R=document.documentElement,lab=()=>{const t=R.dataset.mode==='dark'?'Switch to light mode':'Switch to dark mode';$('mode').title=t;$('mode').setAttribute('aria-label',t);document.querySelector('[name=theme-color]').content=R.dataset.mode==='dark'?'#1f2023':'#fff'};lab();
+const R=document.documentElement,lab=()=>{const t=R.dataset.mode==='dark'?'Switch to light mode':'Switch to dark mode';$('mode').title=t;$('mode').setAttribute('aria-label',t);document.querySelector('[name=theme-color]').content=R.dataset.mode==='dark'?'#000':'#d6e9ff'};lab();
 const re=()=>{max=48;D&&list()};setLib('game');let ht;$('title').oninput=()=>{clearTimeout(ht);ht=setTimeout(hits,120)};$('q').oninput=re;$('tm').onchange=()=>{D&&tonight(true)};try{$('pace').value=localStorage.getItem('pace')||'16'}catch{}if(!$('pace').value)$('pace').value='16';$('pace').onchange=()=>{try{localStorage.setItem('pace',$('pace').value)}catch{}if(D){paths();month()}};$('sort').onchange=re;$('dsort').onchange=()=>{dn=30;D&&deals()};
 $('add').onsubmit=async e=>{e.preventDefault();const t=$('title').value.trim(),k=lib,r=+$('rate').value;let st=$('ast').value;if(r&&!DONE.includes(st)&&!['Playing','Dropped'].includes(st))st=k==='game'?'Finished':'Watched';if(!t||!ready)return;
  const c=chosen;if(c?mine(k,c.t,c.ref):I.some(x=>x.kind===k&&x.title.toLowerCase()===t.toLowerCase())){$('msg').textContent=t+' is already in your library.';$('add').hidden=true;$('q').value=t;re();return}
