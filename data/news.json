@@ -1,6 +1,114 @@
 [
 {
 "d": "2026-12-25",
+"at": "2026-12-25T05:28:12+00:00",
+"k": "movie",
+"t": "Netflix Officially Says Goodbye to Quentin Tarantino’s Very R-Rated Crime Masterpiece 'One Upon a Time in Hollywood'",
+"s": "",
+"why": "You rate Tarantino highly",
+"score": 3,
+"url": "https://collider.com/quentin-tarantino-once-upon-a-time-in-hollywood-leaving-netflix-january-2027/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/austin-butler.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T04:48:12+00:00",
+"k": "movie",
+"t": "2 Years Later, Clint Eastwood’s Final Movie 'Juror #2' Is Still a Masterpiece",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/clint-eastwood-juror-number-2-hbo-max-streaming-december-2026/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/clint-eastwood.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T04:05:12+00:00",
+"k": "movie",
+"t": "Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/the-beast-in-me-netflix-psychological-thriller-beats-harlan-coben/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/the-beast-in-me.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T04:03:12+00:00",
+"k": "movie",
+"t": "50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/john-wayne-final-movie-western-the-shootist-streaming-free-pluto-tv-december-2026/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/the-cowboys-john-wayne-1.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T04:00:12+00:00",
+"k": "movie",
+"t": "CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Big Bang Theory’ Star",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/elsbeth-season-4-return-january-14-2027-cbs/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3258106_elsb_04_0236b-1.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T03:44:12+00:00",
+"k": "movie",
+"t": "8 Forgotten Movies Based on Books That Are Perfect From Start to Finish",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/forgotten-movies-based-on-books-perfect/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/never-let-me-go-keira-knightley-carey-mulligan-andrew-garfield.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T03:30:12+00:00",
+"k": "movie",
+"t": "‘Fire Country’ Spin-Off Officially Returns in January With a Surprise for Fans",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/sheriff-country-season-2-return-date-january-2027-cbs/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/fire-country-jared-padalecki.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T03:00:22+00:00",
+"k": "movie",
+"t": "Steven Spielberg’s WWII Masterpiece Officially Arrives on Netflix Next Week",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/schindlers-list-streaming-netflix-january-2027/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/netflix.jpg"
+},
+{
+"d": "2026-12-25",
+"at": "2026-12-25T02:36:12+00:00",
+"k": "movie",
+"t": "Elizabeth Olsen's Stunning 2-Part Drama Is Officially Surging on a New Streamer",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/elizabeth-olsen-sorry-for-your-loss-netflix-streaming-december-2026/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sorry-for-your-loss-elizabeth-olsen.jpg"
+},
+{
+"d": "2026-12-25",
 "at": "2026-12-25T01:30:12+00:00",
 "k": "movie",
 "t": "‘Criminal Minds’ Meets ‘Monk’ in CBS’ New 13-Episode Crime Series Debuting in 2 Months",
@@ -10,18 +118,6 @@
 "url": "https://collider.com/matthew-gray-gubler-einstein-cbs-release-date/",
 "src": "Collider",
 "img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/einstein-2.jpg"
-},
-{
-"d": "2026-12-25",
-"at": "2026-12-25T01:15:12+00:00",
-"k": "movie",
-"t": "Netflix Officially Says Goodbye to ‘Emily in Paris’",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/emily-in-paris-final-season-premiere-date-netflix/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/emily-in-paris-season-5-lily-collins-ashley-park-02.jpg"
 },
 {
 "d": "2026-12-25",
@@ -111,18 +207,6 @@
 "Werwulf",
 "movie"
 ]
-},
-{
-"d": "2026-12-24",
-"at": "2026-12-24T23:58:12+00:00",
-"k": "movie",
-"t": "Netflix's Twisty 6-Part Supernatural Thriller Beats Harlan Coben at His Own Game",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/playing-gracie-darling-netflix-supernatural-thriller-beats-harlan-coben/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/playing-gracie-darling.jpg"
 },
 {
 "d": "2026-12-24",
@@ -803,18 +887,6 @@
 },
 {
 "d": "2026-12-24",
-"at": "2026-12-24T12:13:12+00:00",
-"k": "movie",
-"t": "Forget ‘The Lincoln Lawyer,’ Netflix Viewers Spent 146M Hours on This Supernatural Legal Drama",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/phantom-lawyer-supernatural-legal-drama-netflix-146m-hours/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/manuel-garcia-rulfo-lincoln-lawyer.jpg"
-},
-{
-"d": "2026-12-24",
 "at": "2026-12-24T12:05:38+00:00",
 "k": "game",
 "t": "All the GTA 6 Christmas easter eggs to enjoy this holiday",
@@ -824,18 +896,6 @@
 "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/",
 "src": "GamesRadar",
 "img": "https://cdn.mos.cms.futurecdn.net/jiS68EdkwM64muE9ybWJd4-1920-80.jpg"
-},
-{
-"d": "2026-12-24",
-"at": "2026-12-24T12:04:30+00:00",
-"k": "movie",
-"t": "The 4 best new shows and movies streaming this weekend on Netflix and HBO Max (December 25-27)",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.gamesradar.com/entertainment/streaming-services/best-new-shows-movies-streaming-netflix-hbo-max-december-18-21/",
-"src": "GamesRadar",
-"img": "https://cdn.mos.cms.futurecdn.net/prWUBR2gEdDzPr5D8cLjpQ-1920-80.jpg"
 },
 {
 "d": "2026-12-24",
@@ -851,42 +911,6 @@
 },
 {
 "d": "2026-12-24",
-"at": "2026-12-24T12:00:00+00:00",
-"k": "game",
-"t": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
-"src": "Push Square",
-"img": "https://images.pushsquare.com/8f09880e76062/large.jpg"
-},
-{
-"d": "2026-12-24",
-"at": "2026-12-24T12:00:00+00:00",
-"k": "game",
-"t": "6 board games like The Traitors for the ultimate cloak-and-dagger deception",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.gamesradar.com/games/board-games/6-board-games-like-the-traitors-for-the-ultimate-cloak-and-dagger-deception/",
-"src": "GamesRadar",
-"img": "https://cdn.mos.cms.futurecdn.net/adFvh6M2TZyk6VEB2ArJgW-1920-80.jpg"
-},
-{
-"d": "2026-12-24",
-"at": "2026-12-24T11:53:12+00:00",
-"k": "movie",
-"t": "6 Elite HBO Series To Binge Right Now",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/elite-hbo-shows-binge/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/succession-brian-cox.jpg"
-},
-{
-"d": "2026-12-24",
 "at": "2026-12-24T11:45:49+00:00",
 "k": "movie",
 "t": "Avengers: Doomsday storyboards reveal cut moment where Bucky and Captain America fought Doom guards",
@@ -896,18 +920,6 @@
 "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-storyboards-reveal-scrapped-moment-where-bucky-and-captain-america-fought-dooms-guards-with-swords/",
 "src": "GamesRadar",
 "img": "https://cdn.mos.cms.futurecdn.net/YMnv4jpSroM7sNdLLD8Tn9-1920-80.jpg"
-},
-{
-"d": "2026-12-24",
-"at": "2026-12-24T11:45:12+00:00",
-"k": "movie",
-"t": "Britain’s Greatest Detective Is Reportedly Getting a Prequel Series",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/british-detective-vera-prequel-series-rumor/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/vera.jpg"
 },
 {
 "d": "2026-12-24",
@@ -1451,17 +1463,5 @@
 "url": "https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/",
 "src": "SlashFilm",
 "img": "https://www.slashfilm.com/img/gallery/one-avengers-doomsday-actor-may-have-already-spoiled-their-return-in-secret-wars/l-intro-1797978298.jpg"
-},
-{
-"d": "2026-12-22",
-"at": "2026-12-22T22:08:14+00:00",
-"k": "game",
-"t": "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia",
-"s": "",
-"why": "You gave GTA VI 5★",
-"score": 3,
-"url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
-"src": "GamesRadar",
-"img": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg"
 }
 ]

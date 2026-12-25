@@ -2478,6 +2478,10 @@
 "steam/apps/1062090/7d214b4263511c6d73ae887f478495fb132730c2/capsule_616x353.jpg?t=1788438437",
 "2026-12-25"
 ],
+"1066890": [
+"steam/apps/1066890/capsule_616x353.jpg?t=1781533387",
+"2026-12-25"
+],
 "107410": [
 "steam/apps/107410/capsule_616x353.jpg?t=1786458620",
 "2026-12-25"
@@ -2742,6 +2746,10 @@
 "steam/apps/1336490/b1a59a2fe46cf25d8b49c188a6f03febe654be4a/capsule_616x353.jpg?t=1797516394",
 "2026-12-25"
 ],
+"1353230": [
+"steam/apps/1353230/capsule_616x353.jpg?t=1785851738",
+"2026-12-25"
+],
 "1361210": [
 "steam/apps/1361210/6c966bdae0bfef43288c3ac31b5bcda5f97e7f2c/capsule_616x353_alt_assets_22.jpg?t=1797940682",
 "2026-12-25"
@@ -2778,6 +2786,10 @@
 "steam/apps/1388880/541d18479b119b6d34646ba26aaa4043b0558b29/capsule_616x353.jpg?t=1769459840",
 "2026-12-25"
 ],
+"1392860": [
+"steam/apps/1392860/fdc6c7f7f4edef951043c52db24592334b10c76a/capsule_616x353.jpg?t=1790849221",
+"2026-12-25"
+],
 "1401590": [
 "steam/apps/1401590/5b2f4693ce6544a96c77eceb4e7176e395f73b68/capsule_616x353.jpg?t=1796825933",
 "2026-12-25"
@@ -2790,24 +2802,12 @@
 "steam/apps/1435790/b6c28474beb6981d2a8a4901c7625f6edb709dce/capsule_616x353_alt_assets_22.jpg?t=1797029606",
 "2026-12-25"
 ],
-"1437760": [
-"steam/apps/1437760/capsule_616x353.jpg?t=1797529092",
-"2026-12-25"
-],
 "1446780": [
 "steam/apps/1446780/capsule_616x353.jpg?t=1792548454",
 "2026-12-25"
 ],
 "1449110": [
 "steam/apps/1449110/0130c9add6d097099cc7796a04def57bee93e58d/capsule_616x353.jpg?t=1794935549",
-"2026-12-25"
-],
-"1449690": [
-"steam/apps/1449690/a9ccc64b359746f3905e760a73dcff3e2b6ec052/capsule_616x353.jpg?t=1760651835",
-"2026-12-25"
-],
-"1458140": [
-"steam/apps/1458140/2760a8bda00bf838d5295e9c7e2ad9f64d106e23/capsule_616x353.jpg?t=1792430302",
 "2026-12-25"
 ],
 "1462040": [
@@ -2832,10 +2832,6 @@
 ],
 "1488490": [
 "steam/apps/1488490/daabe3a1412b729b9f0d19b38a30370a46b8b3be/capsule_616x353.jpg?t=1793636810",
-"2026-12-25"
-],
-"1501750": [
-"steam/apps/1501750/24c3e0cdf4b16a197b3e1c725091be18abdcef7e/capsule_616x353.jpg?t=1792592985",
 "2026-12-25"
 ],
 "1527950": [
@@ -2954,10 +2950,6 @@
 "steam/apps/1659420/capsule_616x353.jpg?t=1779309472",
 "2026-12-25"
 ],
-"1663850": [
-"steam/apps/1663850/d3c92591845ebe820fdcd02de53a725f85fb6e3c/capsule_616x353.jpg?t=1797592512",
-"2026-12-25"
-],
 "1669000": [
 "steam/apps/1669000/02d29fb89567573dbd2083436fda703472bf3310/capsule_616x353.jpg?t=1794211708",
 "2026-12-25"
@@ -2980,6 +2972,10 @@
 ],
 "1677280": [
 "steam/apps/1677280/capsule_616x353.jpg?t=1795631043",
+"2026-12-25"
+],
+"1677310": [
+"steam/apps/1677310/capsule_616x353.jpg?t=1795183300",
 "2026-12-25"
 ],
 "1684350": [
@@ -3106,10 +3102,6 @@
 "steam/apps/1875580/ba1e750e24c1a6218b22a4777a4020d967b8f1e1/capsule_616x353.jpg?t=1797527209",
 "2026-12-25"
 ],
-"1875830": [
-"steam/apps/1875830/capsule_616x353.jpg?t=1798070886",
-"2026-12-25"
-],
 "1888160": [
 "steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
 "2026-12-25"
@@ -3124,10 +3116,6 @@
 ],
 "1903340": [
 "steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg?t=1797521634",
-"2026-12-25"
-],
-"1904480": [
-"steam/apps/1904480/33ade00552879948450968586802d222b31e7af5/capsule_616x353.jpg?t=1790865610",
 "2026-12-25"
 ],
 "1911610": [
@@ -3156,10 +3144,6 @@
 ],
 "1954200": [
 "steam/apps/1954200/capsule_616x353.jpg?t=1772142684",
-"2026-12-25"
-],
-"1969370": [
-"steam/apps/1969370/8546f31b57f08a3504fbe7e354854511114617b9/capsule_616x353.jpg?t=1783611891",
 "2026-12-25"
 ],
 "1971650": [
@@ -3238,20 +3222,16 @@
 "steam/apps/208650/capsule_616x353.jpg?t=1794605442",
 "2026-12-25"
 ],
+"209000": [
+"steam/apps/209000/capsule_616x353.jpg?t=1746562474",
+"2026-12-25"
+],
 "2101960": [
 "steam/apps/2101960/3a40f130f5751a1e8add28d8490a1f798f1d8459/capsule_616x353.jpg?t=1796315186",
 "2026-12-25"
 ],
-"2104890": [
-"steam/apps/2104890/0886e6526fc2936b147e35e9a082aa14484de355/capsule_616x353.jpg?t=1793725507",
-"2026-12-25"
-],
 "2114740": [
 "steam/apps/2114740/c715c875c6ffa494cac384b7704941a45ccd3abb/capsule_616x353.jpg?t=1790929406",
-"2026-12-25"
-],
-"2116120": [
-"steam/apps/2116120/afa7983b01b99158fc4e1112165dfb1c90d08650/capsule_616x353_alt_assets_3.jpg?t=1795024137",
 "2026-12-25"
 ],
 "2124120": [
@@ -3272,6 +3252,14 @@
 ],
 "2142790": [
 "steam/apps/2142790/c3e50b7430c906044c9e1658fb7c8c7cc831eda0/capsule_616x353.jpg?t=1797637383",
+"2026-12-25"
+],
+"214490": [
+"steam/apps/214490/capsule_616x353.jpg?t=1793034411",
+"2026-12-25"
+],
+"214950": [
+"steam/apps/214950/capsule_616x353.jpg?t=1797005163",
 "2026-12-25"
 ],
 "2161700": [
@@ -3304,6 +3292,10 @@
 ],
 "2186680": [
 "steam/apps/2186680/517fe4b419448b147b755b19519d47a8e513607f/capsule_616x353.jpg?t=1796743300",
+"2026-12-25"
+],
+"2187220": [
+"steam/apps/2187220/capsule_616x353.jpg?t=1791439477",
 "2026-12-25"
 ],
 "2198150": [
@@ -3378,16 +3370,16 @@
 "steam/apps/2246340/a1df989a3b439e15171dc7144c1ce13c32abcae6/capsule_616x353.jpg?t=1797310963",
 "2026-12-25"
 ],
-"2254990": [
-"steam/apps/2254990/322d6c88c579a5ebad51c3dba9d1255b9ec3399a/capsule_616x353.jpg?t=1796976740",
-"2026-12-25"
-],
 "227300": [
 "steam/apps/227300/5237101dc9efe4873c9be1804d4ed2619ad7bee4/capsule_616x353.jpg?t=1797325380",
 "2026-12-25"
 ],
 "2288340": [
 "steam/apps/2288340/3bd993fa9f94ebd60c1b05dd61a4315cde829830/capsule_616x353.jpg?t=1797977575",
+"2026-12-25"
+],
+"2320980": [
+"steam/apps/2320980/c67d8965296297a6e44a4355c0015bc0e32ebe0d/capsule_616x353_alt_assets_0.jpg?t=1797992159",
 "2026-12-25"
 ],
 "2322010": [
@@ -3436,10 +3428,6 @@
 ],
 "2399830": [
 "steam/apps/2399830/157abe35b22e96ea4ecea8eb723fb923ea198715/capsule_616x353.jpg?t=1797457053",
-"2026-12-25"
-],
-"24010": [
-"steam/apps/24010/d1abdbe9ac1cb7a6febc01c3b5eb5f36de9a0e53/capsule_616x353.jpg?t=1797530043",
 "2026-12-25"
 ],
 "2401970": [
@@ -3614,6 +3602,10 @@
 "steam/apps/2623190/67e60b0125feb2f0cc6964f0acb785faf1207fbd/capsule_616x353.jpg?t=1786648304",
 "2026-12-25"
 ],
+"2627260": [
+"steam/apps/2627260/d58b8d10bc8a0c45c46d06985aedc46e1edf4e47/capsule_616x353.jpg?t=1772643576",
+"2026-12-25"
+],
 "2638890": [
 "steam/apps/2638890/d1dbd37ec8ae2471bfd07f4235ea57dfc1f2a767/capsule_616x353.jpg?t=1797296491",
 "2026-12-25"
@@ -3636,10 +3628,6 @@
 ],
 "2668510": [
 "steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg?t=1781132266",
-"2026-12-25"
-],
-"2670630": [
-"steam/apps/2670630/88bc3b48af8c5136e59e7d63cfbc37d14fad64f7/capsule_616x353.jpg?t=1787758631",
 "2026-12-25"
 ],
 "2677660": [
@@ -3670,16 +3658,16 @@
 "steam/apps/268910/capsule_616x353.jpg?t=1709068852",
 "2026-12-25"
 ],
-"2698940": [
-"steam/apps/2698940/f3de1be59b97e608f3c9fee1d03320330edadb99/capsule_616x353.jpg?t=1791551745",
-"2026-12-25"
-],
 "270880": [
 "steam/apps/270880/dbdd34f3a2fe8479c1b2758f6786cf861c3438cc/capsule_616x353.jpg?t=1797427581",
 "2026-12-25"
 ],
 "2753970": [
 "steam/apps/2753970/69287184eaf5928936bc71c1b16ed0cf092dba12/capsule_616x353_alt_assets_2.jpg?t=1795449529",
+"2026-12-25"
+],
+"2754380": [
+"steam/apps/2754380/79a5c144fa657a4512dbdf571720a1f492d3833a/capsule_616x353.jpg?t=1794329063",
 "2026-12-25"
 ],
 "275850": [
@@ -3730,8 +3718,16 @@
 "steam/apps/2863680/1551ff3d5f64de1422008da2d3d8baaf14a528c0/capsule_616x353.jpg?t=1797330564",
 "2026-12-25"
 ],
+"2864560": [
+"steam/apps/2864560/c95df840c72cd47337f81bf70a85af08489dde47/capsule_616x353.jpg?t=1771027230",
+"2026-12-25"
+],
 "2868840": [
 "steam/apps/2868840/6a19172e7bc3045dd4625018ca82dce8a18ed0ab/capsule_616x353.jpg?t=1797608977",
+"2026-12-25"
+],
+"287700": [
+"steam/apps/287700/capsule_616x353.jpg?t=1778872866",
 "2026-12-25"
 ],
 "2879840": [
@@ -3784,6 +3780,10 @@
 ],
 "2947440": [
 "steam/apps/2947440/fff09a07dbcb20b4fbfcc1105dcef9fe9d06e1b3/capsule_616x353.jpg?t=1770169624",
+"2026-12-25"
+],
+"2950340": [
+"steam/apps/2950340/8dba023d30b7bca8f0e4f5b3e5384748635bc4e8/capsule_616x353.jpg?t=1781547985",
 "2026-12-25"
 ],
 "2950790": [
@@ -3858,10 +3858,6 @@
 "steam/apps/306130/4ae01020cb5053ee868a98537a60b138811f1b55/capsule_616x353.jpg?t=1792607369",
 "2026-12-25"
 ],
-"3061810": [
-"steam/apps/3061810/7028c5abc388a2376e0a19aca1e2362821b2ef62/capsule_616x353.jpg?t=1797348869",
-"2026-12-25"
-],
 "3065800": [
 "steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
 "2026-12-25"
@@ -3910,20 +3906,12 @@
 "steam/apps/3180070/771550081f95c84ee412befc5d2646953646a44b/capsule_616x353_alt_assets_0.jpg?t=1797610692",
 "2026-12-25"
 ],
-"3195440": [
-"steam/apps/3195440/f7e694966dc68ac5131cf92adf5c6493d0e27f3f/capsule_616x353.jpg?t=1793204560",
-"2026-12-25"
-],
 "3195790": [
 "steam/apps/3195790/9aaf4406cff7ecc4be64a63b7599db9dfe73513e/capsule_616x353.jpg?t=1795461736",
 "2026-12-25"
 ],
 "3216520": [
 "steam/apps/3216520/94079517914b5664a085f39f0eea1b635995937a/capsule_616x353.jpg?t=1797358769",
-"2026-12-25"
-],
-"3218230": [
-"steam/apps/3218230/77ea7a1ab6e5049ca3b7e26ab690f2f37a2dc4ed/capsule_616x353.jpg?t=1797498226",
 "2026-12-25"
 ],
 "3218350": [
@@ -4030,10 +4018,6 @@
 "steam/apps/3552140/c7463724859b4f8388d653e22c756ef922b486a7/capsule_616x353.jpg?t=1793898735",
 "2026-12-25"
 ],
-"3556750": [
-"steam/apps/3556750/407acf5d4854463d73d969b2ec29ff37cc6aa705/capsule_616x353.jpg?t=1783120204",
-"2026-12-25"
-],
 "356190": [
 "steam/apps/356190/capsule_616x353.jpg?t=1780594801",
 "2026-12-25"
@@ -4070,6 +4054,10 @@
 "steam/apps/3629430/e75d8644f75f944c9901475d6dd88b2cabf5b74f/capsule_616x353_alt_assets_0.jpg?t=1797526617",
 "2026-12-25"
 ],
+"3641000": [
+"steam/apps/3641000/bb32fad10ec1f89f00d8963c959bdcf070083eea/capsule_616x353.jpg?t=1794329038",
+"2026-12-25"
+],
 "364360": [
 "steam/apps/364360/capsule_616x353.jpg?t=1780389642",
 "2026-12-25"
@@ -4102,10 +4090,6 @@
 "steam/apps/3712080/dba6f8b29a884b90072926b79ae50d2d744dc110/capsule_616x353.jpg?t=1794951319",
 "2026-12-25"
 ],
-"3717070": [
-"steam/apps/3717070/0d197a11629a4db1e2dbb099037b83fe54bda151/capsule_616x353.jpg?t=1793220236",
-"2026-12-25"
-],
 "3717330": [
 "steam/apps/3717330/afcac448bb5f508b7e75b8eff7cb8b9431dd721a/capsule_616x353.jpg?t=1796997636",
 "2026-12-25"
@@ -4120,10 +4104,6 @@
 ],
 "3722330": [
 "steam/apps/3722330/376da673976ac729f4c54f9d176d574e4ae475cc/capsule_616x353_alt_assets_2.jpg?t=1797350071",
-"2026-12-25"
-],
-"373420": [
-"steam/apps/373420/capsule_616x353.jpg?t=1765505119",
 "2026-12-25"
 ],
 "3751260": [
@@ -4148,6 +4128,10 @@
 ],
 "377160": [
 "steam/apps/377160/capsule_616x353.jpg?t=1786648137",
+"2026-12-25"
+],
+"3784030": [
+"steam/apps/3784030/8e5961ec32f648d53e7f36caaabb4a7c322ce432/capsule_616x353.jpg?t=1796654585",
 "2026-12-25"
 ],
 "3787240": [
@@ -4218,10 +4202,6 @@
 "steam/apps/3935020/ddedcdcdc5f198be7d10fb72f5e3389c05d2de6d/capsule_616x353.jpg?t=1796069922",
 "2026-12-25"
 ],
-"3937550": [
-"steam/apps/3937550/2a9851eada96c190d00c135a94320020653ae0ec/capsule_616x353.jpg?t=1797348646",
-"2026-12-25"
-],
 "3940610": [
 "steam/apps/3940610/a98dc6cdd7a6558dfcb92164cf517d6895707735/capsule_616x353_alt_assets_2.jpg?t=1796904874",
 "2026-12-25"
@@ -4232,6 +4212,10 @@
 ],
 "3949040": [
 "steam/apps/3949040/fc6856c47b9c695c24a2e64c60b619d7762b9717/capsule_616x353.jpg?t=1789134289",
+"2026-12-25"
+],
+"3960600": [
+"steam/apps/3960600/911ad319c5e4d0d1999fb974ce7666e7676541e6/capsule_616x353.jpg?t=1793359232",
 "2026-12-25"
 ],
 "397540": [
@@ -4288,6 +4272,10 @@
 ],
 "413150": [
 "steam/apps/413150/capsule_616x353.jpg?t=1786554168",
+"2026-12-25"
+],
+"4172060": [
+"steam/apps/4172060/339d722ebeee773f68eb46bc02fad569cacd0dea/capsule_616x353.jpg?t=1798166724",
 "2026-12-25"
 ],
 "418370": [
@@ -4402,6 +4390,10 @@
 "steam/apps/4656000/fbf8e7b40474d6f9f91f3419fc1f79ed27f1e308/capsule_616x353_alt_assets_1.jpg?t=1797889975",
 "2026-12-25"
 ],
+"4659620": [
+"steam/apps/4659620/5f771cfe4b428ddbef0f93a3e7316d5ee624339c/capsule_616x353.jpg?t=1790661667",
+"2026-12-25"
+],
 "4678800": [
 "steam/apps/4678800/73a59941a9b184a9c0b1e82de09be79dfeb332a7/capsule_616x353.jpg?t=1797532992",
 "2026-12-25"
@@ -4416,10 +4408,6 @@
 ],
 "476600": [
 "steam/apps/476600/capsule_616x353.jpg?t=1780963893",
-"2026-12-25"
-],
-"47780": [
-"steam/apps/47780/05fbce6936e63dd66ba2f0395964b54a8ad010b5/capsule_616x353.jpg?t=1782255426",
 "2026-12-25"
 ],
 "4833450": [
@@ -4450,6 +4438,10 @@
 "steam/apps/4954910/376ff0c9354de04f0822e0eddad1ac8f53ac5c46/capsule_616x353.jpg?t=1796334545",
 "2026-12-25"
 ],
+"4984400": [
+"steam/apps/4984400/22326241c3021394ddc024e2bdd93d6eac74be62/capsule_616x353.jpg?t=1794347976",
+"2026-12-25"
+],
 "499170": [
 "steam/apps/499170/3ffb98fc19a9672e5f31c41a168ac8002b0c1792/capsule_616x353.jpg?t=1797353099",
 "2026-12-25"
@@ -4472,10 +4464,6 @@
 ],
 "5133900": [
 "steam/apps/5133900/7d0a9772aff96026dee3c9a102923ea93008c263/capsule_616x353.jpg?t=1796419877",
-"2026-12-25"
-],
-"5160800": [
-"steam/apps/5160800/cba6d00da9cc2f14062c81d4b42f2c87875c26a1/capsule_616x353_alt_assets_0.jpg?t=1797536116",
 "2026-12-25"
 ],
 "5181520": [
@@ -4554,8 +4542,8 @@
 "steam/apps/553850/af30ddf125c4997404088a90af8a20def2ecfb57/capsule_616x353.jpg?t=1796723888",
 "2026-12-25"
 ],
-"5644030": [
-"steam/apps/5644030/9304f51f8cc225c31cdcf3aa31b1726cf2ce4cf0/capsule_616x353.jpg?t=1797433239",
+"5672650": [
+"steam/apps/5672650/ec8b755509d7e262082558a86f820d7bc857a812/capsule_616x353.jpg?t=1798123298",
 "2026-12-25"
 ],
 "568220": [
@@ -4778,10 +4766,6 @@
 "steam/apps/814380/capsule_616x353.jpg?t=1762888662",
 "2026-12-25"
 ],
-"848450": [
-"steam/apps/848450/capsule_616x353.jpg?t=1797241306",
-"2026-12-25"
-],
 "850190": [
 "steam/apps/850190/c4fc042953ab7e80a39037e09748b2130e9a4c96/capsule_616x353.jpg?t=1796632203",
 "2026-12-25"
@@ -4866,6 +4850,10 @@
 "steam/apps/965580/capsule_616x353.jpg?t=1767902987",
 "2026-12-25"
 ],
+"975370": [
+"steam/apps/975370/27edc1e1ffa69a10bc8bec12a9fa4ed60ef36c2f/capsule_616x353.jpg?t=1794843644",
+"2026-12-25"
+],
 "976730": [
 "steam/apps/976730/capsule_616x353.jpg?t=1791569963",
 "2026-12-25"
@@ -4876,10 +4864,6 @@
 ],
 "996580": [
 "steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-"2026-12-25"
-],
-"997010": [
-"steam/apps/997010/307d5ca5753456d8a32abc807aa90417627638ee/capsule_616x353.jpg?t=1797520979",
 "2026-12-25"
 ]
 },
@@ -4952,7 +4936,7 @@
 }
 ],
 "_cine_at": "2026-12-24T06:23:53.237249+00:00",
-"_cine_v2": "2026-12-24T20:34:26.084615+00:00",
+"_cine_v2": "2026-12-25T05:36:23.562519+00:00",
 "_info": {
 "1004640": {
 "critics": 90,
@@ -5885,6 +5869,18 @@
 "trailer": "https://www.youtube.com/watch?v=dgCm2rWkb9w",
 "y": "2023"
 },
+"1353230": {
+"genres": [
+"Platform",
+"Role-playing (RPG)",
+"Sport"
+],
+"img": "co6ya8",
+"ov": "Bomb Rush Cyberfunk, an indie action-adventure platformer, features 1 second per second of highly advanced funkstyle. In a world where self-styled crews are equipped with personal boostpacks, new heights of graffiti are reached. Start your own cypher and dance, paint, trick, face off with the cops and stake your claim to the extrusions and cavities of a sprawling metropolis in an alternate future.",
+"ref": 135940,
+"trailer": "https://www.youtube.com/watch?v=bpYwjHDkaqk",
+"y": "2023"
+},
 "1361210": {
 "critics": 78,
 "genres": [
@@ -5977,6 +5973,19 @@
 "ref": 152122,
 "trailer": "https://www.youtube.com/watch?v=KQOqdDgvFLk",
 "y": "2021"
+},
+"1392860": {
+"critics": 75,
+"genres": [
+"Platform",
+"Puzzle",
+"Adventure"
+],
+"img": "coa171",
+"ov": "Embark on a new adventure in the unique world of Little Nightmares.\n\nIn Little Nightmares III, you follow the journey of Low & Alone, as they search for a path that could lead them out of the Nowhere.\n\nTrapped within the Spiral, a cluster of disturbing places, the two friends will have to work together to survive in a dangerous world full of delusions and escape the grasp of an even greater threat lurking in the shad",
+"ref": 262529,
+"trailer": "https://www.youtube.com/watch?v=XFHOsobwFrA",
+"y": "2025"
 },
 "1401590": {
 "critics": 71,
@@ -6597,6 +6606,18 @@
 "ov": "The legendary strategy franchise is back! Company of Heroes 3 is the ultimate package of action, tactics and strategy. Take charge in the heat of real-time battle, then command as a General guiding the overall campaign where every decision matters. ​\n\nOverwhelm your opponents with new and familiar factions, units, and international Battlegroups. Command ground, air and naval forces and build supply lines to crush ene",
 "ref": 156150,
 "trailer": "https://www.youtube.com/watch?v=EwBOk-2vWZs",
+"y": "2023"
+},
+"1677310": {
+"genres": [
+"Role-playing (RPG)",
+"Turn-based strategy (TBS)",
+"Adventure"
+],
+"img": "co5bsf",
+"ov": "In Stars and Time is a time-looping RPG adventure. With each loop, Siffrin gains a new perspective on the world around them, opening up new solutions to puzzles and allowing them to make better choices in conversation. Equip memories as armor, pray to the Change God to improve your team’s capabilities each loop, and challenge deadly foes to Rock, Papers, Scissors as Siffrin seeks the truth.",
+"ref": 194696,
+"trailer": "https://www.youtube.com/watch?v=NKXgah05RHY",
 "y": "2023"
 },
 "1684350": {
@@ -7664,6 +7685,19 @@
 "ref": 203259,
 "trailer": "https://www.youtube.com/watch?v=I4VUmndj9rw",
 "y": "2023"
+},
+"2187220": {
+"critics": 86,
+"genres": [
+"Simulator",
+"Adventure",
+"Visual Novel"
+],
+"img": "cobapo",
+"ov": "Court is back in session with Apollo Justice: Ace Attorney Trilogy!\nFeaturing three games - Apollo Justice: Ace Attorney, Phoenix Wright: Ace Attorney - Dual Destinies, and Phoenix Wright: Ace Attorney - Spirit of Justice - join Apollo Justice on his journey to bring order to the courts and bring an end to the dark age of the law!",
+"ref": 252997,
+"trailer": "https://www.youtube.com/watch?v=EhRy5kadOFw",
+"y": "2024"
 },
 "2198150": {
 "genres": [
@@ -9048,6 +9082,19 @@
 "trailer": "https://www.youtube.com/watch?v=D4JVY8rR-XQ",
 "y": "2026"
 },
+"2864560": {
+"critics": 81,
+"genres": [
+"Role-playing (RPG)",
+"Simulator",
+"Adventure"
+],
+"img": "co99yd",
+"ov": "The classic action-RPG and life-simulation gameplay, beloved by Rune Factory fans across the globe, is taken in a bold new direction in Guardians of Azuma. This all-new adventure takes place in the never-before-seen eastern country of Azuma where you will assume the Earth Dancer powers and fight against the spreading Blight to bring hope back to this once-prosperous land.",
+"ref": 250922,
+"trailer": "https://www.youtube.com/watch?v=KaFkZQ-IWi0",
+"y": "2025"
+},
 "2868840": {
 "genres": [
 "Strategy",
@@ -9059,6 +9106,19 @@
 "ref": 296831,
 "trailer": "https://www.youtube.com/watch?v=krDFltgjLtE",
 "y": "2026"
+},
+"287700": {
+"critics": 96,
+"genres": [
+"Shooter",
+"Tactical",
+"Adventure"
+],
+"img": "co1v85",
+"ov": "Metal Gear Solid V: The Phantom Pain is the sequel to Metal Gear Solid V: Ground Zeroes and a prequel to the original Metal Gear. The game has a complex story with long cut-scene sequences, but there are fewer and they are shorter compared to earlier Metal Gear Solid titles. Most of the gameplay mechanics introduced in Ground Zeroes are carried over: it is still an action game and stealth oriented but replaces the li",
+"ref": 1985,
+"trailer": "https://www.youtube.com/watch?v=b2x4qz_rjts",
+"y": "2015"
 },
 "2879840": {
 "genres": [
@@ -10412,6 +10472,18 @@
 "trailer": "https://www.youtube.com/watch?v=qeu4fFyRXLA",
 "y": "2015"
 },
+"3784030": {
+"genres": [
+"Simulator",
+"Strategy",
+"Indie"
+],
+"img": "coaa0s",
+"ov": "A coin-pushing dopamine machine. RACCOIN is a roguelike deckbuilder where you combine special coins with powerful items to trigger wildly satisfying combos. Stack shiny towers, spin the lucky wheel, and shake the machine until all the coins drop.",
+"ref": 360748,
+"trailer": "https://www.youtube.com/watch?v=Yy1FcT6sfIo",
+"y": "2026"
+},
 "3787240": {
 "critics": 84,
 "genres": [
@@ -10691,6 +10763,17 @@
 "trailer": "https://www.youtube.com/watch?v=H7mXFwVNX6Y",
 "y": "2025"
 },
+"3960600": {
+"genres": [
+"Role-playing (RPG)",
+"Adventure"
+],
+"img": "cocmt9",
+"ov": "Create your own Warrior Cat and journey through the Lake Territories in an immersive action-adventure inspired by the beloved Warrior Cats book series. Hunt, explore, battle rival Clans, uncover prophecies, and shape your legacy with every choice you make.",
+"ref": 412520,
+"trailer": "https://www.youtube.com/watch?v=A298ju55vc8",
+"y": "2026"
+},
 "397540": {
 "critics": 81,
 "genres": [
@@ -10867,6 +10950,16 @@
 "ref": 17000,
 "trailer": "https://www.youtube.com/watch?v=ot7uXNQskhs",
 "y": "2016"
+},
+"4172060": {
+"genres": [
+"Adventure",
+"Visual Novel"
+],
+"img": "coddci",
+"ov": "NITRO CHiRAL's hit BL adventure game DRAMAtical Murder re:code is now available on Steam! Aoba, our protagonist, spends his days working part-time at Hum-Drum Junk. All he ever wanted was to live a peaceful life. However, strange events have begun transpiring in places beyond his fathoming.",
+"ref": 429568,
+"y": "2026"
 },
 "418370": {
 "critics": 85,
@@ -11207,6 +11300,18 @@
 "ov": "Bombanana! is a chaotic, explosively funny co-op multiplayer game for three, where each player has only part of the information - blind monkey, deaf monkey and mute monkey must work together to defuse a bomb, or everyone goes BOOM! Will your friendship survive the ultimate test?",
 "ref": 404342,
 "trailer": "https://www.youtube.com/watch?v=Zrw27jqSxPU",
+"y": "2026"
+},
+"4659620": {
+"genres": [
+"Shooter",
+"Adventure",
+"Indie"
+],
+"img": "coc7m0",
+"ov": "Dodge the barrage, defeat enemies, and brave the Scarlet Mist incident. The Embodiment of Scarlet Devil returns with fresh music and graphics.You control the shrine maiden Reimu and the magician Marisa, dodge barrages and shoot at enemies. The background music features complete rearrangements by ZUN.",
+"ref": 405461,
+"trailer": "https://www.youtube.com/watch?v=35YtrFwaCbk",
 "y": "2026"
 },
 "4678800": {
@@ -11744,6 +11849,17 @@
 "y": "2026"
 },
 "5644030": 0,
+"5672650": {
+"genres": [
+"Adventure",
+"Indie"
+],
+"img": "coe11r",
+"ov": "Summit's Wrong is a first-person cooperative game about a mountain rescue team. One to six players drive an old rescue van down a snowed-in mountain at night, find a lost tourist and try to bring everyone home. The crew digs through snowslides with shovels, winches the van out of trouble, repairs it on the road and stays in touch over proximity voice chat.",
+"ref": 437727,
+"trailer": "https://www.youtube.com/watch?v=Di0ylevqae0",
+"y": "2026"
+},
 "568220": {
 "genres": [
 "Simulator",
@@ -12621,6 +12737,18 @@
 "trailer": "https://www.youtube.com/watch?v=0D1thV6RF5A",
 "y": "2020"
 },
+"975370": {
+"genres": [
+"Role-playing (RPG)",
+"Simulator",
+"Strategy"
+],
+"img": "co5v53",
+"ov": "In this complex construction/management/roguelike simulation, every generated world brings a unique challenge, whether it’s dwarves with their own simulated personalities or aquifers. Observe what makes your civilization fall into eventual decline, and learn for next time… until something else inevitably goes wrong.\n\nThe combat model includes skills, body parts, material properties, aimed attacks, wrestling, pain, na",
+"ref": 228456,
+"trailer": "https://www.youtube.com/watch?v=xawsp16oxb0",
+"y": "2022"
+},
 "976310": {
 "critics": 80,
 "genres": [
@@ -13067,6 +13195,10 @@
 0,
 "2026-12-24"
 ],
+"1353230": [
+0,
+"2026-12-25"
+],
 "1361210": [
 0,
 "2026-12-24"
@@ -13102,6 +13234,10 @@
 "1388880": [
 81,
 "2026-12-24"
+],
+"1392860": [
+0,
+"2026-12-25"
 ],
 "1401590": [
 0,
@@ -13350,6 +13486,10 @@
 "1677280": [
 81,
 "2026-12-24"
+],
+"1677310": [
+0,
+"2026-12-25"
 ],
 "1684350": [
 0,
@@ -13834,6 +13974,10 @@
 "2186680": [
 0,
 "2026-12-24"
+],
+"2187220": [
+75,
+"2026-12-25"
 ],
 "2198150": [
 0,
@@ -14410,6 +14554,10 @@
 "2863680": [
 0,
 "2026-12-24"
+],
+"2864560": [
+80,
+"2026-12-25"
 ],
 "2868840": [
 0,
@@ -14999,6 +15147,10 @@
 84,
 "2026-12-24"
 ],
+"3784030": [
+0,
+"2026-12-25"
+],
 "3787240": [
 0,
 "2026-12-24"
@@ -15115,6 +15267,10 @@
 0,
 "2026-12-24"
 ],
+"3960600": [
+0,
+"2026-12-25"
+],
 "397540": [
 81,
 "2026-12-24"
@@ -15202,6 +15358,10 @@
 "413150": [
 89,
 "2026-12-24"
+],
+"4172060": [
+0,
+"2026-12-25"
 ],
 "418370": [
 83,
@@ -15398,6 +15558,10 @@
 "4656000": [
 0,
 "2026-12-24"
+],
+"4659620": [
+0,
+"2026-12-25"
 ],
 "4665290": [
 0,
@@ -15626,6 +15790,10 @@
 "5660540": [
 0,
 "2026-12-24"
+],
+"5672650": [
+0,
+"2026-12-25"
 ],
 "568220": [
 0,
@@ -15994,6 +16162,10 @@
 "965580": [
 0,
 "2026-12-24"
+],
+"975370": [
+91,
+"2026-12-25"
 ],
 "976310": [
 82,
