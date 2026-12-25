@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "picks": [
   {
    "t": "Kingdom Hearts IV",
@@ -29,9 +29,9 @@
    "t": "Werwulf",
    "k": "movie",
    "why": "On your watchlist",
-   "note": "Robert Eggers' medieval werewolf horror. Danish cinemas from 7 January 2027. Early reactions call it his darkest film.",
-   "score": null,
-   "url": "https://www.nfbio.dk/film/werwulf"
+   "note": "Robert Eggers' medieval werewolf horror. Danish cinemas from 7 January 2027. Critics are split on how bleak it is.",
+   "score": 66,
+   "url": "https://www.metacritic.com/movie/werwulf/"
   },
   {
    "t": "The Duskbloods",
@@ -83,12 +83,12 @@
    "url": "https://nerdsnack.com/every-big-geek-movie-2027-release-dates/"
   },
   {
-   "t": "God of War Laufey",
+   "t": "Stranger Than Heaven",
    "k": "game",
-   "why": "On your wishlist, and you gave God of War 4.5★",
-   "note": "Delayed from February to 20 May. PS5 only.",
+   "why": "On your wishlist, and you've played Yakuza: Like a Dragon from the same studio",
+   "note": "The game is finished and comes out on 15 January. There is a free demo on Xbox.",
    "score": null,
-   "url": "https://screenrant.com/god-of-war-laufey-delayed-march-2027/"
+   "url": "https://www.purexbox.com/news/2026/12/stranger-than-heaven-gets-free-xbox-demo-ahead-of-january-release"
   },
   {
    "t": "Coyote vs. Acme",
@@ -432,6 +432,13 @@
    "imdb": 7.8
   },
   {
+   "t": "Werwulf",
+   "k": "movie",
+   "s": 66,
+   "tag": "Watchlist",
+   "url": "https://www.metacritic.com/movie/werwulf/"
+  },
+  {
    "t": "Digger",
    "k": "movie",
    "s": 46,
@@ -449,8 +456,8 @@
    "t": "Avengers: Doomsday",
    "k": "movie",
    "s": 38,
-   "tag": "Watchlist",
-   "url": "https://astig.ph/avengers-doomsday-vs-dune-part-three-mmff-2026/"
+   "tag": "You: 3.5★",
+   "url": "https://www.metacritic.com/movie/avengers-doomsday/"
   },
   {
    "t": "Grand Theft Auto VI",
@@ -569,15 +576,9 @@
    "d": "2027-03-18",
    "when": "Switch 2",
    "by": "Studio",
-   "why": "FromSoftware's next game. You've played Elden Ring, Bloodborne, Sekiro, Demon's Souls and Dark Souls 1 and 3.",
+   "why": "FromSoftware's next game. With Dark Souls II finished, you've played all their Souls games, plus Elden Ring, Bloodborne and Sekiro.",
    "url": "https://www.gamesradar.com/video-game-release-dates/",
-   "steps": [
-    {
-     "t": "Dark Souls II",
-     "y": "",
-     "note": "The Souls game missing from what you've logged"
-    }
-   ]
+   "steps": []
   },
   {
    "k": "movie",
@@ -808,15 +809,9 @@
    "d": "2027-12-17",
    "when": "US date",
    "by": "Series",
-   "why": "You've seen Thunderbolts* and The Fantastic 4: First Steps.",
+   "why": "You've just seen Avengers: Doomsday, which comes right before it.",
    "url": "https://nerdsnack.com/every-big-geek-movie-2027-release-dates/",
-   "steps": [
-    {
-     "t": "Avengers: Doomsday",
-     "y": "2026",
-     "note": "On your watchlist, and in cinemas now"
-    }
-   ]
+   "steps": []
   },
   {
    "k": "movie",
@@ -1008,6 +1003,16 @@
   },
   {
    "k": "game",
+   "t": "007 First Light sequel",
+   "d": "",
+   "when": "No date yet",
+   "by": "Series",
+   "why": "You gave 007 First Light 4★. IO Interactive is making the next one too.",
+   "url": "https://gamerant.com/007-first-light-sequel-announcement/",
+   "steps": []
+  },
+  {
+   "k": "game",
    "t": "Divinity",
    "d": "",
    "when": "No date yet",
@@ -1109,25 +1114,17 @@
  ],
  "spoilers": [
   {
-   "t": "Avengers: Doomsday",
-   "words": [
-    "Doomsday",
-    "Secret Wars",
-    "Doctor Doom",
-    "Doom",
-    "Russos",
-    "Russo",
-    "Marvel",
-    "MCU",
-    "Multiverse",
-    "Avengers"
-   ]
-  },
-  {
    "t": "Dune: Part Three",
    "words": [
     "Dune",
     "Paul Atreides"
+   ]
+  },
+  {
+   "t": "Werwulf",
+   "words": [
+    "Werwulf",
+    "Eggers"
    ]
   }
  ],
