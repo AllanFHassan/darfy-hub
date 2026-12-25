@@ -1144,7 +1144,10 @@
    "to": "",
    "when": "",
    "note": "15 minutes from Nintendo about a game on your wishlist.",
-   "url": "https://screenrant.com/nintendo-direct-february-2027-confirmed/"
+   "url": "https://screenrant.com/nintendo-direct-february-2027-confirmed/",
+   "pics": [
+    "Metroid Ravenous"
+   ]
   },
   {
    "k": "movie",
@@ -1162,7 +1165,11 @@
    "to": "",
    "when": "Likely 14 or 21 January",
    "note": "Fable and Clockwork Revolution are expected.",
-   "url": "https://www.purexbox.com/news/2026/12/xboxs-next-showcase-is-just-around-the-corner-and-heres-what-we-expect"
+   "url": "https://www.purexbox.com/news/2026/12/xboxs-next-showcase-is-just-around-the-corner-and-heres-what-we-expect",
+   "pics": [
+    "Fable",
+    "Clockwork Revolution"
+   ]
   },
   {
    "k": "movie",
@@ -1198,7 +1205,12 @@
    "to": "2027-04-04",
    "when": "",
    "note": "Star Wars news from Los Angeles, 50 years after the first film.",
-   "url": "https://hauntedattractionnetwork.com/star-wars-celebration/"
+   "url": "https://hauntedattractionnetwork.com/star-wars-celebration/",
+   "pics": [
+    "Star Wars: The Force Awakens",
+    "Star Wars",
+    "Rogue One: A Star Wars Story"
+   ]
   },
   {
    "k": "game",

@@ -763,7 +763,7 @@ def find_show(title, body, told):
 def add_shows(cur, found, cache):
     """Keeps shows until they are over. Hand-checked events win over found ones."""
     got = cache.setdefault('_shows', {})
-    for name, day, clock, url, told in sorted(found, key=lambda f: f[4]): got[name] = dict(d=day, clock=clock or (got.get(name, {}).get('clock', '') if got.get(name, {}).get('d') == day else ''), url=url)
+    for name, day, clock, url, told, img in sorted(found, key=lambda f: f[4]): got[name] = dict(img=img or got.get(name, {}).get('img') or '', d=day, clock=clock or (got.get(name, {}).get('clock', '') if got.get(name, {}).get('d') == day else ''), url=url)
     for n in [n for n, v in got.items() if v['d'] < TODAY]: del got[n]
     words = lambda t: {w for w in norm(t).split() if w not in ('nintendo', 'xbox', 'playstation', 'the', 'direct', 'showcase')} or set(norm(t).split())
     out = [dict(x) for x in cur.get('events', [])]
@@ -775,7 +775,7 @@ def add_shows(cur, found, cache):
             if same.get('when'): same.update(d=v['d'], when='', url=v['url'])  # a guess that is now a real date
             if clock and 'Danish time' not in same.get('note', ''): same['note'] = (same.get('note', '') + ' ' + clock).strip()
         elif not any(name == 'Nintendo Direct' and 'Direct' in x['t'] and x['d'] == v['d'] for x in out):
-            out.append(dict(k='game', t=name, d=v['d'], to='', when='', note=(clock or 'Newly announced.'), url=v['url']))
+            out.append(dict(k='game', t=name, d=v['d'], to='', when='', note=(clock or 'Newly announced.'), url=v['url'], img=v.get('img', '')))
     return out
 
 
@@ -793,7 +793,7 @@ def feeds(match, shows=None):
             if shows is not None and link.startswith('https://') and kind != 'movie' and when <= NOW + dt.timedelta(hours=2):
                 body = text(it.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or '')[:3000]
                 hit = find_show(t, text(desc) + ' ' + body, when.date())
-                if hit: shows.append((*hit, link, when.isoformat()))
+                if hit: shows.append((*hit, link, when.isoformat(), picture(it, desc)))
             if kind == '': continue  # the makers' own blogs are only read for shows
             if not t or not link.startswith('https://') or SKIP.search(t) or when > NOW + dt.timedelta(hours=2): continue
             score, why, k2 = match(t, kind)
