@@ -1147,7 +1147,8 @@
    "url": "https://screenrant.com/nintendo-direct-february-2027-confirmed/",
    "pics": [
     "Metroid Ravenous"
-   ]
+   ],
+   "img": "https://pbs.twimg.com/media/HZlRzOaX0AA9InE?format=jpg&name=large"
   },
   {
    "k": "movie",
@@ -1156,7 +1157,8 @@
    "to": "",
    "when": "",
    "note": "Film and TV awards. Runs into the night in Denmark.",
-   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/"
+   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/",
+   "img": "https://public-assets-pressexpress.s3.amazonaws.com/assets/releases/docimages/6a359399/GOLDENGLOBESHostAnnounce2027_html_48938e3c6e805dca.jpg"
   },
   {
    "k": "game",
@@ -1169,7 +1171,8 @@
    "pics": [
     "Fable",
     "Clockwork Revolution"
-   ]
+   ],
+   "img": "https://cdn.mos.cms.futurecdn.net/kDtU52Lvqa9z2aiZLrdY4k.jpg"
   },
   {
    "k": "movie",
@@ -1178,7 +1181,8 @@
    "to": "",
    "when": "",
    "note": "The nominees for the 99th Academy Awards.",
-   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/"
+   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/",
+   "img": "https://press-files.oscars.org/sites/default/files/2026-12/Membership_MemberPortal_PRHeaders_Oscars_110526_BK_R3_GradientOnCharcoal.png"
   },
   {
    "k": "movie",
@@ -1187,7 +1191,8 @@
    "to": "",
    "when": "",
    "note": "Big films often show new trailers during the game. Night to Monday in Denmark.",
-   "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXI"
+   "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXI",
+   "img": "https://www.primeroydiez.com/wp-content/uploads/Super-Bowl-LXI-logo-1024x576.jpg"
   },
   {
    "k": "movie",
@@ -1196,7 +1201,8 @@
    "to": "",
    "when": "",
    "note": "The 99th Academy Awards. Night to Monday in Denmark.",
-   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/"
+   "url": "https://awardswatch.com/2026-2027-film-awards-calendar/",
+   "img": "https://britishcinematographer.co.uk/wp-content/uploads/2023/11/Oscars_Logo_Heavy_Legal_GoldGradient-01-1536x1152.jpg"
   },
   {
    "k": "movie",
@@ -1210,7 +1216,8 @@
     "Star Wars: The Force Awakens",
     "Star Wars",
     "Rogue One: A Star Wars Story"
-   ]
+   ],
+   "img": "https://lumiere-a.akamaihd.net/v1/images/star-wars-celebration-2027-key-art-tickets-poster-featu_df6d9d93.jpeg?region=0%2C0%2C1600%2C900"
   },
   {
    "k": "game",
@@ -1219,7 +1226,8 @@
    "to": "",
    "when": "",
    "note": "The British game awards, in London.",
-   "url": "https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/"
+   "url": "https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/",
+   "img": "https://media.assettype.com/analyticsinsight/2026-12-10/oayk91r0/2027-BAFTA-Games-Awards-Longlist.jpg?w=1200"
   },
   {
    "k": "game",
@@ -1228,7 +1236,8 @@
    "to": "",
    "when": "Usually early June",
    "note": "The biggest summer show for new games.",
-   "url": "https://en.wikipedia.org/wiki/Summer_Game_Fest"
+   "url": "https://en.wikipedia.org/wiki/Summer_Game_Fest",
+   "img": "https://cdn.prod.website-files.com/65f20ae26ba45240543579bc/68f0724da73bc3ae31d220d2_og_framed.webp"
   },
   {
    "k": "movie",
@@ -1237,7 +1246,8 @@
    "to": "2027-07-25",
    "when": "",
    "note": "Film and series panels, often with new trailers.",
-   "url": "https://www.comic-con.org/cc/things-to-do/programming-schedule/"
+   "url": "https://www.comic-con.org/cc/things-to-do/programming-schedule/",
+   "img": "https://static1.srcdn.com/wordpress/wp-content/uploads/2025/07/san-diego-comic-con-logo.jpg"
   },
   {
    "k": "game",
@@ -1246,7 +1256,8 @@
    "to": "",
    "when": "",
    "note": "An evening of new games and trailers from Cologne.",
-   "url": "https://www.gamescom.global/en"
+   "url": "https://www.gamescom.global/en",
+   "img": "https://static.invenglobal.com/upload/image/2026/11/24/i1795541980564736.png"
   },
   {
    "k": "game",
@@ -1255,7 +1266,8 @@
    "to": "2027-09-20",
    "when": "",
    "note": "News from the Japanese studios.",
-   "url": "https://www.conversanttraveller.com/planning-a-year-of-gaming-events-around-the-world/"
+   "url": "https://www.conversanttraveller.com/planning-a-year-of-gaming-events-around-the-world/",
+   "img": "https://www.gematsu.com/wp-content/uploads/2026/07/TGS-2026-Main-Visual_07-07-26.jpg"
   },
   {
    "k": "game",
@@ -1264,7 +1276,8 @@
    "to": "",
    "when": "Usually in December",
    "note": "Game of the Year, plus many new trailers.",
-   "url": "https://thegameawards.com/"
+   "url": "https://thegameawards.com/",
+   "img": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/The-Game-Awards-Logo.png"
   }
  ]
 }
