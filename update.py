@@ -562,6 +562,23 @@ def steam_prices(apps):
     return out
 
 
+def steam_art(apps, cache):
+    """The wide picture Steam shows for each game. Asked again after a few days, because makers change it for sales."""
+    art, old = cache.setdefault('_art', {}), (NOW.date() - dt.timedelta(days=4)).isoformat()
+    for a in [a for a in art if int(a) not in apps]: del art[a]
+    ask = [a for a in sorted(apps) if art.get(str(a), ['', ''])[1] < old]
+    try:
+        for n in range(0, len(ask), 100):
+            q = dict(ids=[dict(appid=a) for a in ask[n:n + 100]], context=dict(language='english', country_code='US'), data_request=dict(include_assets=True))
+            got = json.loads(get('https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?' + urllib.parse.urlencode({'input_json': json.dumps(q)})))
+            for i in got.get('response', {}).get('store_items', []):
+                f = i.get('assets') or {}; name = f.get('main_capsule') or f.get('header')
+                art[str(i.get('appid'))] = [f['asset_url_format'].replace('${FILENAME}', name) if name and f.get('asset_url_format') else '', TODAY]
+            time.sleep(1)
+    except Exception as e: log('steam art failed:', type(e).__name__)
+    return lambda a: art.get(str(a), [''])[0]
+
+
 def metascores(apps, cache):
     """Metacritic scores that Steam shows, a few at a time so Steam isn't rushed. Remembered for weeks."""
     mc, day = cache.setdefault('_mc', {}), lambda n: (NOW - dt.timedelta(days=n)).date().isoformat()
@@ -646,6 +663,9 @@ def deals(games, cache, db, own, lib):
         if s: d['mc'] = s
         elif not d.get('critics') and cache.get(d.get('id'), {}).get('critics'): d['critics'] = cache[d['id']]['critics']
         d.pop('rev', None)
+    art = steam_art(set(here), cache)
+    for d in here.values():
+        if art(d['app']): d['wide'] = art(d['app'])
     more = {str(a): {k: back[str(a)][k] for k in ('ov', 'genres', 'trailer', 'y') if k in back[str(a)]} for a in here if back.get(str(a))}
     return dict(more=more, at=NOW.isoformat(), steam=list(here.values()), found=len(mine), priced=len(price))
 

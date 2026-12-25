@@ -12,7 +12,10 @@
 "id": "g-dragon-s-dogma-ii-dark-arisen",
 "ref": 408164,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccmy.jpg",
-"critics": 89
+"critics": 89,
+"pc": 1,
+"wide": "vulcan/ap/rnd/202306/0502/12dabb58b4695750dc0b2dae2ef962ce7d2a50433c7d9518.png",
+"logo": "vulcan/ap/rnd/202305/3007/5d8055a4ebfd744c03016fc2bb6371ee65d11b6cb532930e.png"
 },
 {
 "n": 1,
@@ -24,7 +27,10 @@
 "id": "g-final-fantasy-resonance",
 "ref": 405454,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7q4.jpg",
-"critics": 89
+"critics": 89,
+"pc": 3259780,
+"wide": "vulcan/ap/rnd/202604/2403/e13825714849a55ce1b1cd190d96b710d1bc96d78ca71597.png",
+"logo": "vulcan/ap/rnd/202604/2403/add1804f6dda2fe62d9b3b3faca8f53152c97be19edaf6ed.png"
 },
 {
 "n": 2,
@@ -36,7 +42,10 @@
 "id": "g-the-blood-of-dawnwalker",
 "ref": 282831,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7ym.jpg",
-"mc": 83
+"mc": 83,
+"pc": 3751260,
+"wide": "vulcan/ap/rnd/202512/1814/4411574cdf7029e9eaa1bf7fc485909af29fa6005e7c6701.jpg",
+"logo": "vulcan/ap/rnd/202601/2919/61e47ed014809c32ec5a65e213e13c079e0e64f819fe176b.png"
 },
 {
 "n": 3,
@@ -48,7 +57,10 @@
 "id": "g-the-last-of-us-part-i",
 "ref": 204350,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
-"critics": 77
+"critics": 77,
+"pc": 1888930,
+"wide": "vulcan/ap/rnd/202206/0720/JKqkaz5Sy6AvH2fZAVdjTxR8.png",
+"logo": "vulcan/ap/rnd/202206/0720/JAFz743pMUEjQhWFlP3AeeZY.png"
 },
 {
 "n": 4,
@@ -60,7 +72,10 @@
 "id": "g-devil-may-cry-5",
 "ref": 76253,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rb4.jpg",
-"mc": 89
+"mc": 89,
+"pc": 601150,
+"wide": "vulcan/img/rnd/202010/0808/MK7HOr9c2PcBZBIFYxUY7H8Z.jpg",
+"logo": "vulcan/img/rnd/202011/1002/eDbF7pCRqpm8yYA4dGtEvDHX.png"
 },
 {
 "n": 5,
@@ -72,7 +87,10 @@
 "id": "g-outer-wilds",
 "ref": 11737,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
-"mc": 85
+"mc": 85,
+"pc": 753640,
+"wide": "vulcan/ap/rnd/202208/1623/ArNsVlVlueyhLgVoybAdwOTw.jpg",
+"logo": "vulcan/img/rnd/202109/2406/UsIV4pKLBLpBgGbdyDGfYdw0.png"
 },
 {
 "n": 6,
@@ -84,7 +102,10 @@
 "id": "g-black-myth-wukong",
 "ref": 136879,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8h3y.jpg",
-"critics": 88
+"critics": 88,
+"pc": 2358720,
+"wide": "vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png",
+"logo": "vulcan/ap/rnd/202408/1420/b5d3460b8d3c8221e93ceaa641adaa5046e6101196550b32.png"
 },
 {
 "n": 7,
@@ -96,7 +117,10 @@
 "id": "g-like-a-dragon-infinite-wealth",
 "ref": 217623,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8356.jpg",
-"mc": 89
+"mc": 89,
+"pc": 2072450,
+"wide": "vulcan/ap/rnd/202308/2906/47def08ae64cdb07b3ba7512f690ea5fa24ea47e060b8efe.png",
+"logo": "vulcan/ap/rnd/202308/2906/7aa2b1bc764b0e99375541f26a16a6e57053eff074c3e904.png"
 },
 {
 "n": 8,
@@ -108,7 +132,10 @@
 "id": "g-stellar-blade",
 "ref": 117170,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9s0t.jpg",
-"critics": 86
+"critics": 86,
+"pc": 3489700,
+"wide": "vulcan/ap/rnd/202401/2211/2937cd4563d2dc50f0632a1bcfbac1f1f7dee3d2984ea02c.jpg",
+"logo": "vulcan/ap/rnd/202401/2211/1287b37ee51574999b3e0e022b045d34bf7114b3ed079469.png"
 },
 {
 "n": 9,
@@ -120,7 +147,10 @@
 "id": "g-control-resonant",
 "ref": 225582,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
-"critics": 88
+"critics": 88,
+"pc": 3669870,
+"wide": "vulcan/ap/rnd/202606/0407/335391c49b1265ac5f64b811896294f109444bef3fd3f6bd.png",
+"logo": "vulcan/ap/rnd/202605/2212/2c97611494d1c6c831864e60496348cd80e4c264407a363a.png"
 },
 {
 "n": 10,
@@ -132,7 +162,10 @@
 "id": "g-digimon-story-time-stranger",
 "ref": 331188,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakzr.jpg",
-"critics": 84
+"critics": 84,
+"pc": 1984270,
+"wide": "vulcan/ap/rnd/202506/1318/739c6ecb03d64bac001000cdca0ece5f0016788694104488.png",
+"logo": "vulcan/ap/rnd/202506/1318/10a53efd9c09ff1e0183d470289a2b468ecb4c9208f16c69.png"
 },
 {
 "n": 11,
@@ -144,7 +177,10 @@
 "id": "r-g-1887",
 "ref": 1887,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mvy.jpg",
-"mc": 85
+"mc": 85,
+"pc": 1222690,
+"wide": "cdn/EP0006/CUSA00503_00/9CPlmOYjpYnbWjvRaKNKklFvMQkLy7wG.jpg",
+"logo": "vulcan/img/rnd/202010/2122/7DvAEiiu5hP87cminHSxL35G.png"
 },
 {
 "n": 12,
@@ -156,7 +192,10 @@
 "id": "r-g-165390",
 "ref": 165390,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ej3.jpg",
-"mc": 83
+"mc": 83,
+"pc": 2114740,
+"wide": "vulcan/ap/rnd/202606/0318/af99de8bd7ad1c6df84b30b1cf47092210b58fc6de2c0f3e.jpg",
+"logo": "vulcan/ap/rnd/202606/0318/74d18bb564cf5f1eaa950132c1048d79d2f63abe64546b21.png"
 },
 {
 "n": 13,
@@ -168,7 +207,10 @@
 "id": "r-g-133302",
 "ref": 133302,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b6l.jpg",
-"mc": 78
+"mc": 78,
+"pc": 775500,
+"wide": "vulcan/ap/rnd/202011/1100/zidgrWpnTju9PlOZgefehHuf.png",
+"logo": "vulcan/img/rnd/202011/1204/fLZuqoihzAHeTQmVkHd6RhoR.png"
 },
 {
 "n": 14,
@@ -180,7 +222,10 @@
 "id": "r-g-112874",
 "ref": 112874,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gvu.jpg",
-"critics": 92
+"critics": 92,
+"pc": 2420110,
+"wide": "vulcan/ap/rnd/202010/2915/SqRcyLjZbpK26ej6TnWf43xp.jpg",
+"logo": "vulcan/ap/rnd/202010/2915/v1fBvxSWP3vKlEWjgfTcckAq.png"
 },
 {
 "n": 15,
@@ -192,7 +237,10 @@
 "id": "r-g-131890",
 "ref": 131890,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co215b.jpg",
-"mc": 87
+"mc": 87,
+"pc": 1244090,
+"wide": "vulcan/ap/rnd/202604/2317/4d5942ad849ae529d1e92d4bb9087442840b0b60b87ffd77.png",
+"logo": "vulcan/ap/rnd/202207/0713/BxZbj6lwnwAVx1FOprmH2YIs.png"
 },
 {
 "n": 16,
@@ -204,7 +252,10 @@
 "id": "r-g-135994",
 "ref": 135994,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7nbb.jpg",
-"critics": 85
+"critics": 85,
+"pc": 2457220,
+"wide": "vulcan/ap/rnd/202512/0816/d5832780ab51e6fbc302f6f058312bc398c38979df2d7be2.png",
+"logo": "vulcan/ap/rnd/202512/0816/b9d6037f5e5a23bf8186de83fe665e53d00f50b5ccebc988.png"
 },
 {
 "n": 17,
@@ -216,7 +267,10 @@
 "id": "r-g-115060",
 "ref": 115060,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co833w.jpg",
-"mc": 88
+"mc": 88,
+"pc": 2054970,
+"wide": "vulcan/ap/rnd/202306/0502/12dabb58b4695750dc0b2dae2ef962ce7d2a50433c7d9518.png",
+"logo": "vulcan/ap/rnd/202305/3007/5d8055a4ebfd744c03016fc2bb6371ee65d11b6cb532930e.png"
 },
 {
 "n": 18,
@@ -228,7 +282,10 @@
 "id": "r-g-11800",
 "ref": 11800,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5v.jpg",
-"mc": 93
+"mc": 93,
+"pc": 435150,
+"wide": "vulcan/ap/rnd/202512/0115/1bf47aff181e0bacd58e43a1b2004332dd6aa17dd71252d5.png",
+"logo": "vulcan/img/rnd/202011/0203/mroXnnE4azOVLpT1enHgh1PL.png"
 },
 {
 "n": 19,
@@ -240,7 +297,8 @@
 "id": "r-g-7444",
 "ref": 7444,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaa7.jpg",
-"critics": 89
+"critics": 89,
+"pc": 250760
 },
 {
 "n": 20,
@@ -252,7 +310,10 @@
 "id": "r-g-125165",
 "ref": 125165,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co69sm.jpg",
-"critics": 90
+"critics": 90,
+"pc": 2344520,
+"wide": "vulcan/ap/rnd/202212/1422/NwLD3Sp5vhwT7fNWegzS6Sgh.jpg",
+"logo": "vulcan/ap/rnd/202305/1614/cd69eed8c7cacf752eb2a72f583d314d0f10847320217cf1.png"
 },
 {
 "n": 21,
@@ -264,7 +325,10 @@
 "id": "r-g-117731",
 "ref": 117731,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zoq.jpg",
-"mc": 76
+"mc": 76,
+"pc": 1382330,
+"wide": "vulcan/ap/rnd/202011/1015/GSCXQ7RSZytZGFdUlKedVSCs.png",
+"logo": "vulcan/ap/rnd/202011/1015/dkeOy73GqFohiiv3XFVmNyeu.png"
 },
 {
 "n": 22,
@@ -276,7 +340,10 @@
 "id": "r-g-152071",
 "ref": 152071,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3910.jpg",
-"mc": 80
+"mc": 80,
+"pc": 1608230,
+"wide": "vulcan/ap/rnd/202311/0815/3f1e52d54794e09d5534b46b2b311ea7b6ca5e390b3d0be7.jpg",
+"logo": "vulcan/ap/rnd/202403/0612/ab04c432e82d7787f0dee5232719790fb0c9e40e642697da.png"
 },
 {
 "n": 23,
@@ -288,7 +355,10 @@
 "id": "r-g-37",
 "ref": 37,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g7w.jpg",
-"mc": 87
+"mc": 87,
+"pc": 1693980,
+"wide": "vulcan/ap/rnd/202210/2113/T8PqDSb5sD00H1Kxz09hOISx.png",
+"logo": "vulcan/ap/rnd/202210/2113/q2FIHoh8UD5favl2U4Jxwixv.png"
 },
 {
 "n": 24,
@@ -300,7 +370,10 @@
 "id": "r-g-27316",
 "ref": 27316,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lat.jpg",
-"mc": 81
+"mc": 81,
+"pc": 752590,
+"wide": "gs2-sec/appkgo/prod/CUSA10812_00/3/i_a4d09cfb51b390c3d5f3ea77531bc847294e59386ed520f6edeb6ef377a3b4d7/i/pic0.png",
+"logo": "vulcan/img/rnd/202010/0612/7CgdaAI3fedeUDMwEB8N1TYa.png"
 },
 {
 "n": 25,
@@ -312,7 +385,9 @@
 "id": "r-g-17001",
 "ref": 17001,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4o0i.jpg",
-"mc": 81
+"mc": 81,
+"pc": 649950,
+"wide": "gs2-sec/appkgo/prod/CUSA14345_00/2/i_8987720ee92730b77086cceef83b9989bf54e2d50b5d22809b434901ca871d2f/i/pic0.png"
 },
 {
 "n": 26,
@@ -323,7 +398,10 @@
 "pid": "UP0002-PPSA01649_00-CODMW4STANDARD01",
 "ref": 403310,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
-"mc": 84
+"mc": 84,
+"pc": 4435490,
+"wide": "vulcan/ap/rnd/202605/2718/95bb62536d827f18d0103a680bd2cd479a8e8e53247d8d81.png",
+"logo": "vulcan/ap/rnd/202605/2815/6f1ca3201f2a60cc143666404ad48af8649d95f2bf7ff2cb.png"
 },
 {
 "n": 27,
@@ -333,7 +411,10 @@
 "pct": 60,
 "pid": "UP0006-PPSA32904_00-MADDENNFL27GAME0",
 "ref": 400379,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc79e.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc79e.jpg",
+"pc": 3940610,
+"wide": "vulcan/ap/rnd/202606/0321/3a77be584bfca15883c8a5f6567e5f4f8cf1afb2676ffe56.png",
+"logo": "vulcan/ap/rnd/202606/0319/3a1993264db3ab6e327033743a9cee5e527e4cdcb27409d4.png"
 },
 {
 "n": 28,
@@ -343,7 +424,10 @@
 "pct": 60,
 "pid": "UP1001-PPSA35889_00-NBA2K27000000000",
 "ref": 408823,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock4d.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock4d.jpg",
+"pc": 4356430,
+"wide": "vulcan/ap/rnd/202606/2913/329872fb560dfd00e2dcd42b1b4fd651990d857be2308956.png",
+"logo": "vulcan/ap/rnd/202607/0109/a8b172ba27400b42c9fd85878c03b1b1960a4c6676145937.png"
 },
 {
 "n": 29,
@@ -353,7 +437,10 @@
 "pct": 60,
 "pid": "UP0006-PPSA34015_00-27STANDARDBUNDLE",
 "ref": 408819,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclf3.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclf3.jpg",
+"pc": 4080220,
+"wide": "vulcan/ap/rnd/202607/2322/233d438e1438fee7ba78db7860a8cdf097bb666b15878f07.png",
+"logo": "vulcan/ap/rnd/202607/2322/5e5161482b3479052dd469db9b68edfa03cc490aa737b285.png"
 },
 {
 "n": 30,
@@ -361,7 +448,10 @@
 "was": 6999,
 "now": 3499,
 "pct": 50,
-"pid": "EP0006-PPSA23566_00-BASEUFC6GAME0000"
+"pid": "EP0006-PPSA23566_00-BASEUFC6GAME0000",
+"pc": 0,
+"wide": "vulcan/ap/rnd/202604/2216/2ddd5851dd8280066f55321705c8e7b62a5b721e26aabee1.png",
+"logo": "vulcan/ap/rnd/202604/2216/9971cfecad0be3a2d67bb9148d081e7ed8f9e0d0358084e1.png"
 },
 {
 "n": 31,
@@ -371,7 +461,10 @@
 "pct": 20,
 "pid": "UP2483-PPSA30451_00-0410525202069743",
 "ref": 17131,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1sym.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1sym.jpg",
+"pc": 284160,
+"wide": "vulcan/ap/rnd/202609/2516/f7ac096d5b5ca9b66ad57dcbbdb37bea623b2c32fff62697.jpg",
+"logo": "vulcan/ap/rnd/202507/2118/5ae69f880d102da8cb639df352b66a52e5d83f9b70b449ac.png"
 },
 {
 "n": 32,
@@ -383,7 +476,8 @@
 "id": "g-resident-evil-requiem",
 "ref": 347668,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmj0.jpg",
-"mc": 89
+"mc": 89,
+"pc": 3764200
 },
 {
 "n": 33,
@@ -394,7 +488,8 @@
 "pid": "UP4433-PPSA17221_00-MINECRAFTPS50000",
 "id": "g-minecraft",
 "ref": 135400,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fu7.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fu7.jpg",
+"pc": 1
 },
 {
 "n": 34,
@@ -406,7 +501,8 @@
 "id": "g-red-dead-redemption-2",
 "ref": 25076,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-"mc": 93
+"mc": 93,
+"pc": 1174180
 },
 {
 "n": 35,
@@ -418,7 +514,8 @@
 "id": "g-007-first-light",
 "ref": 141114,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaoiz.jpg",
-"mc": 87
+"mc": 87,
+"pc": 3768760
 },
 {
 "n": 36,
@@ -429,7 +526,8 @@
 "pid": "UP9000-PPSA26344_00-GHOST2CE00000000",
 "id": "g-ghost-of-yotei",
 "ref": 413275,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9coo.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9coo.jpg",
+"pc": 0
 },
 {
 "n": 37,
@@ -439,7 +537,10 @@
 "pct": 60,
 "pid": "UP0006-PPSA34063_00-NHL27STANDEDITON",
 "ref": 408771,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclmw.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclmw.jpg",
+"pc": 0,
+"wide": "vulcan/ap/rnd/202608/1018/c88e9a525e14dcab2fe1f8dabfabb837b3338669154df43f.png",
+"logo": "vulcan/ap/rnd/202608/1018/b54ad9697f4acf4ff303821d505821725e4a1d9be6edc4e0.png"
 },
 {
 "n": 38,
@@ -451,7 +552,8 @@
 "id": "g-marvel-s-wolverine",
 "ref": 168667,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob5mk.jpg",
-"critics": 88
+"critics": 88,
+"pc": 0
 },
 {
 "n": 39,
@@ -463,7 +565,8 @@
 "id": "g-elden-ring",
 "ref": 119133,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jni.jpg",
-"mc": 94
+"mc": 94,
+"pc": 1245620
 },
 {
 "n": 40,
@@ -474,7 +577,10 @@
 "pid": "JP0700-PPSA24913_00-MAINGAME00000000",
 "ref": 381247,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0h1.jpg",
-"critics": 91
+"critics": 91,
+"pc": 2288340,
+"wide": "vulcan/ap/rnd/202511/1823/5d616a414f1b521db1da7c33e9e294aea2fdeade3c6ab7fd.png",
+"logo": "vulcan/ap/rnd/202511/1823/2c0b501f21c27b0214c93e8253ae0a9ffce54d34d03527f3.png"
 },
 {
 "n": 41,
@@ -484,7 +590,10 @@
 "pct": 40,
 "pid": "UP6312-PPSA28038_00-0375433414453693",
 "ref": 375232,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqxe.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqxe.jpg",
+"pc": 2806050,
+"wide": "vulcan/ap/rnd/202510/1420/e8037b12eeddb3a920459a3cc69c5f1df87d17fa1f3386bd.jpg",
+"logo": "vulcan/ap/rnd/202510/1715/db9f7451b99d3020687ff5a2b1e29efd81106cdbd4abcf37.png"
 },
 {
 "n": 42,
@@ -496,7 +605,8 @@
 "id": "g-call-of-duty-black-ops-ii",
 "ref": 1122,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wkv.jpg",
-"mc": 74
+"mc": 74,
+"pc": 202970
 },
 {
 "n": 43,
@@ -507,7 +617,10 @@
 "pid": "EP1833-PPSA02391_00-DUNEAWAKENING000",
 "ref": 214394,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobf3a.jpg",
-"critics": 88
+"critics": 88,
+"pc": 1172710,
+"wide": "vulcan/ap/rnd/202612/0112/9de8e2d024c98d4127758b701f5c06141db22a590416889d.png",
+"logo": "vulcan/ap/rnd/202612/0112/019e02ee6ee5f41ef2f7e5c1813a52e5206ed2ae195cf1be.png"
 },
 {
 "n": 44,
@@ -518,7 +631,10 @@
 "pid": "UP0006-PPSA08560_00-SPLITSTANDARDED0",
 "ref": 325594,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95gf.jpg",
-"critics": 91
+"critics": 91,
+"pc": 2001120,
+"wide": "vulcan/ap/rnd/202411/2918/887820d47d0128244ee4a4b52b1b9dbf27e93b9c690b5627.png",
+"logo": "vulcan/ap/rnd/202411/2918/bc786c46f8e416f8c7b3db70a40351643203936084128f69.png"
 },
 {
 "n": 45,
@@ -530,7 +646,8 @@
 "id": "g-baldur-s-gate-iii",
 "ref": 119171,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670h.jpg",
-"mc": 96
+"mc": 96,
+"pc": 1086940
 },
 {
 "n": 46,
@@ -540,7 +657,10 @@
 "pct": 75,
 "pid": "UP0006-PPSA19534_00-SANTIAGOSTANDARD",
 "ref": 317407,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5zt.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5zt.jpg",
+"pc": 2807960,
+"wide": "vulcan/ap/rnd/202610/0917/08b39e70d14fb40da68771c58193cf4e99caf854f7ef4dcf.png",
+"logo": "vulcan/ap/rnd/202610/0917/b5533b93de8f57d26836957ba326ceeaa22f5dda37ad2058.png"
 },
 {
 "n": 47,
@@ -551,7 +671,8 @@
 "pid": "EB1722-PPSA34581_00-0003434327884994",
 "id": "g-peak",
 "ref": 349524,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocokj.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocokj.jpg",
+"pc": 3527290
 },
 {
 "n": 48,
@@ -563,7 +684,8 @@
 "id": "g-pragmata",
 "ref": 134612,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
-"critics": 88
+"critics": 88,
+"pc": 3357650
 },
 {
 "n": 49,
@@ -574,7 +696,10 @@
 "pid": "UP0006-PPSA02342_00-ITTAKESTWORETAIL",
 "ref": 135243,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-"mc": 89
+"mc": 89,
+"pc": 1426210,
+"wide": "vulcan/ap/rnd/202012/0815/UkFiVyReEoiV28rXgyHYKhfS.png",
+"logo": "vulcan/ap/rnd/202012/0815/0g1BUdIW0P90xMdkkboi3fGw.png"
 },
 {
 "n": 50,
@@ -586,7 +711,8 @@
 "id": "g-lego-batman-legacy-of-the-dark-knight",
 "ref": 361855,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab09.jpg",
-"mc": 84
+"mc": 84,
+"pc": 2215200
 },
 {
 "n": 51,
@@ -597,7 +723,10 @@
 "pid": "UP8737-PPSA28416_00-SWGALACTICRACER1",
 "ref": 381248,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobihx.jpg",
-"critics": 88
+"critics": 88,
+"pc": 4078430,
+"wide": "vulcan/ap/rnd/202602/1713/c90c6f76ce6fe76a7e824236faa207446130507c198075f5.png",
+"logo": "vulcan/ap/rnd/202512/1203/81e057bb9e5ecd1def11ce163bec8e424685dd875067cabd.png"
 },
 {
 "n": 52,
@@ -607,7 +736,10 @@
 "pct": 30,
 "pid": "UP6322-PPSA18605_00-0342498734252743",
 "ref": 28489,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocld8.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocld8.jpg",
+"pc": 1144200,
+"wide": "vulcan/ap/rnd/202504/0914/263dd759a82791236ec990ec3e0930b9dbd5cca948b25c75.jpg",
+"logo": "vulcan/ap/rnd/202504/0914/f9d924c7a3f33719ccf5b8516f5e860e9f0b835bdb19acd8.png"
 },
 {
 "n": 53,
@@ -617,7 +749,10 @@
 "pct": 15,
 "pid": "EP4137-PPSA32539_00-0013250200429445",
 "ref": 248643,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
+"pc": 1203620,
+"wide": "vulcan/ap/rnd/202609/1006/b9daa1fcef40100da8e3dc6c4f37281cb7d12117a41b371c.png",
+"logo": "vulcan/ap/rnd/202608/0507/e904f87c69058e49b84f8aef1ff7a4618218d7815f8fdff6.png"
 },
 {
 "n": 54,
@@ -629,7 +764,8 @@
 "id": "g-forza-horizon-5",
 "ref": 141503,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ofx.jpg",
-"critics": 94
+"critics": 94,
+"pc": 1551360
 },
 {
 "n": 55,
@@ -641,7 +777,8 @@
 "id": "g-call-of-duty-black-ops",
 "ref": 545,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wkl.jpg",
-"mc": 81
+"mc": 81,
+"pc": 42700
 },
 {
 "n": 56,
@@ -652,7 +789,10 @@
 "pid": "UP4162-PPSA25286_00-0653729629077452",
 "ref": 125633,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyjx.jpg",
-"critics": 86
+"critics": 86,
+"pc": 3321460,
+"wide": "vulcan/ap/rnd/202508/2905/94e396156b7605745d0e9270ba7840539d1f1f84f79a2ab0.png",
+"logo": "vulcan/ap/rnd/202608/2006/527c21f6a04331bd883f451b15e8fd5c6ac0757385136181.png"
 },
 {
 "n": 57,
@@ -664,7 +804,8 @@
 "id": "g-cyberpunk-2077",
 "ref": 1877,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-"mc": 86
+"mc": 86,
+"pc": 1091500
 },
 {
 "n": 58,
@@ -676,7 +817,8 @@
 "id": "g-assassin-s-creed-black-flag-resynced",
 "ref": 337738,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyue.jpg",
-"critics": 84
+"critics": 84,
+"pc": 3751950
 },
 {
 "n": 59,
@@ -688,7 +830,8 @@
 "id": "g-onimusha-way-of-the-sword",
 "ref": 325602,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdt3.jpg",
-"mc": 83
+"mc": 83,
+"pc": 2638890
 },
 {
 "n": 60,
@@ -699,7 +842,10 @@
 "pid": "UP0002-PPSA01649_00-CODBO7CROSSGEN01",
 "ref": 348220,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwv.jpg",
-"critics": 66
+"critics": 66,
+"pc": 3606480,
+"wide": "vulcan/ap/rnd/202605/2718/95bb62536d827f18d0103a680bd2cd479a8e8e53247d8d81.png",
+"logo": "vulcan/ap/rnd/202605/2815/6f1ca3201f2a60cc143666404ad48af8649d95f2bf7ff2cb.png"
 },
 {
 "n": 61,
@@ -707,7 +853,10 @@
 "was": 6999,
 "now": 1749,
 "pct": 75,
-"pid": "UP0002-PPSA02409_00-D2COLLECTION0001"
+"pid": "UP0002-PPSA02409_00-D2COLLECTION0001",
+"pc": 1085660,
+"wide": "vulcan/ap/rnd/202605/2700/9df9a7928cc4b9c6c5add8bfba5ced1a3b6d61bb5afc4db3.jpg",
+"logo": "vulcan/ap/rnd/202605/2700/788459354dfc7b821d459c514be895e9aca9d3851b3c6011.png"
 },
 {
 "n": 62,
@@ -717,7 +866,10 @@
 "pct": 67,
 "pid": "UP1004-PPSA05804_00-GTATRILOGYBUNDLE",
 "ref": 53070,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yx.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yx.jpg",
+"pc": 1,
+"wide": "vulcan/ap/rnd/202110/1908/66WgIpQaNGoL2sXlsjiVB370.jpg",
+"logo": "vulcan/img/rnd/202111/1110/Dr2U3bpUIl3Svxu2vPz03KCq.png"
 },
 {
 "n": 63,
@@ -729,7 +881,8 @@
 "id": "g-monster-hunter-wilds",
 "ref": 279661,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co904o.jpg",
-"critics": 86
+"critics": 86,
+"pc": 2246340
 },
 {
 "n": 64,
@@ -740,7 +893,10 @@
 "pid": "UP0700-PPSA15211_00-DRAGONBALLSPARK0",
 "ref": 279634,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bhn.jpg",
-"mc": 83
+"mc": 83,
+"pc": 1790600,
+"wide": "vulcan/ap/rnd/202405/2306/f0b11d4e9198adcf80d7dc0ec61bc2bdfb31c6c7afc3a366.jpg",
+"logo": "vulcan/ap/rnd/202405/2306/c025ea117705e808693e7d5e1f0d57b5a3f40ecc63039f89.png"
 },
 {
 "n": 65,
@@ -752,7 +908,8 @@
 "id": "g-call-of-duty-black-ops-iii",
 "ref": 9509,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20yw.jpg",
-"mc": 73
+"mc": 73,
+"pc": 311210
 },
 {
 "n": 66,
@@ -763,7 +920,10 @@
 "pid": "UP0006-PPSA18054_00-BRUNOSTANDGAME00",
 "ref": 340113,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7a0.jpg",
-"critics": 91
+"critics": 91,
+"pc": 2075800,
+"wide": "vulcan/ap/rnd/202608/2110/c2e9febcce23946964e1f591a140c8ba8bfec32d67e12562.png",
+"logo": "vulcan/ap/rnd/202608/2110/21e4a1c86eadac9d2d6ab7afabe3b24a7e1680cb4363b06e.png"
 },
 {
 "n": 67,
@@ -773,7 +933,10 @@
 "pct": 40,
 "pid": "UP0082-PPSA35901_00-KHCOLLECTION01EN",
 "ref": 405459,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocb28.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocb28.jpg",
+"pc": 2552430,
+"wide": "vulcan/ap/rnd/202605/1308/75ff48aaa1d77b50074085ea80060d84d1efdfdfc3565640.png",
+"logo": "vulcan/ap/rnd/202605/1308/9407584264656ca854bfd12812cfba8d041f83f2ce8336a1.png"
 },
 {
 "n": 68,
@@ -783,7 +946,10 @@
 "pct": 20,
 "pid": "UP6312-PPSA23943_00-FLIGHTSIM2024STA",
 "ref": 252830,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91qm.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91qm.jpg",
+"pc": 2537590,
+"wide": "vulcan/ap/rnd/202509/1712/d704edf6c577300f394f1c731ec4b51b84edc6e6cf7a7791.jpg",
+"logo": "vulcan/ap/rnd/202509/1718/4bfccd241bcf25de4b03c84a474e3131d935521d01bdce9c.png"
 },
 {
 "n": 69,
@@ -794,7 +960,10 @@
 "pid": "UP1004-PPSA30528_00-REDEMPTION000001",
 "ref": 260735,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6wrm.jpg",
-"critics": 81
+"critics": 81,
+"pc": 2668510,
+"wide": "vulcan/ap/rnd/202308/0215/f6fc45c7b766dafa297a8e9bb57da05357ccfe3f5a6c8f2a.jpg",
+"logo": "vulcan/ap/rnd/202309/2614/818450b883ec30c7e67f921cb1952bafafc0233227c90ef2.png"
 },
 {
 "n": 70,
@@ -805,7 +974,10 @@
 "pid": "EP6848-PPSA04998_00-4085881659726287",
 "ref": 185258,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rk1.jpg",
-"critics": 89
+"critics": 89,
+"pc": 1808500,
+"wide": "vulcan/ap/rnd/202611/2409/0b72d15aaaedb80181472764f881bab5d9f0891131704878.png",
+"logo": "vulcan/ap/rnd/202509/2313/94d53be819eb03bd295f6a6423181e4fc2e3a8007e1ce7f9.png"
 },
 {
 "n": 71,
@@ -816,7 +988,8 @@
 "pid": "UP6360-PPSA23126_00-0112788005082769",
 "id": "g-palworld",
 "ref": 151665,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7n02.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7n02.jpg",
+"pc": 1623730
 },
 {
 "n": 72,
@@ -828,7 +1001,8 @@
 "id": "g-sekiro-shadows-die-twice",
 "ref": 164664,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a23.jpg",
-"mc": 88
+"mc": 88,
+"pc": 814380
 },
 {
 "n": 73,
@@ -836,7 +1010,10 @@
 "was": 4999,
 "now": 2499,
 "pct": 50,
-"pid": "EP4415-PPSA24616_00-RUSTCONSOLEBASE5"
+"pid": "EP4415-PPSA24616_00-RUSTCONSOLEBASE5",
+"pc": 252490,
+"wide": "vulcan/ap/rnd/202103/1609/u32N5xm0jS90IDJrO9dZ1EIl.png",
+"logo": "vulcan/ap/rnd/202103/2410/jYBZnH9Mz6zOO0SVDkUUqS5J.png"
 },
 {
 "n": 74,
@@ -847,7 +1024,10 @@
 "pid": "UP2154-CUSA04794_00-GANGBEASTSPS04NA",
 "ref": 11177,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24is.jpg",
-"critics": 65
+"critics": 65,
+"pc": 285900,
+"wide": "vulcan/ap/rnd/202205/1610/pXC7nJzBiN8m9VswrBZUid4S.png",
+"logo": "vulcan/ap/rnd/202310/1216/a9897200f1adb23ec294434d24928f52e3054fafdd695093.png"
 },
 {
 "n": 75,
@@ -855,7 +1035,10 @@
 "was": 3999,
 "now": 3199,
 "pct": 20,
-"pid": "JP6347-PPSA35790_00-0987547802872025"
+"pid": "JP6347-PPSA35790_00-0987547802872025",
+"pc": 2373990,
+"wide": "vulcan/ap/rnd/202610/2702/808cdf3fa4c185673bf5c2abb40aa7d021925e13964caccc.png",
+"logo": "vulcan/ap/rnd/202610/2702/f940f53b927fd27d404c6f5c490233589648886b728074dd.png"
 },
 {
 "n": 76,
@@ -863,7 +1046,10 @@
 "was": 4999,
 "now": 749,
 "pct": 85,
-"pid": "UP1001-CUSA03979_00-BIOSHOCKCOLLECTN"
+"pid": "UP1001-CUSA03979_00-BIOSHOCKCOLLECTN",
+"pc": 7670,
+"wide": "vulcan/ap/rnd/202612/0819/24ed43e4ce59ec9264e9f98659b5ce5caa0e1d7d64cf38bf.png",
+"logo": "vulcan/ap/rnd/202612/0819/5451855fbe2d83075ba52ff53325d5a8bc68a244c559a428.png"
 },
 {
 "n": 77,
@@ -875,7 +1061,8 @@
 "id": "g-clair-obscur-expedition-33",
 "ref": 305152,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg",
-"mc": 91
+"mc": 91,
+"pc": 1903340
 },
 {
 "n": 78,
@@ -885,7 +1072,10 @@
 "pct": 30,
 "pid": "EP7789-PPSA09030_00-5648706170853559",
 "ref": 132516,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coamcz.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coamcz.jpg",
+"pc": 739630,
+"wide": "vulcan/ap/rnd/202409/2312/ea83bd285ccc2655d4775a254c0ddbcdcd3937c9fb00270d.jpg",
+"logo": "vulcan/ap/rnd/202306/1214/73252cf660ae59ae872b6f2d631a449fdaba098f8f2451f7.png"
 },
 {
 "n": 79,
@@ -897,7 +1087,8 @@
 "id": "g-armored-core-vi-fires-of-rubicon",
 "ref": 228542,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc408.jpg",
-"mc": 86
+"mc": 86,
+"pc": 1888160
 },
 {
 "n": 80,
@@ -907,7 +1098,10 @@
 "pct": 20,
 "pid": "UP6312-PPSA32718_00-AUGUSTA000000000",
 "ref": 348187,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwo.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwo.jpg",
+"pc": 2661300,
+"wide": "vulcan/ap/rnd/202606/0316/8740699fe6f24b7245ed25b3c2421c62be446e6c3bea3e7a.png",
+"logo": "vulcan/ap/rnd/202606/0316/c57d90fe00cb7002e3cff4f9c45d590f7140dabe159d80b1.png"
 },
 {
 "n": 81,
@@ -918,7 +1112,10 @@
 "pid": "UP3501-CUSA08661_00-THCOTWBASE000000",
 "ref": 26381,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u14.jpg",
-"critics": 74
+"critics": 74,
+"pc": 518790,
+"wide": "vulcan/img/rnd/202010/2621/4RZjbaf0wVGLjRQB0zP1uCx6.png",
+"logo": "vulcan/img/rnd/202010/2621/XqwJscNSBj5JD9uF1ADXGwbw.png"
 },
 {
 "n": 82,
@@ -930,7 +1127,8 @@
 "id": "g-resident-evil-4",
 "ref": 132181,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wk8.jpg",
-"mc": 91
+"mc": 91,
+"pc": 2050650
 },
 {
 "n": 83,
@@ -940,7 +1138,10 @@
 "pct": 75,
 "pid": "UP6312-PPSA17525_00-0219247498273183",
 "ref": 342721,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rr2.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rr2.jpg",
+"pc": 2523720,
+"wide": "vulcan/ap/rnd/202504/2818/0171e27b9115928a9f9276f00f7c65a0ba5a23e70b6f34d2.png",
+"logo": "vulcan/ap/rnd/202504/2818/96d8b5a31d95329dcd545cc0f18548c8c7bedf355185fab6.png"
 },
 {
 "n": 84,
@@ -950,7 +1151,10 @@
 "pct": 75,
 "pid": "UP0691-PPSA16810_00-SURVIVALASCENDED",
 "ref": 250509,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ace.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ace.jpg",
+"pc": 2399830,
+"wide": "vulcan/ap/rnd/202310/2502/1751043f9999ae22f2e6293fcf355e596f4183de063619da.png",
+"logo": "vulcan/ap/rnd/202310/2500/0e68ac8544281b6245f0fa8cf63df63b570beddf78d8ddd6.png"
 },
 {
 "n": 85,
@@ -960,7 +1164,10 @@
 "pct": 50,
 "pid": "UP2908-PPSA30568_00-INVINCIBLEVSOMNI",
 "ref": 348216,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzwk.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzwk.jpg",
+"pc": 2353060,
+"wide": "vulcan/ap/rnd/202604/0620/6862524cbc214a991229f3ec4246ab951f0e2514dfbb292f.png",
+"logo": "vulcan/ap/rnd/202604/2119/842062efed87990d31f5f90bcbeae377080e7b3eea335dd4.png"
 },
 {
 "n": 86,
@@ -970,7 +1177,10 @@
 "pct": 56,
 "pid": "UP9000-PPSA01317_00-GT7DDE0000000PS5",
 "ref": 101006,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g84.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g84.jpg",
+"pc": 0,
+"wide": "vulcan/ap/rnd/202109/1321/y7iyxoBE8VKotN89QCFhLgLM.png",
+"logo": "vulcan/ap/rnd/202109/1423/EdlMZXRnOFfyHgYPFBMHQg7G.png"
 },
 {
 "n": 87,
@@ -981,7 +1191,10 @@
 "pid": "UP2034-PPSA02110_00-NOMANSSKYHG00001",
 "ref": 3225,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnm2.jpg",
-"mc": 61
+"mc": 61,
+"pc": 275850,
+"wide": "vulcan/ap/rnd/202608/1015/9ba6ef6c8ea75074b4a71c03734bc34a6e60deaacc32596c.png",
+"logo": "vulcan/img/rnd/202011/0410/eXjboVibS4XJQpL3R8ergfgB.png"
 },
 {
 "n": 88,
@@ -992,7 +1205,10 @@
 "pid": "UP0001-PPSA20396_00-GAME000000000000",
 "ref": 300976,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87cu.jpg",
-"critics": 85
+"critics": 85,
+"pc": 3159330,
+"wide": "vulcan/ap/rnd/202502/2422/24a9ae73826a4d3aa7ae07f03e2d9e8f376a7bf7213aa869.jpg",
+"logo": "vulcan/ap/rnd/202404/1815/67492f0a86cb4115abd6980996ee0b613098e03ae66bbf39.png"
 },
 {
 "n": 89,
@@ -1003,7 +1219,10 @@
 "pid": "UP0700-PPSA10595_00-TEKKEN8000000000",
 "ref": 217590,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7lbb.jpg",
-"mc": 91
+"mc": 91,
+"pc": 1778820,
+"wide": "vulcan/ap/rnd/202610/1518/2931238631b49f4f7a27ccdd242271c30c2ff43a2bb2c252.png",
+"logo": "vulcan/ap/rnd/202209/1404/vaiRuwaLEnQMlfrvOUwzHOaa.png"
 },
 {
 "n": 90,
@@ -1014,7 +1233,10 @@
 "pid": "UP1003-PPSA24884_00-HELIUM0000000000",
 "ref": 96437,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39vv.jpg",
-"critics": 85
+"critics": 85,
+"pc": 1716740,
+"wide": "vulcan/ap/rnd/202603/0401/79a18f39494627fd6bfc30841c8f0e5097d66453624893ee.jpg",
+"logo": "vulcan/ap/rnd/202603/0401/c04ba4b3f7a706abeb81925b53bdcd9dc017041ac5bf85bb.png"
 },
 {
 "n": 91,
@@ -1025,7 +1247,10 @@
 "pid": "UP1003-PPSA21203_00-ALTAR00000000000",
 "ref": 267306,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9pul.jpg",
-"critics": 84
+"critics": 84,
+"pc": 2623190,
+"wide": "vulcan/ap/rnd/202504/0320/68c80108fbd904cf27aeee9988153a34eaa5c1962547fcd7.jpg",
+"logo": "vulcan/ap/rnd/202504/0320/24aeef5285297dd6909aa35a259f0a09d013ddf7f875af12.png"
 },
 {
 "n": 92,
@@ -1035,7 +1260,10 @@
 "pct": 33,
 "pid": "EP4433-PPSA16064_00-0424848725030098",
 "ref": 395525,
-"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75p.jpg"
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75p.jpg",
+"pc": 1912410,
+"wide": "vulcan/ap/rnd/202606/0718/e32e82761a5b9ac214518f2b73f9c341b1835806d037a724.png",
+"logo": "vulcan/ap/rnd/202603/0514/a8e604f5b142aeff9e578ad1c4e12041572d8be8aa7fc2a2.png"
 },
 {
 "n": 93,
@@ -1047,7 +1275,8 @@
 "id": "g-god-of-war-ragnar-k",
 "ref": 112875,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3d.jpg",
-"mc": 90
+"mc": 90,
+"pc": 2322010
 },
 {
 "n": 94,
@@ -1058,7 +1287,10 @@
 "pid": "UP1018-PPSA07570_00-MKONE00000000000",
 "ref": 239392,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9b8f.jpg",
-"mc": 82
+"mc": 82,
+"pc": 1971870,
+"wide": "vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
+"logo": "vulcan/ap/rnd/202305/1515/2eb3d3e459fc9856d8f9a9f5d0dd244feaf087aef0740865.png"
 },
 {
 "n": 95,
@@ -1070,7 +1302,8 @@
 "id": "g-street-fighter-6",
 "ref": 191692,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wxo.jpg",
-"mc": 92
+"mc": 92,
+"pc": 1364780
 },
 {
 "n": 96,
@@ -1078,7 +1311,10 @@
 "was": 6999,
 "now": 2939,
 "pct": 58,
-"pid": "UP0102-PPSA07411_00-BHB0000000000003"
+"pid": "UP0102-PPSA07411_00-BHB0000000000003",
+"pc": 883710,
+"wide": "vulcan/ap/rnd/202207/2708/ympJiu4PTXE1CtMHfLoHoK3E.png",
+"logo": "vulcan/ap/rnd/202206/0305/6zbHbQt77xXQi5yuZWJguBIF.png"
 },
 {
 "n": 97,
@@ -1090,7 +1326,154 @@
 "id": "g-borderlands-4",
 "ref": 314246,
 "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9zuq.jpg",
-"mc": 81
+"mc": 81,
+"pc": 1285190
+},
+{
+"n": 98,
+"t": "College Football 27",
+"was": 6999,
+"now": 2799,
+"pct": 60,
+"pid": "UP0006-PPSA32814_00-COLLEGEFOOTBAL27",
+"pc": 4032350,
+"wide": "vulcan/ap/rnd/202606/0218/45c6a5d2edf2e0b4da4f4ceefd977488a4a5800efafb4565.png",
+"logo": "vulcan/ap/rnd/202605/2809/e602fb98af3fc0eff5fceb70112079e3617ccb48af726ef5.png",
+"ref": 400601,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ks.jpg"
+},
+{
+"n": 99,
+"t": "Unicorn Overlord",
+"was": 5999,
+"now": 1499,
+"pct": 75,
+"pid": "UP0177-PPSA09770_00-UNICORNOVERLORD0",
+"pc": 0,
+"wide": "vulcan/ap/rnd/202311/2707/9b0eb1ee1207b2c334f5d9a0dd8e3f178ac4b90003f8e948.jpg",
+"logo": "vulcan/ap/rnd/202311/2707/cb8b35f7668b3656c2738a6a73e95e075d268873d8726e6d.png",
+"ref": 68353,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7310.jpg"
+},
+{
+"n": 100,
+"t": "Dragon's Crown Pro",
+"was": 1999,
+"now": 399,
+"pct": 80,
+"pid": "UP2611-CUSA10454_00-DRAGONSCROWNPRO1",
+"pc": 0,
+"wide": "gs2-sec/appkgo/prod/CUSA10487_00/4/i_a2e96a73f5c9e72b811c39733da5197ceca8c9cf832d3dfb9dea75ffcdecc41b/i/pic0.png"
+},
+{
+"n": 101,
+"t": "Catherine: Full Body",
+"was": 3999,
+"now": 799,
+"pct": 80,
+"pid": "UP2611-CUSA14836_00-CATHERINEFBUS009",
+"pc": 0,
+"wide": "gs2-sec/appkgo/prod/CUSA15036_00/1/i_d7e8606a19858f3ba6f15acb0afbedb95afeebc385de8b7b9eb4d2aa8b1d9763/i/pic0.png",
+"ref": 78497,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2e3g.jpg"
+},
+{
+"n": 102,
+"t": "KINGDOM HEARTS Melody of Memory",
+"was": 5999,
+"now": 2399,
+"pct": 60,
+"pid": "UP0082-CUSA18900_00-KHMOM00000000000",
+"pc": 0,
+"wide": "vulcan/img/rnd/202011/0204/7x5Iqah6HZz8tDZAYsjk8Jk7.png",
+"logo": "vulcan/ap/rnd/202011/0604/tuHTsdPBa7oQkTh6liMeXsPf.png",
+"ref": 135108,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9o3.jpg"
+},
+{
+"n": 103,
+"t": "STAR OCEAN First Departure R",
+"was": 2099,
+"now": 629,
+"pct": 70,
+"pid": "UP0082-CUSA16913_00-000STAROCEAN1FDR",
+"pc": 0,
+"wide": "gs2-sec/appkgo/prod/CUSA16866_00/1/i_7ccfbb1357ea3ee2310c66ad91da38b80f601fcffad6579f134f239683d8176d/i/pic0.png"
+},
+{
+"n": 104,
+"t": "GrimGrimoire OnceMore",
+"was": 4999,
+"now": 1999,
+"pct": 60,
+"pid": "UP1063-PPSA08946_00-GRIMGRIMOIREXPS5",
+"pc": 0,
+"wide": "vulcan/ap/rnd/202302/1520/7146839929748d2685b7d05094cd8537ada134f4ab3b63c2.jpg",
+"logo": "vulcan/ap/rnd/202302/1520/2de80956b16809ea55020b233d8eaa262df0bc864c658d46.png"
+},
+{
+"n": 105,
+"t": "Crash Team Racing Nitro-Fueled + Spyro Game Bundle",
+"was": 7499,
+"now": 2624,
+"pct": 65,
+"pid": "UP0002-CUSA13795_00-CTRSRTBUNDLE0001",
+"pc": 0,
+"wide": "vulcan/img/rnd/202010/2621/6wZ4EbMA1kDwiQQ9dSsunRVA.png",
+"logo": "vulcan/img/rnd/202011/0203/6vfTOndflNhZZpwLjXz9sucI.png",
+"ref": 113113,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wvy.jpg"
+},
+{
+"n": 106,
+"t": "Red Dead Revolver",
+"was": 1499,
+"now": 899,
+"pct": 40,
+"pid": "UP1004-CUSA03517_00-SLUS205000000001",
+"pc": 0,
+"wide": "cdn/EP1004/CUSA03542_00/hZtC0EMnvTpYjYdA0CUdNzJL2ahWRzWO.jpg",
+"ref": 1969,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcn.jpg"
+},
+{
+"n": 107,
+"t": "The Warriors",
+"was": 1499,
+"now": 899,
+"pct": 40,
+"pid": "UP1004-CUSA03515_00-SLUS212150000001",
+"pc": 0,
+"wide": "cdn/UP1004/CUSA03515_00/dhPh3o6QhYDactKfndfqg838C9jaBDvQ.jpg",
+"ref": 6030,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yzp.jpg"
+},
+{
+"n": 108,
+"t": "Just Dance: Decades of Hits",
+"was": 3999,
+"now": 2999,
+"pct": 25,
+"pid": "UP0001-PPSA07252_00-JDNEXTY5BUNDLE01",
+"pc": 0,
+"wide": "vulcan/ap/rnd/202610/0516/7d001c5906d124478fe90a879307eee8e0f732be74352dff.jpg",
+"logo": "vulcan/ap/rnd/202610/0516/99e8721b4bd150a77d2bfdc07cf2030941460d61105d5491.png",
+"ref": 409690,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjfj.jpg"
+},
+{
+"n": 109,
+"t": "Demon's Souls Digital Deluxe Edition",
+"was": 8999,
+"now": 4499,
+"pct": 50,
+"pid": "UP9000-PPSA01342_00-DEMONSSOULSDX000",
+"pc": 0,
+"wide": "vulcan/img/rnd/202011/1717/brIXKBE5BqYgBSrsDn6Wo18O.png",
+"logo": "vulcan/img/rnd/202011/1717/G7eHdFjDMX81CJAc3SbtMRLs.png",
+"id": "g-demon-s-souls",
+"ref": 5619,
+"img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27sk.jpg"
 }
 ]
 }

@@ -1078,7 +1078,8 @@
    "from": "2026-12-17",
    "to": "2027-01-04",
    "url": "https://store.steampowered.com/specials",
-   "note": "Ends at 19:00"
+   "note": "Ends at 19:00",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956"
   },
   {
    "store": "PlayStation",
@@ -1086,7 +1087,8 @@
    "from": "2026-12-21",
    "to": "2027-01-20",
    "url": "https://store.playstation.com/en-dk/pages/deals",
-   "note": "Many of the big deals end on 8 January"
+   "note": "Many of the big deals end on 8 January",
+   "img": "https://www.notebookcheck.com/fileadmin/Notebooks/News/_nc5/PlayStation-Holiday-Sale-2026.jpg"
   },
   {
    "store": "Steam",
