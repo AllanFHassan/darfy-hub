@@ -2638,10 +2638,6 @@
 "steam/apps/1229490/capsule_616x353.jpg?t=1797378517",
 "2026-12-25"
 ],
-"1237320": [
-"steam/apps/1237320/capsule_616x353.jpg?t=1783493175",
-"2026-12-25"
-],
 "1237950": [
 "steam/apps/1237950/capsule_616x353.jpg?t=1777393714",
 "2026-12-25"
@@ -2862,10 +2858,6 @@
 "steam/apps/1569580/e69fbec887a2120c40b63d8b47d1697e9f733ae0/capsule_616x353.jpg?t=1794319403",
 "2026-12-25"
 ],
-"1575940": [
-"steam/apps/1575940/fe997de03d5e2cc56fee3980bdaa20a1872e3bb0/capsule_616x353.jpg?t=1797602804",
-"2026-12-28"
-],
 "1588550": [
 "steam/apps/1588550/f1b2b5fcc0ac63617d3b2962132e30e6420fe2f0/capsule_616x353.jpg?t=1796726745",
 "2026-12-25"
@@ -2877,10 +2869,6 @@
 "1593500": [
 "steam/apps/1593500/capsule_616x353.jpg?t=1763059412",
 "2026-12-25"
-],
-"1599660": [
-"steam/apps/1599660/capsule_616x353.jpg?t=1750957508",
-"2026-12-27"
 ],
 "1601580": [
 "steam/apps/1601580/b623f837ac591c08e9b3b5df5afa7968082cf1b9/capsule_616x353_alt_assets_8.jpg?t=1797276661",
@@ -2902,6 +2890,10 @@
 "steam/apps/1611600/capsule_616x353.jpg?t=1797235215",
 "2026-12-25"
 ],
+"1620730": [
+"steam/apps/1620730/1b050a999f09ce7648d857d736a5e23664fe5637/capsule_616x353.jpg?t=1791467530",
+"2026-12-28"
+],
 "1621690": [
 "steam/apps/1621690/6c48cd5936a869e796c0cf817f3851f327131d21/capsule_616x353.jpg?t=1797928645",
 "2026-12-25"
@@ -2917,10 +2909,6 @@
 "1629520": [
 "steam/apps/1629520/6fe0f517524658a96fbfc0918438f1a49f58c019/capsule_616x353.jpg?t=1794218420",
 "2026-12-28"
-],
-"1631270": [
-"steam/apps/1631270/4803bec19ab9ddbec91ef0171ac64c98a6e98aa6/capsule_616x353.jpg?t=1797333972",
-"2026-12-27"
 ],
 "1636440": [
 "steam/apps/1636440/7786de9407a63dd4917f2d16844f429007b0a0e0/capsule_616x353.jpg?t=1796793328",
@@ -3090,6 +3078,10 @@
 "steam/apps/1875580/ba1e750e24c1a6218b22a4777a4020d967b8f1e1/capsule_616x353.jpg?t=1797527209",
 "2026-12-25"
 ],
+"1875830": [
+"steam/apps/1875830/capsule_616x353.jpg?t=1798070886",
+"2026-12-28"
+],
 "1888160": [
 "steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
 "2026-12-25"
@@ -3138,9 +3130,9 @@
 "steam/apps/1954200/capsule_616x353.jpg?t=1772142684",
 "2026-12-28"
 ],
-"1969370": [
-"steam/apps/1969370/8546f31b57f08a3504fbe7e354854511114617b9/capsule_616x353.jpg?t=1783611891",
-"2026-12-27"
+"1971650": [
+"steam/apps/1971650/capsule_616x353.jpg?t=1788247720",
+"2026-12-28"
 ],
 "1971870": [
 "steam/apps/1971870/capsule_616x353.jpg?t=1778795130",
@@ -3218,10 +3210,6 @@
 "steam/apps/208650/capsule_616x353.jpg?t=1794605442",
 "2026-12-25"
 ],
-"209160": [
-"steam/apps/209160/capsule_616x353.jpg?t=1780963043",
-"2026-12-28"
-],
 "2101960": [
 "steam/apps/2101960/3a40f130f5751a1e8add28d8490a1f798f1d8459/capsule_616x353.jpg?t=1796315186",
 "2026-12-25"
@@ -3250,6 +3238,10 @@
 "steam/apps/2133760/d8eb6441ee24d0d2372beb5f111d46d9fe270723/capsule_616x353.jpg?t=1796916285",
 "2026-12-25"
 ],
+"2138710": [
+"steam/apps/2138710/capsule_616x353.jpg?t=1782742326",
+"2026-12-28"
+],
 "2138720": [
 "steam/apps/2138720/fafb8208ecb35de4409a884bb76a0fd3263932c5/capsule_616x353.jpg?t=1796807011",
 "2026-12-28"
@@ -3261,6 +3253,10 @@
 "2142790": [
 "steam/apps/2142790/c3e50b7430c906044c9e1658fb7c8c7cc831eda0/capsule_616x353.jpg?t=1797637383",
 "2026-12-25"
+],
+"214490": [
+"steam/apps/214490/capsule_616x353.jpg?t=1793034411",
+"2026-12-28"
 ],
 "214950": [
 "steam/apps/214950/capsule_616x353.jpg?t=1797005163",
@@ -3318,6 +3314,10 @@
 "steam/apps/2208920/capsule_616x353.jpg?t=1795528347",
 "2026-12-25"
 ],
+"221040": [
+"steam/apps/221040/capsule_616x353.jpg?t=1768960676",
+"2026-12-28"
+],
 "221100": [
 "steam/apps/221100/capsule_616x353.jpg?t=1792059745",
 "2026-12-25"
@@ -3325,10 +3325,6 @@
 "2215200": [
 "steam/apps/2215200/ad4957081ca66a260d74aaab197b0ee75d44ee68/capsule_616x353.jpg?t=1789746326",
 "2026-12-25"
-],
-"2215390": [
-"steam/apps/2215390/c02dcbc28d630efbfe6f49d9995d4166759604de/capsule_616x353.jpg?t=1779297670",
-"2026-12-27"
 ],
 "2215430": [
 "steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
@@ -3345,6 +3341,10 @@
 "2231380": [
 "steam/apps/2231380/5e6e2ce9f3eb1cfdf4618ab0b2ad7756e84f1662/capsule_616x353.jpg?t=1790683796",
 "2026-12-25"
+],
+"2231450": [
+"steam/apps/2231450/capsule_616x353.jpg?t=1732516978",
+"2026-12-28"
 ],
 "22380": [
 "steam/apps/22380/capsule_616x353.jpg?t=1765992876",
@@ -3470,6 +3470,10 @@
 "steam/apps/2432860/51096f28fa1f4d471436a5fd559e2c7ed2c791ab/capsule_616x353.jpg?t=1797516406",
 "2026-12-25"
 ],
+"2436940": [
+"steam/apps/2436940/6ccbd199bf6565c102ac8bca678e309688a369a6/capsule_616x353.jpg?t=1795155791",
+"2026-12-28"
+],
 "244210": [
 "steam/apps/244210/9d5338914376791adcf247efdc3cbd2135deb804/capsule_616x353.jpg?t=1793288663",
 "2026-12-25"
@@ -3538,6 +3542,10 @@
 "steam/apps/2531310/94b5d8b3165a6fe592e406054b08a2dd24e2f848/capsule_616x353.jpg?t=1750959180",
 "2026-12-25"
 ],
+"253230": [
+"steam/apps/253230/capsule_616x353.jpg?t=1790173529",
+"2026-12-28"
+],
 "2536520": [
 "steam/apps/2536520/221061a6fab4d787dfa936d6f6b38b448b074a63/capsule_616x353.jpg?t=1774399170",
 "2026-12-25"
@@ -3594,14 +3602,6 @@
 "steam/apps/2623190/67e60b0125feb2f0cc6964f0acb785faf1207fbd/capsule_616x353.jpg?t=1786648304",
 "2026-12-25"
 ],
-"2625420": [
-"steam/apps/2625420/28a3c6844500a8902b649a5a1b7c991312a56025/capsule_616x353.jpg?t=1797590661",
-"2026-12-27"
-],
-"2627260": [
-"steam/apps/2627260/d58b8d10bc8a0c45c46d06985aedc46e1edf4e47/capsule_616x353.jpg?t=1772643576",
-"2026-12-25"
-],
 "2638890": [
 "steam/apps/2638890/d1dbd37ec8ae2471bfd07f4235ea57dfc1f2a767/capsule_616x353.jpg?t=1797296491",
 "2026-12-25"
@@ -3634,10 +3634,6 @@
 "steam/apps/2677660/c939ee590e5b9ccdd1af63240cd9d6df8177c2aa/capsule_616x353.jpg?t=1778168392",
 "2026-12-25"
 ],
-"2679100": [
-"steam/apps/2679100/421afb55230da0cab20b228b57a2cf7561b51bd4/capsule_616x353.jpg?t=1797004634",
-"2026-12-27"
-],
 "2679460": [
 "steam/apps/2679460/capsule_616x353.jpg?t=1798070285",
 "2026-12-25"
@@ -3657,10 +3653,6 @@
 "268910": [
 "steam/apps/268910/capsule_616x353.jpg?t=1709068852",
 "2026-12-25"
-],
-"2698940": [
-"steam/apps/2698940/f3de1be59b97e608f3c9fee1d03320330edadb99/capsule_616x353.jpg?t=1791551745",
-"2026-12-27"
 ],
 "270880": [
 "steam/apps/270880/dbdd34f3a2fe8479c1b2758f6786cf861c3438cc/capsule_616x353.jpg?t=1797427581",
@@ -3689,6 +3681,10 @@
 "2828710": [
 "steam/apps/2828710/5f97602e3b39b9ec219f94469529404cdb19d66d/capsule_616x353.jpg?t=1797232036",
 "2026-12-25"
+],
+"2835570": [
+"steam/apps/2835570/capsule_616x353.jpg?t=1797423320",
+"2026-12-28"
 ],
 "2840770": [
 "steam/apps/2840770/192cba5b2a29346ba8899042c4f72e03d8f6515c/capsule_616x353.jpg?t=1778598692",
@@ -3721,6 +3717,10 @@
 "2868840": [
 "steam/apps/2868840/6a19172e7bc3045dd4625018ca82dce8a18ed0ab/capsule_616x353.jpg?t=1797608977",
 "2026-12-25"
+],
+"287700": [
+"steam/apps/287700/capsule_616x353.jpg?t=1778872866",
+"2026-12-28"
 ],
 "2879840": [
 "steam/apps/2879840/a4b8b3f95e8fa6298b3f4434955c3d1855aa7dcb/capsule_616x353_alt_assets_4.jpg?t=1797455893",
@@ -3806,13 +3806,13 @@
 "steam/apps/3008130/119bb29dc3f137faade1948edb0a67df75f03718/capsule_616x353.jpg?t=1797517442",
 "2026-12-25"
 ],
-"3008740": [
-"steam/apps/3008740/326bca492912816d3891da7eaa8081574a51759e/capsule_616x353.jpg?t=1796984243",
-"2026-12-28"
-],
 "3010850": [
 "steam/apps/3010850/976e1a03f1dd94a80d962fdd734efe0d79b407f4/capsule_616x353.jpg?t=1794241534",
 "2026-12-25"
+],
+"3014320": [
+"steam/apps/3014320/9f0279652ac70173cd9d171f423ef83706aff2f4/capsule_616x353.jpg?t=1796386254",
+"2026-12-28"
 ],
 "3017860": [
 "steam/apps/3017860/83434b237ecb9fd536c1cb9f3fd5dfb93515c67f/capsule_616x353.jpg?t=1793834110",
@@ -3926,10 +3926,6 @@
 "steam/apps/3241660/cfdf923008ab562b6cef6cec0e008e6965a98565/capsule_616x353_alt_assets_3.jpg?t=1796910897",
 "2026-12-25"
 ],
-"3247750": [
-"steam/apps/3247750/10d8324410486e5bd63628316f90576c372fe625/capsule_616x353.jpg?t=1793358365",
-"2026-12-25"
-],
 "3259780": [
 "steam/apps/3259780/6591a4998a16491b6a7f1d3ad2b948f3da15b52e/capsule_616x353.jpg?t=1796385715",
 "2026-12-25"
@@ -3954,10 +3950,6 @@
 "steam/apps/3293260/5e4471b020b10de438342d54c886280434e2dc3a/capsule_616x353_alt_assets_3.jpg?t=1797878334",
 "2026-12-25"
 ],
-"3314580": [
-"steam/apps/3314580/16e535bcdb06e878121166245ef2de8c96e7fbe3/capsule_616x353.jpg?t=1796239607",
-"2026-12-27"
-],
 "3321460": [
 "steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg?t=1798107232",
 "2026-12-25"
@@ -3968,10 +3960,6 @@
 ],
 "3357650": [
 "steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg?t=1797909207",
-"2026-12-25"
-],
-"3364070": [
-"steam/apps/3364070/fd640e8b7a56267b1e01502618f92de11335ffa3/capsule_616x353.jpg?t=1797023304",
 "2026-12-25"
 ],
 "3375780": [
@@ -4009,6 +3997,10 @@
 "3552140": [
 "steam/apps/3552140/c7463724859b4f8388d653e22c756ef922b486a7/capsule_616x353.jpg?t=1793898735",
 "2026-12-25"
+],
+"3556750": [
+"steam/apps/3556750/407acf5d4854463d73d969b2ec29ff37cc6aa705/capsule_616x353.jpg?t=1783120204",
+"2026-12-28"
 ],
 "356190": [
 "steam/apps/356190/capsule_616x353.jpg?t=1780594801",
@@ -4150,8 +4142,8 @@
 "steam/apps/3859630/7f3470eb4f2fa9935763df1872b07ea334b07e7d/capsule_616x353.jpg?t=1787837610",
 "2026-12-25"
 ],
-"387990": [
-"steam/apps/387990/f5af23170677e67765a30729f89cb6d30d6a87a5/capsule_616x353.jpg?t=1784914037",
+"386940": [
+"steam/apps/386940/capsule_616x353.jpg?t=1765298731",
 "2026-12-28"
 ],
 "3883570": [
@@ -4462,6 +4454,10 @@
 "steam/apps/5037510/16dfa77f9b93adfc1e5a130caaa5bb26f2966551/capsule_616x353_alt_assets_0.jpg?t=1797293312",
 "2026-12-25"
 ],
+"504230": [
+"steam/apps/504230/capsule_616x353.jpg?t=1714089525",
+"2026-12-28"
+],
 "508440": [
 "steam/apps/508440/capsule_616x353.jpg?t=1730715415",
 "2026-12-25"
@@ -4513,10 +4509,6 @@
 "529340": [
 "steam/apps/529340/5d2299303d12bf1266714fbebf6feaa2ddf4afeb/capsule_616x353.jpg?t=1797529814",
 "2026-12-25"
-],
-"5306540": [
-"steam/apps/5306540/76218ea54c03972678e05b56b3bad5e8df016914/capsule_616x353.jpg?t=1793005696",
-"2026-12-27"
 ],
 "5335510": [
 "steam/apps/5335510/cb4c99280129419f05a9235ccc11f1efe9125b76/capsule_616x353_alt_assets_0.jpg?t=1797545746",
@@ -4662,6 +4654,10 @@
 "steam/apps/629730/629139adbf3935279dd5e565940a7a78f54bb7d4/capsule_616x353.jpg?t=1796385007",
 "2026-12-25"
 ],
+"631510": [
+"steam/apps/631510/capsule_616x353.jpg?t=1790561218",
+"2026-12-28"
+],
 "632360": [
 "steam/apps/632360/capsule_616x353.jpg?t=1791475448",
 "2026-12-25"
@@ -4717,10 +4713,6 @@
 "686810": [
 "steam/apps/686810/7affacddcb00d43fc5b629e60ca0b01f1ef40127/capsule_616x353_alt_assets_7.jpg?t=1797604699",
 "2026-12-25"
-],
-"690830": [
-"steam/apps/690830/37414ec32fbe42bf19196602c65428bc46b14686/capsule_616x353.jpg?t=1797348380",
-"2026-12-27"
 ],
 "699130": [
 "steam/apps/699130/312f7a491b3b773dcee4f6ac13da41a872afc003/capsule_616x353.jpg?t=1794590968",
@@ -4794,10 +4786,6 @@
 "steam/apps/814380/capsule_616x353.jpg?t=1762888662",
 "2026-12-25"
 ],
-"848450": [
-"steam/apps/848450/capsule_616x353.jpg?t=1797241306",
-"2026-12-27"
-],
 "850190": [
 "steam/apps/850190/c4fc042953ab7e80a39037e09748b2130e9a4c96/capsule_616x353.jpg?t=1796632203",
 "2026-12-25"
@@ -4813,6 +4801,10 @@
 "881020": [
 "steam/apps/881020/561059b191bc92de2409a0b6ebde56620ce66043/capsule_616x353.jpg?t=1797531405",
 "2026-12-25"
+],
+"881100": [
+"steam/apps/881100/capsule_616x353.jpg?t=1675987871",
+"2026-12-28"
 ],
 "883710": [
 "steam/apps/883710/capsule_616x353.jpg?t=1779433152",
@@ -4964,7 +4956,7 @@
 }
 ],
 "_cine_at": "2026-12-24T06:23:53.237249+00:00",
-"_cine_v2": "2026-12-28T00:53:50.702844+00:00",
+"_cine_v2": "2026-12-28T07:57:18.800062+00:00",
 "_info": {
 "1004640": {
 "critics": 90,
@@ -7893,6 +7885,18 @@
 "ref": 237123,
 "trailer": "https://www.youtube.com/watch?v=FEL1rn69Z7Y",
 "y": "2026"
+},
+"221040": {
+"critics": 64,
+"genres": [
+"Shooter",
+"Adventure"
+],
+"img": "cobgod",
+"ov": "Resident Evil 6 is the ninth video game installment in the Resident Evil series. It continues the struggle against zombies infected by the new highly virulent C-virus. The game uses the same over-the-shoulder view as Resident Evil 4 and Resident Evil 5, however with a new gameplay mechanic that allows players to slowly move while shoot. Players can select between three scenarios featuring multiple characters and inte",
+"ref": 1082,
+"trailer": "https://www.youtube.com/watch?v=sS_bGpe9qE8",
+"y": "2012"
 },
 "221100": {
 "genres": [
@@ -14625,6 +14629,10 @@
 0,
 "2026-12-25"
 ],
+"221040": [
+69,
+"2026-12-28"
+],
 "221100": [
 0,
 "2026-12-24"
@@ -19511,7 +19519,7 @@
 }
 ],
 "g--hack-z-e-r-o-": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 5478,
@@ -19721,7 +19729,7 @@
 "url": "https://www.igdb.com/games/alien-isolation"
 },
 "g-alien-isolation-2": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 6532,
@@ -19772,7 +19780,7 @@
 "url": "https://www.igdb.com/games/among-us"
 },
 "g-ananta": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": "2027-01-15",
 "datekind": "Android, iOS, PC, PS5",
@@ -19824,7 +19832,7 @@
 "url": "https://www.igdb.com/games/apex-legends"
 },
 "g-armored-core-prisoner-s-vigil": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 804,
@@ -19996,7 +20004,7 @@
 "url": "https://www.igdb.com/games/astros-playroom"
 },
 "g-atomic-heart-ii": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 12166,
@@ -20389,7 +20397,7 @@
 "url": "https://www.igdb.com/games/bioshock-infinite"
 },
 "g-bioshock-memento-mori": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 1,
@@ -20413,7 +20421,7 @@
 "url": "https://www.igdb.com/games/bioshock-memento-mori"
 },
 "g-bioshock-remake-": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 1,
@@ -20505,7 +20513,7 @@
 "url": "https://www.igdb.com/games/black-myth-wukong"
 },
 "g-black-myth-zhong-kui": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 12640,
@@ -21755,7 +21763,7 @@
 "url": "https://www.igdb.com/games/dead-cells"
 },
 "g-dead-rising-wreckoning": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 579,
@@ -22269,7 +22277,7 @@
 "url": "https://www.igdb.com/games/dispatch--3"
 },
 "g-divinity": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 1024,
@@ -22412,7 +22420,7 @@
 "url": "https://www.igdb.com/games/doom-eternal"
 },
 "g-dragon-ball-xenoverse-3": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 2392,
@@ -22529,7 +22537,7 @@
 "url": "https://www.igdb.com/games/dragon-quest-xi-echoes-of-an-elusive-age"
 },
 "g-dragon-quest-xii-beyond-dreams": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 7988,
@@ -22698,7 +22706,7 @@
 "url": "https://www.igdb.com/games/enter-the-gungeon"
 },
 "g-fable": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 92,
@@ -22926,7 +22934,7 @@
 "url": "https://www.igdb.com/games/final-fantasy-vii-remake"
 },
 "g-final-fantasy-vii-revelation": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 9321,
@@ -23621,7 +23629,7 @@
 "url": "https://www.igdb.com/games/god-of-war-iii"
 },
 "g-god-of-war-laufey": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 70,
@@ -24267,7 +24275,7 @@
 "url": "https://www.igdb.com/games/injustice-2"
 },
 "g-injustice-3": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 2179,
@@ -24321,7 +24329,7 @@
 "url": "https://www.igdb.com/games/injustice-gods-among-us"
 },
 "g-intergalactic-the-heretic-prophet": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -24343,7 +24351,7 @@
 "url": "https://www.igdb.com/games/intergalactic-the-heretic-prophet"
 },
 "g-into-the-unwell": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -24364,7 +24372,7 @@
 "url": "https://www.igdb.com/games/into-the-unwell"
 },
 "g-it-takes-another-two": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 16240,
@@ -24417,7 +24425,7 @@
 "url": "https://www.igdb.com/games/journey"
 },
 "g-judas": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -24692,7 +24700,7 @@
 "url": "https://www.igdb.com/games/kingdom-hearts-iii"
 },
 "g-kingdom-hearts-iv": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 272,
@@ -24842,7 +24850,7 @@
 "url": "https://www.igdb.com/games/kirby-and-the-forgotten-land"
 },
 "g-kirby-and-the-world-beyond": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 244,
@@ -25209,7 +25217,7 @@
 "url": "https://www.igdb.com/games/little-nightmares-ii"
 },
 "g-lords-of-the-fallen-ii": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 2320,
@@ -25569,7 +25577,7 @@
 "url": "https://www.igdb.com/games/marvel-rivals"
 },
 "g-marvel-s-blade": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -25755,7 +25763,7 @@
 "url": "https://www.igdb.com/games/marvel-tokon-fighting-souls"
 },
 "g-mega-man-dual-override": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 337,
@@ -25899,7 +25907,7 @@
 "url": "https://www.igdb.com/games/metaphor-refantazio"
 },
 "g-metro-2039": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 82,
@@ -25997,7 +26005,7 @@
 "url": "https://www.igdb.com/games/metroid-prime-4-beyond"
 },
 "g-metroid-ravenous": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 243,
@@ -26636,7 +26644,7 @@
 "url": "https://www.igdb.com/games/no-more-heroes-iii"
 },
 "g-nodusfall": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -26684,7 +26692,7 @@
 "url": "https://www.igdb.com/games/octopath-traveler-ii"
 },
 "g-okami-sequel": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 305,
@@ -27115,7 +27123,7 @@
 "url": "https://www.igdb.com/games/persona-3-reload"
 },
 "g-persona-4-revival": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 552,
@@ -27213,7 +27221,7 @@
 "url": "https://www.igdb.com/games/persona-5-royal"
 },
 "g-persona-6": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 552,
@@ -28728,7 +28736,7 @@
 "url": "https://www.igdb.com/games/resident-evil-requiem"
 },
 "g-resident-evil-veronica": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 83,
@@ -28809,7 +28817,7 @@
 "url": "https://www.igdb.com/games/returnal"
 },
 "g-rev-noir": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -29459,7 +29467,7 @@
 "url": "https://www.igdb.com/games/spore-hero"
 },
 "g-spyro-a-realm-beyond": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 322,
@@ -29512,7 +29520,7 @@
 "url": "https://www.igdb.com/games/star-fox"
 },
 "g-star-wars-fate-of-the-old-republic": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -29590,7 +29598,7 @@
 "url": "https://www.igdb.com/games/star-wars-jedi-survivor"
 },
 "g-star-wars-knights-of-the-old-republic-remake": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 23,
@@ -29673,7 +29681,7 @@
 "url": "https://www.igdb.com/games/stellar-blade"
 },
 "g-stellar-blade-blood-rain": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 14487,
@@ -29701,7 +29709,7 @@
 "url": "https://www.igdb.com/games/stellar-blade-blood-rain"
 },
 "g-stranger-than-heaven": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 380,
@@ -30369,7 +30377,7 @@
 "url": "https://www.igdb.com/games/team-fortress-2"
 },
 "g-teenage-mutant-ninja-turtles-the-last-ronin": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -30570,7 +30578,7 @@
 "url": "https://www.igdb.com/games/the-blood-of-dawnwalker"
 },
 "g-the-duskbloods": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": "2027-03-18",
 "datekind": "Switch 2",
@@ -30591,7 +30599,7 @@
 "url": "https://www.igdb.com/games/the-duskbloods"
 },
 "g-the-elder-scrolls-vi-sentinel": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 6,
@@ -30822,7 +30830,7 @@
 "url": "https://www.igdb.com/games/the-quarry"
 },
 "g-the-simpsons-hit-run": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -30969,7 +30977,7 @@
 "url": "https://www.igdb.com/games/the-witcher-3-wild-hunt"
 },
 "g-the-witcher-iv": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 62,
@@ -31026,7 +31034,7 @@
 "url": "https://www.igdb.com/games/the-wolf-among-us"
 },
 "g-the-wolf-among-us-2": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 2824,
@@ -31053,7 +31061,7 @@
 "url": "https://www.igdb.com/games/the-wolf-among-us-2"
 },
 "g-tides-of-annihilation": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [],
 "date": null,
 "datekind": null,
@@ -31076,7 +31084,7 @@
 "url": "https://www.igdb.com/games/tides-of-annihilation"
 },
 "g-tomb-raider-catalyst": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 183,
@@ -31104,7 +31112,7 @@
 "url": "https://www.igdb.com/games/tomb-raider-catalyst"
 },
 "g-tomb-raider-legacy-of-atlantis": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 183,
@@ -31244,7 +31252,7 @@
 "url": "https://www.igdb.com/games/until-dawn"
 },
 "g-until-dawn-2": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 1819,
@@ -31477,7 +31485,7 @@
 "url": "https://www.igdb.com/games/xenoblade-chronicles-definitive-edition"
 },
 "g-xenoblade-genesis": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "cols": [
 [
 1161,
@@ -43715,7 +43723,7 @@
 "votes": 234993
 },
 "w-28-years-later-part-iii": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 1565,
 "date": null,
 "datekind": null,
@@ -44041,7 +44049,7 @@
 "votes": 155406
 },
 "w-adolescence": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "genres": [
 "Drama",
 "Crime"
@@ -44602,7 +44610,7 @@
 "votes": 1525889
 },
 "w-avatar-4": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 87096,
 "date": "2029-12-21",
 "datekind": "US date",
@@ -44625,7 +44633,7 @@
 "tt": "tt3095356"
 },
 "w-avatar-5": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 87096,
 "date": "2031-12-19",
 "datekind": "US date",
@@ -44878,7 +44886,7 @@
 "votes": 1441784
 },
 "w-avengers-secret-wars": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 86311,
 "date": "2027-12-17",
 "datekind": "US date",
@@ -44899,7 +44907,7 @@
 ],
 "img": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
 "mins": 0,
-"ov": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU), the finale of The Multiverse Saga, and the sequel to Avengers: Doomsday. TBA.",
+"ov": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. Plot TBA.",
 "rated": 1,
 "tmdb": 1003598,
 "tt": "tt21361444"
@@ -51173,7 +51181,7 @@
 "votes": 425651
 },
 "w-john-wick-chapter-5": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": null,
 "date": null,
 "datekind": null,
@@ -52316,7 +52324,7 @@
 "votes": 883892
 },
 "w-man-of-tomorrow": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 1540907,
 "date": "2027-07-09",
 "datekind": "US date",
@@ -55696,7 +55704,7 @@
 "votes": 569393
 },
 "w-shrek-5": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 2150,
 "date": "2027-06-30",
 "datekind": "US date",
@@ -56333,7 +56341,7 @@
 "votes": 569139
 },
 "w-spider-man-beyond-the-spider-verse": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 573436,
 "date": "2027-06-18",
 "datekind": "US date",
@@ -57437,7 +57445,7 @@
 "votes": 965370
 },
 "w-the-batman-part-ii": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": 948485,
 "date": "2028-02-18",
 "datekind": "US date",
@@ -58328,7 +58336,7 @@
 "votes": 738294
 },
 "w-the-haunting-of-hill-house": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "genres": [
 "Mystery",
 "Drama"
@@ -61151,7 +61159,7 @@
 "votes": 366386
 },
 "w-untitled-star-wars-new-jedi-order-film": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": null,
 "date": null,
 "datekind": null,
@@ -61501,7 +61509,7 @@
 "votes": 435653
 },
 "w-werwulf": {
-"at": "2026-12-27T16:32:04.049115+00:00",
+"at": "2026-12-28T07:57:18.800062+00:00",
 "col": null,
 "date": "2027-01-07",
 "datekind": "Danish cinemas",
