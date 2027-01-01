@@ -1,6 +1,102 @@
 [
 {
 "d": "2027-01-01",
+"at": "2027-01-01T05:28:18+00:00",
+"k": "movie",
+"t": "Robert Pattinson’s (Very) R-Rated Thriller Officially Hits Free Streaming",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/robert-pattinson-good-time-free-streaming-tubi-january-2027/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/02/good-time-pattinson.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T05:07:18+00:00",
+"k": "movie",
+"t": "8 Fantasy Audiobooks You Can Finish in a Weekend",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/fantasy-audiobooks-listen-in-one-weekend/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/a-wizard-of-earthsea.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T04:48:18+00:00",
+"k": "movie",
+"t": "Star Wars Meets Godzilla in This 131-Minute Sci-Fi Epic Masterpiece",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/pacific-rim-idris-elba-streaming-january-2027/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/03/stacker-pentecost-pacific-rim.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T04:48:18+00:00",
+"k": "movie",
+"t": "The Greatest Sci-Fi Movie of the ’90s (and Its Terrible Sequels) Are Finally Coming to Netflix",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/men-in-black-sequels-streaming-netflix-january/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/david-cross-5e1376bfb1d749d0018008f58a2ee9b0.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T04:12:18+00:00",
+"k": "movie",
+"t": "HBO Max’s Longest-Charting Show of 2026 Was This Overlooked 3-Season Spin-Off",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/georgie-and-mandys-first-marriage-hbo-max-top-10-2026-309-days/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3262119_gamfm_s3_1750b-1-f31221ae7633818417534532a06ad0b7.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T04:04:18+00:00",
+"k": "movie",
+"t": "You Can Officially Watch the Best Western Shows of All Time for Free",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/western-tv-show-pluto-tv-free-to-watch/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/rawhide-rowdy-yates-clint-eastwood.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T04:03:18+00:00",
+"k": "movie",
+"t": "Steven Spielberg's 3-Part Action-Adventure Epic Officially Lands on HBO Max",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/indiana-jones-raiders-of-the-lost-ark-streaming-hbo-max-january-2027/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/raiders-of-the-lost-ark-1981-4.jpg"
+},
+{
+"d": "2027-01-01",
+"at": "2027-01-01T03:00:28+00:00",
+"k": "movie",
+"t": "Stephen Amell’s Reboot of a 38-Year-Old Classic Officially Arrives 3 Days Early",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://collider.com/baywatch-reboot-early-premiere-date-january-2027-fox/",
+"src": "Collider",
+"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/baywatch-5.jpg"
+},
+{
+"d": "2027-01-01",
 "at": "2027-01-01T02:36:18+00:00",
 "k": "movie",
 "t": "Stephen King's Favorite Supernatural Crime Series Still Deserves a Season 5 Revival",
@@ -21,7 +117,7 @@
 "score": 0,
 "url": "https://www.slashfilm.com/2361509/ahsoka-season-2-trailer-thrawn/",
 "src": "SlashFilm",
-"img": "https://www.slashfilm.com/img/gallery/ahsoka-season-2-trailer/l-intro-1798770478.jpg"
+"img": "https://www.slashfilm.com/img/gallery/ahsoka-season-2-trailer/l-intro-1798771843.jpg"
 },
 {
 "d": "2027-01-01",
@@ -332,18 +428,6 @@
 "d": "2026-12-31",
 "at": "2026-12-31T18:00:00+00:00",
 "k": "game",
-"t": "Procedural Generation: The curous case of the detective game boom",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
-"src": "GamesRadar",
-"img": "https://cdn.mos.cms.futurecdn.net/maa9qokG8PAaw5McUdzoDh-1920-80.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T18:00:00+00:00",
-"k": "game",
 "t": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
 "s": "",
 "why": "",
@@ -351,6 +435,18 @@
 "url": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
 "src": "GamesRadar",
 "img": "https://cdn.mos.cms.futurecdn.net/m5FBhkfAvBrHhBQDdAHrzE-1920-80.jpg"
+},
+{
+"d": "2026-12-31",
+"at": "2026-12-31T18:00:00+00:00",
+"k": "game",
+"t": "Procedural Generation: The curous case of the detective game boom",
+"s": "",
+"why": "",
+"score": 0,
+"url": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
+"src": "GamesRadar",
+"img": "https://cdn.mos.cms.futurecdn.net/maa9qokG8PAaw5McUdzoDh-1920-80.jpg"
 },
 {
 "d": "2026-12-31",
@@ -834,42 +930,6 @@
 },
 {
 "d": "2026-12-31",
-"at": "2026-12-31T03:59:18+00:00",
-"k": "movie",
-"t": "Clint Eastwood Revealed a Side of Him We Never Saw in This ’50s Western Series",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/clint-eastwood-maverick-western-tv-show/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/a-fistful-of-dollars-1964-2.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T03:30:18+00:00",
-"k": "movie",
-"t": "Clint Eastwood’s (Very) R-Rated War Movie Is Officially Free To Stream",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/clint-eastwood-american-sniper-free-streaming-pluto-tv-december-2026/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/american-sniper-sam-jaeger-f0ba4dbc47027ddcb2b2dc1ae4a7d007.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T03:15:18+00:00",
-"k": "movie",
-"t": "Taylor Sheridan’s Very R-Rated ‘Tulsa King’ Spin-Off Is His Latest No. 1 Streaming Hit",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/taylor-sheridan-frisco-king-streaming-success-paramount-plus-december-2026/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/frisco-king-sylvester-stallone-63f98bf367034a593f26128abaed8e63.jpg"
-},
-{
-"d": "2026-12-31",
 "at": "2026-12-31T03:03:08+00:00",
 "k": "movie",
 "t": "Marvel Announces Two New Additions To Avengers: Doomsday's Theatrical Release",
@@ -879,30 +939,6 @@
 "url": "https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/",
 "src": "SlashFilm",
 "img": "https://www.slashfilm.com/img/gallery/marvel-announces-two-new-additions-to-avengers-doomsdays-theatrical-release/l-intro-1798685638.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T03:00:28+00:00",
-"k": "movie",
-"t": "Marvel Is Officially Building a ‘Canon Map’ to Fix the MCU’s Biggest Problem",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/marvel-mcu-canon-map-kevin-feige/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/kevin-feige-spider-man-no-way-home-red-carpet.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T03:00:00+00:00",
-"k": "game",
-"t": "Sonic Racing: CrossWorlds Balance Update Announced For January",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-"src": "Nintendo Life",
-"img": "https://images.nintendolife.com/258067e321b4c/large.jpg"
 },
 {
 "d": "2026-12-31",
@@ -918,30 +954,6 @@
 },
 {
 "d": "2026-12-31",
-"at": "2026-12-31T02:00:00+00:00",
-"k": "game",
-"t": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
-"src": "Nintendo Life",
-"img": "https://images.nintendolife.com/89028a0e0d06e/large.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T01:00:00+00:00",
-"k": "game",
-"t": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
-"src": "Nintendo Life",
-"img": "https://images.nintendolife.com/0d837cf977423/large.jpg"
-},
-{
-"d": "2026-12-31",
 "at": "2026-12-31T00:30:18+00:00",
 "k": "movie",
 "t": "‘Dune: Part Three’ Officially Defeats Star Wars at the Box Office",
@@ -951,18 +963,6 @@
 "url": "https://collider.com/dune-part-three-overtakes-star-wars-mandalorian-and-grogu-box-office/",
 "src": "Collider",
 "img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune-3-zendaya-2.jpg"
-},
-{
-"d": "2026-12-31",
-"at": "2026-12-31T00:25:18+00:00",
-"k": "movie",
-"t": "Taylor Sheridan’s 3-Part Action Spy Thriller Is So Good, It Deserves a Rewatch",
-"s": "",
-"why": "",
-"score": 0,
-"url": "https://collider.com/taylor-sheridan-lioness-zoe-saldana-action-spy-thriller/",
-"src": "Collider",
-"img": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/lioness-laysla-de-oliveira-genesis-rodriguez.jpg"
 },
 {
 "d": "2026-12-30",
