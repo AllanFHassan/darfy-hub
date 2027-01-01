@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "picks": [
   {
    "t": "Kingdom Hearts IV",
@@ -75,12 +75,12 @@
    "url": "https://www.metacritic.com/game/the-blood-of-dawnwalker/"
   },
   {
-   "t": "Man of Tomorrow",
+   "t": "The Further Mis-Adventures of Cliff Booth",
    "k": "movie",
-   "why": "On your watchlist, and you liked Superman",
-   "note": "Superman and Lex Luthor have to work together. Opens 9 July 2027 in the US.",
+   "why": "You gave Once Upon a Time... in Hollywood 4★ and Fight Club 4.5★",
+   "note": "The sequel to Tarantino's film, directed by David Fincher. On Netflix since 23 December.",
    "score": null,
-   "url": "https://nerdsnack.com/every-big-geek-movie-2027-release-dates/"
+   "url": "https://collider.com/further-mis-adventures-of-cliff-booth-quentin-tarantino-netflix-streaming-success-december-2026/"
   },
   {
    "t": "Stranger Than Heaven",
@@ -242,9 +242,9 @@
    "d": "2027-01-15",
    "k": "game",
    "t": "Ananta",
-   "p": "PC, PS5",
+   "p": "PC, PS5, mobile",
    "mine": 0,
-   "url": "https://www.gamesradar.com/video-game-release-dates/"
+   "url": "https://www.talkesport.com/news/ps5-january-2027-games/"
   },
   {
    "d": "2027-01-28",
@@ -851,6 +851,16 @@
   },
   {
    "k": "movie",
+   "t": "The Further Mis-Adventures of Cliff Booth",
+   "d": "",
+   "when": "On Netflix now",
+   "by": "Series",
+   "why": "You've seen Once Upon a Time... in Hollywood and gave it 4★.",
+   "url": "https://collider.com/further-mis-adventures-of-cliff-booth-quentin-tarantino-netflix-streaming-success-december-2026/",
+   "steps": []
+  },
+  {
+   "k": "movie",
    "t": "Dune: Part Three",
    "d": "",
    "when": "In cinemas now",
@@ -1125,6 +1135,20 @@
    "words": [
     "Werwulf",
     "Eggers"
+   ]
+  },
+  {
+   "t": "The Hunger Games: Sunrise on the Reaping",
+   "words": [
+    "Hunger Games",
+    "Sunrise on the Reaping",
+    "Haymitch"
+   ]
+  },
+  {
+   "t": "Stranger Than Heaven",
+   "words": [
+    "Stranger Than Heaven"
    ]
   }
  ],
